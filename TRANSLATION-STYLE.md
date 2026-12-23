@@ -41,7 +41,7 @@
 - **每个标题都要钉显式 id**，值用上游的英文 slug：
 
   ```markdown
-  ## 节点浏览器 {#the-node-browser}
+  ## 节点 {#nodes}
   ```
 
   理由：上游带锚点的深链、论坛引用、搜索引擎收录都指着这些英文锚点。钉死之后，
@@ -53,9 +53,9 @@
 
 ```yaml
 ---
-title: The NodeBrowser / 节点浏览器
-slug: /develop-environment/the-node-browser
-source_path: reference/hde/the_nodebrowser.md
+title: Regions / 区块
+slug: /language/regions
+source_path: reference/language/regions.md
 source_blob: 3f9a1c…
 status: translated
 last_synced: 2026-08-12
@@ -148,7 +148,7 @@ right-flanking：它前面若是标点，后面就必须是空白或标点。写
 - 全角括号 `（）` 内外不加。
 - 数字与中文之间**加**。
 
-这条**交给 `gb:fmt` 自动处理，不要靠人工自查** —— 任何需要每页自查的排版规则最终都会失守。
+这条交给脚本查，不要靠人工自查 —— 任何需要每页自查的排版规则最终都会失守。用翻译 skill 自带的 `check-spacing.py`（见 `.claude/skills/graybook-translate/`）。
 
 ## 11. 不译清单
 
@@ -171,7 +171,7 @@ right-flanking：它前面若是标点，后面就必须是空白或标点。写
 **英文是正名，中文是释义。** 上游的标题文字原样放在前面，中文译名跟在 ` / ` 后面，锚点保持英文不变：
 
 ```markdown
-## Data Hubs / 数据枢纽 {#data-hubs}
+## Datatype Patch / 类型草图 {#datatype-patch}
 ## Operation Applications / Operation 应用 {#operation-applications}
 ```
 
