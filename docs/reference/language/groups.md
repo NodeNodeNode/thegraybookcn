@@ -2,9 +2,9 @@
 title: Groups / group patch
 slug: /language/groups
 source_path: reference/language/groups.md
-source_blob: 3bdef26b53cfa2a142af79bd2af6f0ca410601fb
+source_blob: ccf7c1e910698c456447645fb68231615f5ae150
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/groups.html)

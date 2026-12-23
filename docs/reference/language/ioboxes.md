@@ -2,9 +2,11 @@
 title: IOBoxes / 输入输出盒子
 slug: /language/ioboxes
 source_path: reference/language/ioboxes.md
-source_blob: 7e7bb1d754be9705bc207a72570d431b31e8ca5e
+source_blob: c193902c0879be5f339b3492ee926be5327c3c39
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 上游删掉了「负号要写成 ±1」这条提示
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/ioboxes.html)
@@ -39,7 +41,6 @@ IOBox 是 “Input/Output boxes”（输入输出盒子）的简称：既可以�
 
 :::note
 你也可以直接输入算式，比如 “1/3”，它会立刻求值并把结果填进 IOBox。
-不过要输入负号，比如 “-1”，你得写成 “±1”。
 :::
 
 * 按住右键上下拖动，可以连续改变数值

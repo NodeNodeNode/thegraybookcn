@@ -2,9 +2,9 @@
 title: Text / 文本
 slug: /explanations/text
 source_path: introduction/lo_9_1_text.md
-source_blob: f36ccafee281c7416893e779a998c5d8011844e5
+source_blob: 4f3e5a886b32228ecae901dbcb67d20f2bbcc4dd
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_9_1_text.html)

@@ -2,9 +2,9 @@
 title: The Patch Explorer / 草图浏览器
 slug: /language/patch-explorer
 source_path: reference/language/patch-explorer.md
-source_blob: a4d0f245483fb510f77699559f73c0a2f672ef3e
+source_blob: 408bc214dbf7623768ddf5344dff6af5fb655d7b
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/patch-explorer.html)

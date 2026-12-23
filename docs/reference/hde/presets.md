@@ -2,9 +2,9 @@
 title: Presets & Transitions / 预设与过渡
 slug: /develop-environment/presets
 source_path: reference/hde/presets.md
-source_blob: 6240aa71ea7f2a5afb5243029f61f7982361f227
+source_blob: 7ffacb47ef54ee9c6c9e5b0b9e2e4eb317755f75
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/presets.html)

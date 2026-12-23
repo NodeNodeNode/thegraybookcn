@@ -2,9 +2,9 @@
 title: Data and Mutability / 数据与可变性
 slug: /explanations/data-and-mutability
 source_path: introduction/mut.md
-source_blob: a4d9b01b24ad3c1c9328ae682ca5565a1f3651bd
+source_blob: 1b9b28216142a572dbe9b794a15a1374d99ef13c
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/mut.html)

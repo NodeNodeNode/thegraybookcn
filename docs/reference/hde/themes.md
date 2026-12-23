@@ -2,9 +2,9 @@
 title: Themes / 主题
 slug: /develop-environment/themes
 source_path: reference/hde/themes.md
-source_blob: 5650c3b75ea3793768512d54f86a536941d4bbf9
+source_blob: 7914ce034d1410f8d5fc64d89d883ea39953b59c
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
 ---
 
 vvvv 编辑器支持主题。点右上角的 ![](https://thegraybook.vvvv.org/images/hde/settings-icon.png) 菜单（<span class="keyseq"><kbd>Ctrl</kbd><kbd>F1</kbd></span>），可以在深色和亮色主题之间快速切换：

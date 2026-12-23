@@ -2,9 +2,9 @@
 title: Choosing a Code Editor / 选一个代码编辑器
 slug: /extending/code-editors
 source_path: reference/extending/code-editors.md
-source_blob: c986c491a1d032693c94ee0d5f7ae03662745e0b
+source_blob: 3428f3c1c55fd5f8275e2bf7da75f56462e6bf0d
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/code-editors.html)

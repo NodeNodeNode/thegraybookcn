@@ -2,9 +2,9 @@
 title: Introduction for Creative Coders / 写给 creative coders
 slug: /getting-started/introduction-for-creative-coders
 source_path: reference/getting-started/cc/introduction-for-creative-coders.md
-source_blob: b105c5ae7e41b6e24dff374d5fe7db9837e89cb2
+source_blob: 87b508bd0c881526539e693d51f3ac644b7411fb
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/getting-started/cc/introduction-for-creative-coders.html)
@@ -26,7 +26,7 @@ vvvv 用在很多领域：生成艺术、交互设计、数据可视化、计算
 - [cables](https://cables.gl/)
 - [Isadora](https://troikatronix.com/)
 - [Max](https://cycling74.com/)
-- [PD](http://puredata.info/)
+- [PD](https://puredata.info)
 - [TouchDesigner](https://derivative.ca/)
 - [Vuo](https://vuo.org/)
 
@@ -86,7 +86,7 @@ VL（vvvv 用的语言）不是那种只能拼现成积木、想扩展却无从�
 
 ### Write your own nodes / 自己写节点 {#write-your-own-nodes}
 
-有些东西 —— 比如底层算法 —— 确实还是写文本更顺手。[节点可以](../../extending/overview.md)用纯 C# 或 F# 写，不需要任何 vvvv 专有的样板代码。也正因如此，[NuGet](http://nuget.org) 上的任何 .NET 库你都能直接拿来用。
+有些东西 —— 比如底层算法 —— 确实还是写文本更顺手。[节点可以](../../extending/overview.md)用纯 C# 或 F# 写，不需要任何 vvvv 专有的样板代码。也正因如此，[NuGet](https://nuget.org) 上的任何 .NET 库你都能直接拿来用。
 
 ## What you may miss / 你可能会怀念的东西 {#what-you-may-miss}
 

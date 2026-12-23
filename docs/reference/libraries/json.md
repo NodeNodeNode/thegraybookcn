@@ -2,9 +2,9 @@
 title: JSON / JSON
 slug: /libraries/json
 source_path: reference/libraries/json.md
-source_blob: dc4d4e9cb7c728cf0d29008cf564c1b1d2f36979
+source_blob: 713a7356c9f7152bf4eac354c5e65275293c6ab2
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/json.html)

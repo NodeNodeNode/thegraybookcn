@@ -2,9 +2,9 @@
 title: Nodes / 节点
 slug: /explanations/looking-at-nodes
 source_path: introduction/lo_4_lookingAtNodes.md
-source_blob: 63972ad30476f5dc3b5d003a5139f3cfa5824b5b
+source_blob: 7ad4d23ad7b3fa04c86dc3fbc074a070d983f1c1
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_4_lookingAtNodes.html)

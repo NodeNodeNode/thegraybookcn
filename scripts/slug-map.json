@@ -34,8 +34,6 @@
   "fileOverrides": {
     "reference/hde/the_nodebrowser.md": "develop-environment/the-node-browser",
     "reference/hde/the_channelbrowser.md": "develop-environment/the-channel-browser",
-    "reference/hde/project_structure.md": "develop-environment/project-structure",
-    "reference/hde/navigating_a_project.md": "develop-environment/navigating-a-project",
     "reference/hde/findinghelp.md": "develop-environment/finding-help",
     "reference/hde/showandtell.md": "develop-environment/show-and-tell",
     "reference/hde/overview.md": "develop-environment/overview",

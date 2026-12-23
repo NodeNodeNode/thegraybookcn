@@ -2,14 +2,14 @@
 title: Editing shaders / 编辑着色器
 slug: /libraries/3d/editing-shaders
 source_path: reference/libraries/3d/editing-shaders.md
-source_blob: 20902442adcad79fdf5fad1040ed703965a10236
+source_blob: f4cc69900c92f10ea7b0327463c894beb1be9915
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/3d/editing-shaders.html)
 
-着色器用 [SDSL（英文）](https://doc.stride3d.net/latest/en/manual/graphics/effects-and-shaders/shading-language/index.html)编写，它是 [HLSL（英文）](http://msdn.microsoft.com/en-us/library/windows/desktop/bb509561%28v=vs.85%29.aspx)的一个超集。
+着色器用 [SDSL（英文）](https://doc.stride3d.net/latest/en/manual/graphics/effects-and-shaders/shading-language/index.html)编写，它是 [HLSL（英文）](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics)的一个超集。
 
 vvvv 不自带着色器编辑器，你可以用任何自己喜欢的文本编辑器 —— 只要把 `.sdsl` 这个文件后缀关联到它就行。之后你在某个着色器节点上右键 → Open，代码就会在指定的编辑器里打开。每当你保存这个文件，这个着色器节点就会更新。
 

@@ -2,9 +2,9 @@
 title: Getting Started / 开始
 slug: /getting-started/
 source_path: reference/getting-started/overview.md
-source_blob: d198a604921900819b38f0dfb5529dd7948491f8
+source_blob: 5db7a0bd3af8b4d254fcba4b1fb16ec3add08c82
 status: translated
-last_synced: '2026-08-14'
+last_synced: '2026-12-23'
 ---
 
 想认真玩一下 vvvv？来对地方了。

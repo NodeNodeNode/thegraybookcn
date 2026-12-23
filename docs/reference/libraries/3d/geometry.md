@@ -2,9 +2,9 @@
 title: Geometry / 几何
 slug: /libraries/3d/geometry
 source_path: reference/libraries/3d/geometry.md
-source_blob: b1dce403becf822aca1666418daa77fa600372cd
+source_blob: 7b40260b6369108b6b33a0f920b01c9c5afa23d1
 status: translated
-last_synced: '2026-08-14'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/3d/geometry.html)
@@ -12,7 +12,7 @@ last_synced: '2026-08-14'
 ## Rhino.3dm {#rhino3dm}
 
 用来读写 Rhino 的 `*.3dm` 文件。
-NuGet：[VL.Rhino.3dm](https://www.nuget.org/packages/VL.Rhino.3dm)
+Pack：[VL.Rhino.3dm](https://www.nuget.org/packages/VL.Rhino.3dm)
 
 ## See also / 另见 {#see-also}
 

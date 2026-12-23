@@ -2,9 +2,9 @@
 title: Bindings / 绑定
 slug: /develop-environment/bindings
 source_path: reference/hde/bindings.md
-source_blob: 8577eacd11b7fe8be514c06659639129f176daa0
+source_blob: 8d97876cbb67ab09249320cc293e26869cd343c0
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/bindings.html)

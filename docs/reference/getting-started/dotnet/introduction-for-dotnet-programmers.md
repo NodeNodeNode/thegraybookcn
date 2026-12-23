@@ -2,9 +2,9 @@
 title: Introduction for .NET programmers / 写给 .NET 开发者
 slug: /getting-started/introduction-for-dotnet-programmers
 source_path: reference/getting-started/dotnet/introduction-for-dotnet-programmers.md
-source_blob: 174e9934ed5c09f3ceeb9545c600a3c8e33b475c
+source_blob: e3ded90783c84e7970546153c07292d59caad9ef
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/getting-started/dotnet/introduction-for-dotnet-programmers.html)
@@ -54,4 +54,4 @@ C# 里的 foreach 一次只能遍历一个集合，而 VL 里你可以同时遍�
 
 你可能还想了解怎么[扩展 vvvv](../../extending/overview.md)，以及看看我们的[示例库](https://github.com/vvvv/vl.demolib) —— 里面有用 C# 和 F# 为 VL 编写节点的例子。
 
-还有疑问？去[论坛](http://forum.vvvv.org)或[聊天室](https://app.element.io/#/room/#vvvv:matrix.org)提问。
+还有疑问？去[论坛](https://forum.vvvv.org)或[聊天室](https://app.element.io/#/room/#vvvv:matrix.org)提问。

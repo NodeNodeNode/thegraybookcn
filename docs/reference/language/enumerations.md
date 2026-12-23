@@ -2,9 +2,9 @@
 title: Enumerations / 枚举
 slug: /language/enumerations
 source_path: reference/language/enumerations.md
-source_blob: 1e42df1afe314dcdda3dc2232e24277419368516
+source_blob: 175e09f51d3c721a304d99068ab641ecce8946f6
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/enumerations.html)

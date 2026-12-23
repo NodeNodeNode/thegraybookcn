@@ -2,18 +2,21 @@
 title: Libraries / 节点库
 slug: /libraries/
 source_path: reference/libraries/overview.md
-source_blob: ca41048670d26d3f8d8df854abf81c82335221cd
+source_blob: 99b12cf6ffe0ae1d5a201695dff8fca2deac411a
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 节点库改称 Pack，安装和使用改看 Packman
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/overview.html)
 
-VL 的功能被组织成一个个节点库，也叫 NuGet 包，或者干脆叫 “pack”。它们并非全都随 vvvv 发布，但都很容易装上。其中大多数是开源的，而且有不少是由和你一样的 vvvv 用户提供和维护的。想纵览有哪些可用，见：
+VL 的功能被组织成一个个节点库，也叫 Pack。它们并非全都随 vvvv 发布，但都很容易装上。其中大多数是开源的，而且有不少是由和你一样的 vvvv 用户提供和维护的。想纵览有哪些可用，见：
 
-VL NuGet 的在线浏览器：**http://vvvv.org/packs**
+<!-- gb-ignore T1 链接文字是网址 vvvv.org/packs 本身，不是术语 -->
+VL Pack 的在线浏览器：**[vvvv.org/packs](https://vvvv.org/packs)**
 
-想了解怎么在 vvvv 里使用 NuGet，参阅[管理 NuGet](/develop-environment/managing-nugets) 这篇文档，或者看 [HowTo Use NuGets（英文）](https://youtu.be/-U_kUQ3VDog) 这个视频。
+想了解怎么在 vvvv 里使用 Pack，去看 [Packman](/develop-environment/packman)。
 
 ## The VL.CoreLib / VL.CoreLib {#the-vlcorelib}
 

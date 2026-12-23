@@ -2,9 +2,9 @@
 title: Extending vvvv / 扩展 vvvv
 slug: /extending/
 source_path: reference/extending/overview.md
-source_blob: 636a652d4e7d4afa13dfd827b6098bf6adbe6982
+source_blob: f58323cd1576def79a51cb6daeee8a5b76fa8fc2
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/overview.html)
@@ -27,7 +27,7 @@ vvvv 很容易用你自己的节点和节点库来扩展。方法如下：
 * [Aspect](/extending/aspects)
 * [设计指南](/extending/design-guidelines)
 * [提供帮助文档](/extending/providing-help)
-* [发布 NuGet](/extending/publishing)
+* [发布 Pack](/extending/publishing)
 
 ## Extending the vvvv editor / 扩展 vvvv 编辑器 {#extending-the-vvvv-editor}
 

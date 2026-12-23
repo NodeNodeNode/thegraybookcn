@@ -2,9 +2,9 @@
 title: Introduction for vvvv beta users / 写给 vvvv beta 用户
 slug: /getting-started/introduction-for-vvvv-beta-users
 source_path: reference/getting-started/beta/introduction-for-vvvv-beta-users.md
-source_blob: d86e5fcfa06a9ba48b465c5eaf9102f2cf78bbba
+source_blob: 80eefb48d6b70574a31232f70467f7a7b5687ebe
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/getting-started/beta/introduction-for-vvvv-beta-users.html)

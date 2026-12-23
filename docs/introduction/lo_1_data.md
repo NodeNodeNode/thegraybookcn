@@ -2,9 +2,9 @@
 title: Data and Data Types / 数据与数据类型
 slug: /explanations/data-and-data-types
 source_path: introduction/lo_1_data.md
-source_blob: ff025754b1ebed2cefe89a97b7259b3d2c85c552
+source_blob: 3890c81f0ac6598834724e1a08e92a5c7621f85e
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_1_data.html)

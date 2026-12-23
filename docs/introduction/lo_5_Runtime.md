@@ -2,9 +2,9 @@
 title: The running System / 运行中的系统
 slug: /explanations/the-running-system
 source_path: introduction/lo_5_Runtime.md
-source_blob: 79f8133f055ab13d39e8b78f6c1f91458479af3e
+source_blob: f184c6306a45e57b32a209f951d847b48f2f4aaa
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_5_Runtime.html)

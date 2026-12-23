@@ -2,9 +2,9 @@
 title: Categories / 目录
 slug: /language/categories
 source_path: reference/language/categories.md
-source_blob: c175c6ed2d7de278bd9d2b581e23f3f4666340e6
+source_blob: f76a3e85c9b3dd86cd00651f367d8a0c9cc1e2d6
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/categories.html)

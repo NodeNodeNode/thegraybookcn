@@ -2,16 +2,18 @@
 title: The Node Browser / 节点浏览器
 slug: /develop-environment/the-node-browser
 source_path: reference/hde/the_nodebrowser.md
-source_blob: 7c055580659a269a205620e2c88e404c0438e14d
+source_blob: 3cb17f180aae9ee18ff8b30bf33ab364b06cd215
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: NuGet 改称 Pack；「引用 Pack」一节按 8.0 界面重写
 ---
 
 在草图上任意位置左键双击打开节点浏览器，你会看到：
 
 * 语言基元（Node、Input、IOBox……）
 * 顶层节点分类的列表（2D、3D、Animation……）
-* 可用 NuGet 的列表（VL）
+* 你收藏的、以及当前已引用的 Pack 列表
 
 <img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Nodebrowser.png" height="460" />
 
@@ -35,7 +37,7 @@ last_synced: '2026-10-25'
 底部两个圆圈是另外两个过滤器：
 
 - 纳入内部节点（只在本文档内可见的那些）
-- 纳入外部节点（来自引用的 .dll 和 NuGet）
+- 纳入外部节点（来自引用的 Pack 和 .dll）
 
 ![](https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Filter2.png)
 
@@ -54,7 +56,7 @@ last_synced: '2026-10-25'
 
 <img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Icon-Category.png" height="20" /> 分类
 
-<img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Icon-Nuget.png" height="20" /> NuGet 包
+<img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Icon-Nuget.png" height="20" /> Pack
 
 节点：
 
@@ -108,33 +110,15 @@ VL 里的节点按分类组织成一棵层级树。点任何一个分类就进�
 
 很多基元在节点浏览器里选好要创建之后，可以直接给它起名。针脚和 Pad 还能反过来用：先在节点浏览器里输入名字，再点 Pin／Pad，创建出来的元素就已经带着你要的名字了。
 
-## Referencing packs / 引用包 {#referencing-packs}
+## Referencing Packs / 引用 Pack {#referencing-packs}
 
-所有[可用的包](https://vvvv.org/packs/)都能直接在节点浏览器里引用，不用绕道 [Packman](packman.md)。
+除了用 [Packman](packman.md)，你也可以直接在节点浏览器里添加对某个 Pack 的引用。
 
-在节点浏览器里输入任意一个包的名字，选中，就完事了：
+<img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Nugets.png" height="460" />
 
-<video width="100%" controls autoPlay muted loop>
-  <source src="https://thegraybook.vvvv.org/images/reference/hde/packman-nfc.mp4" type="video/mp4" />
-</video>
+输入任意一个 Pack 的名字，选中，就完事了。Pack 一旦被引用，它的所有节点都会出现在节点浏览器里。
 
-这一步到底做了什么？两件事：
-
-- 下载这个包的[首选版本](packman.md#preferred-version-of-a-pack)
-- 把这个版本引用到当前 VL 文档
-
-想把包移除？同样的办法：
-
-<video width="100%" controls autoPlay muted loop>
-  <source src="https://thegraybook.vvvv.org/images/reference/hde/packman-nfc2.mp4" type="video/mp4" />
-</video>
-
-那什么时候还需要 [Packman](packman.md) 呢？
-
-- 搜索包
-- 了解某个 VL 包的更多信息
-- 调整已引用包的版本
-- 搜索并引用 .NET 的 NuGet（也就是并非专为 VL 制作的包）
+想再去掉这个 Pack，点节点浏览器里它那一项旁边的小 “X” 就行。
 
 ## Nodes that only differ by Signature / 只有签名不同的节点 {#nodes-that-only-differ-by-signature}
 
@@ -149,13 +133,13 @@ VL 里的节点按分类组织成一棵层级树。点任何一个分类就进�
 * 挑一个节点签名 —— 相当于一次选定好几个针脚
 * 一个一个针脚地挑，像多选题那样
 
-#### Choose a node signature / 挑一个节点签名 {#choose-a-node-signature}
+### Choose a node signature / 挑一个节点签名 {#choose-a-node-signature}
 
 这个例子里能看到三个条目，对应三个可用的节点：
 
 ![](https://user-images.githubusercontent.com/575557/200342798-ecf5e1c0-ba9b-4e97-adbc-3bb549f74a8a.png)
 
-#### Choose single pins / 一个一个针脚地挑 {#choose-single-pins}
+### Choose single pins / 一个一个针脚地挑 {#choose-single-pins}
 
 这套流程是这样走的：
 

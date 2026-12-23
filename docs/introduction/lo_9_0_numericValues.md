@@ -2,9 +2,9 @@
 title: Numeric Values / 数值
 slug: /explanations/numeric-values
 source_path: introduction/lo_9_0_numericValues.md
-source_blob: f9787aa9ff5564ea015d6561463d66fac1d0259f
+source_blob: 595878480893593feecdcbe004bebce9e0e9bace
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_9_0_numericValues.html)

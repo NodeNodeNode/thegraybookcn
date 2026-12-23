@@ -2,9 +2,9 @@
 title: Using .NET Libraries / 使用 .NET 库
 slug: /extending/using-net-libraries
 source_path: reference/extending/using-net-libraries.md
-source_blob: 91ab4e6c7e3c8f93fd244e0cf63d2e8c0360bdff
+source_blob: e971c7aa86c60d4d0401755f02a91665cff63ac6
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/using-net-libraries.html)

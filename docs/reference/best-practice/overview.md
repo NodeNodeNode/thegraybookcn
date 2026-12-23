@@ -2,9 +2,11 @@
 title: Best Practice / 最佳实践
 slug: /best-practice/
 source_path: reference/best-practice/overview.md
-source_blob: 813921015ed0a692e2149acb69284a4647127a50
+source_blob: 108a586f60acb16f7c5f656bbc5822a84e8e42dd
 status: translated
-last_synced: '2026-08-13'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: General 加入「便携版 vvvv」，Development 加入「项目配置」两篇新文章
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/best-practice/overview.html)
@@ -15,6 +17,7 @@ last_synced: '2026-08-13'
 
 * [在 Arm CPU 上运行 vvvv](/best-practice/vvvv-on-arm)
 * [在 Mac 上运行 vvvv](/best-practice/vvvv-on-mac)
+* [便携版 vvvv](/best-practice/portable-vvvv)
 
 ## 3d Rendering / 3D 渲染 {#3d-rendering}
 
@@ -29,5 +32,6 @@ last_synced: '2026-08-13'
 
 ## Development / 开发 {#development}
 
+* [项目配置](/best-practice/project-setup)
 * [部署到树莓派](/best-practice/raspberry-pi)
 * [用 Git 做版本管理](/best-practice/version-control)

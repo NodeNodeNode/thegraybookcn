@@ -2,9 +2,9 @@
 title: Design Guidelines / 设计指南
 slug: /extending/design-guidelines
 source_path: reference/extending/design-guidelines.md
-source_blob: e3b70f2cacf75856ac99562640ea5cd57b15fe0c
+source_blob: 3718b6616a4cd848c3be132da3df82fc67b42829
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/design-guidelines.html)
@@ -284,9 +284,9 @@ Reset 永远优先于其他输入（在过程浏览器里排最下）
 
 由于在 .NET 里（目前）没法把类型标记为不可变，你可以在把类型导入 VL 时这么标记。
 
-## Nugets / NuGet {#nugets}
+## Packs {#packs}
 
-除了帮助文档以外，不要在任何构成某个 NuGet 的 .vl 文档里引用你自己的那个 NuGet。
+除了帮助文档以外，不要在任何构成某个 Pack 的 .vl 文档里引用你自己的那个 Pack。
 
 ### Tests / 测试 {#tests}
 

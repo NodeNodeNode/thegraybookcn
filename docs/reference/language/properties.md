@@ -2,9 +2,9 @@
 title: Properties / 参数
 slug: /language/properties
 source_path: reference/language/properties.md
-source_blob: a0997b51de59ab8abda1f7bea5b67d765520b347
+source_blob: 4f3a04446ee1d28d743fa300d64d8600f3f27382
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/properties.html)

@@ -7,7 +7,7 @@
 翻译时不需要通读本表 —— `gb:termcard` 会针对当前页面生成一份不超过 30 条的术语卡。
 本表用于查阅与审校。
 
-共 61 条，其中待拍板 0 条。
+共 73 条，其中待拍板 0 条。
 
 
 | 英文 | 中文 | 状态 | 规则 | 说明 |
@@ -39,7 +39,8 @@
 | `category` | 目录 | 已拍板 | 禁用：类别目录 | 指 VL 里节点的归类层级。现有译文 13 处用「目录」，C# 那页写成「类别目录」 属离群值。注意不要和文件系统的目录混淆，必要时写「节点目录」。 |
 | `library` | 节点库 | 已拍板 | 禁止裸用英文 | 中文语境里不要裸用 Library。指 NuGet 包形态的第三方库时也用「节点库」。 |
 | `editor extension` | 编辑器扩展 | 已拍板 | 禁用：编辑环境扩展 | 现有译文标题用「编辑器扩展」、正文链接用「编辑环境扩展」，取前者。 |
-| `NuGet` | （保留 NuGet / NuGets） | 保留英文 | — | 现有译文有 nuget 22 处、Nuget 14 处、NuGet 6 处三种写法。统一为官方写法 NuGet（复数 NuGets）。检查器会跳过代码块与链接地址，nuget.org 这类不受影响。 |
+| `NuGet` | （保留 NuGet / NuGets） | 保留英文 | — | 现有译文有 nuget 22 处、Nuget 14 处、NuGet 6 处三种写法。统一为官方写法 NuGet（复数 NuGets）。检查器会跳过代码块与链接地址，nuget.org 这类不受影响。 2026-12：上游从 vvvv 8.0 起把「VL 的 NuGet」改叫 pack（见下一条）。NuGet 只在 指 NuGet 这个包管理系统本身、或 nuget.org 上的通用 .NET 包时才用。 |
+| `pack` | （保留 Pack / Packs） | 保留英文 | — | 上游 2026-11（e01b8fa「nuget is now pack」）起，VL 的 NuGet 统一改叫 pack， 界面上有 Packs 分区、packs 浏览器、local packs 等。保留英文，与 Operation / Pad / Spread 同一策略，大写成 Pack。不译作「包」：「包」已经是 package 的通用译法 （包仓库、源码包、包管理器），混用会让读者分不清这是 vvvv 的概念还是泛指； 也不译作「扩展包」，那会和编辑器扩展（Extensions）撞（--noextensions 的说明里 「编辑器扩展包」指的正是扩展，不是 pack，所以没把它列进 forbid）。2026-12-23 由 RED 拍板。 Packman 是界面名，照旧写 Packman，标题沿用「包管理器」。 |
 | `dependency` | 依赖 | 已拍板 | 首次出现用双语并列 | — |
 | `project` | 项目 | 已拍板 | — | — |
 | `tag` | 标签 | 已拍板 | — | — |
@@ -61,6 +62,17 @@
 | `adaptive` | 自适应 | 已拍板 | — | 指 VL 的 adaptive 节点体系（每个类型都能实现同一个节点签名）。 注意目录名 `Advanced`、`Math.Adaptive` 这类是界面上的字面值，保留英文。 |
 | `node factory` | 节点工厂 | 已拍板 | 首次出现用双语并列 | — |
 | `boygrouping` | （保留 Boygrouping / boygrouping / boygroup / Boygroup） | 保留英文 | — | vvvv 的分布式渲染功能。保留英文：beta 时代社区就这么叫，界面图标、论坛、 上游文档里也都是这个词。页面标题写「Boygrouping / 分布式渲染」，正文不译。 2026-10-25 翻 hde/boygrouping 页时由 RED 拍板。 |
+| `control point` | 控制点 | 已拍板 | — | 区块边框上进出数据的点。现有译文一直这么用，2026-12 补入表。 |
+| `smell` | （保留 smell） | 保留英文 | — | 上游拿它统称 Advanced / Experimental / Obsolete / Internal / Hidden 这组节点标记， 与代码里的 [Smell] 特性同名，保留英文；每页首次出现时括注这五个标记。 2026-12 随 changelog/8.x.md 入表。 |
+| `choice provider` | 选项提供者 | 已拍板 | 首次出现用双语并列 | 8.0 新功能：给字符串输入针脚提供随上下文变化的候选值。与 resource provider → 资源提供者 同一译法；代码里的 ChoiceProvider / IChoiceProvider 照写。 2026-12 两位译者分别用了「选项提供者」和保留英文，统一为前者。 |
+| `pin editor` | 针脚编辑器 | 已拍板 | — | 8.0 新功能（language/nodes.md 的 Pin editors 一节），与「针脚」一脉相承。 |
+| `sub-pack` | 子 Pack | 已拍板 | — | 承接 pack 保留英文的决定；见 extending/creating.md 的 vl.subs.json。 |
+| `Trusted Publishing` | （保留 Trusted Publishing） | 保留英文 | — | nuget.org 的功能名与菜单名，保留英文，首次出现括注「可信发布」。 |
+| `Reference Manager` | 引用管理器 | 已拍板 | — | 8.0 新增的窗口（Shift F3），见 hde/keyboard-shortcuts.md。 |
+| `locked pack` | 锁定的 Pack | 已拍板 | — | Packman 里原来的 Built-in packs，8.0 起叫 Locked packs。 |
+| `Self-contained` | （保留 Self-contained） | 保留英文 | — | 导出选项名，保留英文；正文按需解释为「自带 .NET 运行时」。 |
+| `Satori GC` | （保留 Satori GC） | 保留英文 | — | .NET 的一种垃圾回收器名，保留英文。 |
+| `package source` | 包源 | 已拍板 | — | 与「包仓库」（package repository）同一套词；NuGet 语境里 source 惯译「源」。 nuget.config 里的 <packageSources> 指的就是它。2026-12 随 project-setup.md 新译入表。 |
 | `package repository` | 包仓库 | 已拍板 | — | 沿用 compilation.md 已有的译法。`--package-repositories` 是命令行参数， 保留英文原样。「源码包仓库」= source package-repository，同一套词。 |
 | `wrapper` | 包装器 | 已拍板 | 首次出现用双语并列 | 动词 wrap 译「包装」。指把第三方 .NET 库裹成 VL 友好形态的那一层。 |
 | `border control point` | 边界控制点 | 已拍板 | 首次出现用双语并列 | 区块边框上那些让数据进出的控制点。上游正文里大量简写为 BCP， 译文首次出现给出全称并标注 BCP，之后沿用 BCP —— 一页里出现几十次， 全写中文会把句子压垮。 |

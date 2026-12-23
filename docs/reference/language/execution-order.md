@@ -2,9 +2,9 @@
 title: Execution Order / 执行顺序
 slug: /language/execution-order
 source_path: reference/language/execution-order.md
-source_blob: 4e6cc044575a147508a12ce94607cb61a5ba79a0
+source_blob: 2f35dd8f36773de227ef98c3936dc9d2966a03fc
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/execution-order.html)

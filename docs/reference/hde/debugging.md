@@ -2,9 +2,9 @@
 title: Debugging / 调试
 slug: /develop-environment/debugging
 source_path: reference/hde/debugging.md
-source_blob: 2ccafe04a6bc64f4233021a8035ad0dacfe6c3b1
+source_blob: 4cb4b2d7353c3aa008407dcc4c1212db9a0fb29d
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/debugging.html)

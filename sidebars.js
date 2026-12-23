@@ -139,18 +139,10 @@ module.exports = {
         },
         {
           "type": "doc",
-          "id": "reference/hde/project_structure",
-          "label": "文件结构",
+          "id": "reference/hde/the_nodebrowser",
+          "label": "节点浏览器",
           "customProps": {
-            "en": "Project Structure"
-          }
-        },
-        {
-          "type": "doc",
-          "id": "reference/hde/navigating_a_project",
-          "label": "文件导航",
-          "customProps": {
-            "en": "Navigating a Project"
+            "en": "Node Browser"
           }
         },
         {
@@ -163,47 +155,50 @@ module.exports = {
         },
         {
           "type": "doc",
-          "id": "reference/hde/the_nodebrowser",
-          "label": "节点浏览器",
-          "customProps": {
-            "en": "The NodeBrowser"
-          }
-        },
-        {
-          "type": "category",
-          "label": "通道浏览器",
-          "items": [
-            {
-              "type": "doc",
-              "id": "reference/hde/presets",
-              "label": "预设与过渡",
-              "customProps": {
-                "en": "Presets"
-              }
-            },
-            {
-              "type": "doc",
-              "id": "reference/hde/bindings",
-              "label": "绑定",
-              "customProps": {
-                "en": "Bindings"
-              }
-            }
-          ],
-          "customProps": {
-            "en": "The ChannelBrowser"
-          },
-          "link": {
-            "type": "doc",
-            "id": "reference/hde/the_channelbrowser"
-          }
-        },
-        {
-          "type": "doc",
           "id": "reference/hde/finders",
           "label": "查找",
           "customProps": {
             "en": "Finders"
+          }
+        },
+        {
+          "type": "doc",
+          "id": "reference/hde/solution-explorer",
+          "label": "方案浏览器",
+          "customProps": {
+            "en": "Solution Explorer"
+          }
+        },
+        {
+          "type": "doc",
+          "id": "reference/hde/documentation",
+          "label": "文档窗口",
+          "customProps": {
+            "en": "Documentation Window"
+          }
+        },
+        {
+          "type": "doc",
+          "id": "reference/hde/settings",
+          "label": "设置",
+          "customProps": {
+            "en": "Settings"
+          }
+        },
+        {
+          "type": "doc",
+          "id": "reference/hde/themes",
+          "label": "主题",
+          "customProps": {
+            "en": "Themes"
+          }
+        },
+        {
+          "type": "doc",
+          "id": "reference/hde/findinghelp",
+          "label": "寻求帮助",
+          "customProps": {
+            "en": "Finding Help"
           }
         },
         {
@@ -245,6 +240,43 @@ module.exports = {
         },
         {
           "type": "doc",
+          "id": "reference/hde/exporting",
+          "label": "导出应用",
+          "customProps": {
+            "en": "Exporting Applications"
+          }
+        },
+        {
+          "type": "category",
+          "label": "通道浏览器",
+          "items": [
+            {
+              "type": "doc",
+              "id": "reference/hde/presets",
+              "label": "预设与过渡",
+              "customProps": {
+                "en": "Presets"
+              }
+            },
+            {
+              "type": "doc",
+              "id": "reference/hde/bindings",
+              "label": "绑定",
+              "customProps": {
+                "en": "Bindings"
+              }
+            }
+          ],
+          "customProps": {
+            "en": "Channel Browser"
+          },
+          "link": {
+            "type": "doc",
+            "id": "reference/hde/the_channelbrowser"
+          }
+        },
+        {
+          "type": "doc",
           "id": "reference/hde/boygrouping",
           "label": "Boygrouping"
         },
@@ -258,66 +290,10 @@ module.exports = {
         },
         {
           "type": "doc",
-          "id": "reference/hde/managing-nugets",
-          "label": "管理 NuGet",
-          "customProps": {
-            "en": "Managing NuGets"
-          }
-        },
-        {
-          "type": "doc",
           "id": "reference/hde/showandtell",
           "label": "分享作品",
           "customProps": {
             "en": "Show & Tell"
-          }
-        },
-        {
-          "type": "doc",
-          "id": "reference/hde/exporting",
-          "label": "导出应用",
-          "customProps": {
-            "en": "Exporting Applications"
-          }
-        },
-        {
-          "type": "doc",
-          "id": "reference/hde/documentation",
-          "label": "文档窗口",
-          "customProps": {
-            "en": "Documentation Window"
-          }
-        },
-        {
-          "type": "doc",
-          "id": "reference/hde/solution-explorer",
-          "label": "方案浏览器",
-          "customProps": {
-            "en": "Solution Explorer"
-          }
-        },
-        {
-          "type": "doc",
-          "id": "reference/hde/settings",
-          "label": "设置",
-          "customProps": {
-            "en": "Settings"
-          }
-        },
-        {
-          "type": "doc",
-          "id": "reference/hde/themes",
-          "label": "主题",
-          "customProps": {
-            "en": "Themes"
-          }
-        },
-        {
-          "type": "doc",
-          "id": "reference/hde/findinghelp",
-          "label": "寻求帮助",
-          "customProps": {
-            "en": "Finding Help"
           }
         },
         {
@@ -512,9 +488,9 @@ module.exports = {
       "label": "节点库",
       "items": [
         {
-          "type": "doc",
-          "id": "reference/libraries/referencing",
-          "label": "引用节点库",
+          "type": "link",
+          "label": "包管理器",
+          "href": "/develop-environment/packman",
           "customProps": {
             "en": "Referencing Libraries"
           }
@@ -629,6 +605,14 @@ module.exports = {
             },
             {
               "type": "doc",
+              "id": "reference/libraries/3d/projectionmapping",
+              "label": "投影映射",
+              "customProps": {
+                "en": "Projection Mapping"
+              }
+            },
+            {
+              "type": "doc",
               "id": "reference/libraries/3d/virtual-reality",
               "label": "虚拟现实",
               "customProps": {
@@ -716,17 +700,17 @@ module.exports = {
         {
           "type": "doc",
           "id": "reference/extending/contributing",
-          "label": "为已有节点库贡献",
+          "label": "为 Pack 贡献代码",
           "customProps": {
-            "en": "Contributing to a Library"
+            "en": "Contributing to a Pack"
           }
         },
         {
           "type": "doc",
           "id": "reference/extending/creating",
-          "label": "创建新节点库",
+          "label": "创建新 Pack",
           "customProps": {
-            "en": "Creating a new Library"
+            "en": "Creating a new Pack"
           }
         },
         {
@@ -772,9 +756,9 @@ module.exports = {
         {
           "type": "doc",
           "id": "reference/extending/publishing",
-          "label": "发布 NuGet",
+          "label": "发布 Pack",
           "customProps": {
-            "en": "Publishing NuGets"
+            "en": "Publishing Packs"
           }
         },
         {
@@ -812,6 +796,14 @@ module.exports = {
           "label": "在 Mac 上运行",
           "customProps": {
             "en": "Running vvvv on a Mac"
+          }
+        },
+        {
+          "type": "doc",
+          "id": "reference/best-practice/portable-vvvv",
+          "label": "便携版 vvvv",
+          "customProps": {
+            "en": "Portable vvvv"
           }
         },
         {
@@ -856,10 +848,10 @@ module.exports = {
         },
         {
           "type": "doc",
-          "id": "reference/best-practice/raspberry-pi",
-          "label": "部署到树莓派",
+          "id": "reference/best-practice/project-setup",
+          "label": "项目配置",
           "customProps": {
-            "en": "Deploying to a Raspberry Pi"
+            "en": "Project Setup"
           }
         },
         {
@@ -868,6 +860,22 @@ module.exports = {
           "label": "用 Git 做版本管理",
           "customProps": {
             "en": "Version Control using Git"
+          }
+        },
+        {
+          "type": "doc",
+          "id": "reference/best-practice/raspberry-pi",
+          "label": "部署到树莓派",
+          "customProps": {
+            "en": "Deploying to a Raspberry Pi"
+          }
+        },
+        {
+          "type": "doc",
+          "id": "reference/best-practice/ptp",
+          "label": "高精度时钟（PTP）",
+          "customProps": {
+            "en": "High Precision Clock (PTP)"
           }
         }
       ],
@@ -1062,6 +1070,11 @@ module.exports = {
     }
   ],
   "changelog": [
+    {
+      "type": "doc",
+      "id": "changelog/8.x",
+      "label": "8.x"
+    },
     {
       "type": "doc",
       "id": "changelog/7.x",

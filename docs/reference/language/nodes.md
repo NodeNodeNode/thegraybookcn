@@ -2,9 +2,11 @@
 title: Nodes / 节点
 slug: /language/nodes
 source_path: reference/language/nodes.md
-source_blob: d48be22f836484b445456ec46abc5f5c007f5422
+source_blob: c26acd42483e5df8dff3379c6f3a12a4d87b25e6
 status: translated
-last_synced: '2026-08-13'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 新增「针脚编辑器」一节：没接线的针脚直接右键调值
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/nodes.html)
@@ -71,6 +73,18 @@ Class Operation 节点属于某个 Class，并在这个 Class 上工作。它们
 ## Optional Pins on Nodes / 节点上的可选针脚 {#optional-pins-on-nodes}
 
 节点可以带默认不显示的针脚。右键点节点、按 Configure，会弹出一个小检查器，在那里显示或隐藏可选针脚。
+
+## Pin editors / 针脚编辑器 {#pin-editors}
+
+基本类型（string、int、float……）的输入针脚没接线时，可以直接用右键调它的值，操作方式和 [IOBox](ioboxes.md) 一样。
+
+这些值默认不显示在草图里。针脚画得比较大，就说明它的值不是该类型的默认值。
+
+也可以给单个针脚打开 `Show in patch` 开关，让它的值显示在草图里：
+
+![](https://thegraybook.vvvv.org/images/reference/language/pin-editor.png)
+
+带[选项提供者](../extending/writing-nodes.md#choice-providers)（choice provider）的 string 针脚，这个选项默认就是打开的。
 
 ## Pin groups / 针脚组 {#pin-groups}
 

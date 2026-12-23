@@ -2,9 +2,9 @@
 title: Spreads and Other Collections / Spread 与其他集合
 slug: /explanations/spreads-and-other-collections
 source_path: introduction/lo_9_2_Spreads.md
-source_blob: d55d3e502ce5c338c5046fb3ef2413c51936dd87
+source_blob: e1d425b966b274afb6e5fad6cb686f0eab529917
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_9_2_Spreads.html)

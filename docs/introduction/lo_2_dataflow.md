@@ -2,9 +2,9 @@
 title: Data Flow / 数据流
 slug: /explanations/data-flow
 source_path: introduction/lo_2_dataflow.md
-source_blob: 34db1c2c10f7bde24c45cad99d4eb7edb8151e5f
+source_blob: 85803360baa697b41405fd481eb8df01d9b38c30
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_2_dataflow.html)

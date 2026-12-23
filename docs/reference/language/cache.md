@@ -2,9 +2,9 @@
 title: The Cache region / Cache 区块
 slug: /language/cache
 source_path: reference/language/cache.md
-source_blob: 13bfb8d5274bb64c40b43ad73a509970794e8f23
+source_blob: 316f917395b85733932998ff0f6acd4b94fb517b
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/cache.html)

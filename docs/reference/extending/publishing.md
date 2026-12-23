@@ -1,10 +1,12 @@
 ---
-title: Publishing a NuGet / 发布 NuGet
+title: Publishing Packs / 发布 Pack
 slug: /extending/publishing
 source_path: reference/extending/publishing.md
-source_blob: 373e622d411c9db03920ef83507d1614102c462c
+source_blob: 561f5f52dea153014580dbf096358b7175d08f51
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 新增 Trusted Publishing：无需 API key 即可发布到 nuget.org
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/publishing.html)
@@ -40,13 +42,13 @@ GitHub Action 是一些用途明确的小脚本，用来把仓库上的任务自
 
 ```yaml
 - name: Publish VL Nuget
-    uses: vvvv/PublishVLNuget@1.0.43
+    uses: vvvv/PublishVLNuget@1.1.0
     with:
     csproj: src\VL.MyLib.csproj
     nuspec: deployment\VL.MyLib.nuspec
     icon-src: https://foo.bar/icon.png
     icon-dst: ./deployment/nugeticon.png
-    nuget-key: ${{ secrets.NUGET_KEY }}
+    nuget-user: ${{ secrets.NUGET_USER }}
 ```
 
 这个 action 能处理的全部输入参数，见它的 [GitHub 仓库（英文）](https://github.com/vvvv/PublishVLNuget#inputs)。
@@ -96,7 +98,7 @@ nuspec 文件装着这个 NuGet 的元数据：版本、作者、依赖，同时
 ```yaml
 (...)
 - name: Publish VL Nuget
-    uses: vvvv/PublishVLNuget@1.0.43
+    uses: vvvv/PublishVLNuget@1.1.0
     with:
     (...)
     icon-src: https://wwww.url.to/nugeticon.png
@@ -110,7 +112,7 @@ nuspec 文件装着这个 NuGet 的元数据：版本、作者、依赖，同时
 ```yaml
 (...)
 - name: Publish VL Nuget
-    uses: vvvv/PublishVLNuget@1.0.43
+    uses: vvvv/PublishVLNuget@1.1.0
     with:
     (...)
     icon-src: https://wwww.url.to/nugeticon.png
@@ -149,12 +151,12 @@ nuspec 文件里的路径，相对的是这个文件自己所在的位置。
 ```yaml
 (...)
 - name: Publish VL Nuget
-    uses: vvvv/PublishVLNuget@1.0.28
+    uses: vvvv/PublishVLNuget@1.1.0
     with:
     csproj: src\Whatever\Whatever.csproj
     icon-src: https://wwww.url.to/nugeticon.png
     icon-dst: ./deployment/nugeticon.png
-    nuget-key: ${{ secrets.NUGET_KEY }}
+    nuget-user: ${{ secrets.NUGET_USER }}
 ```
 
 而你的 Visual Studio 配置长这样：
@@ -164,7 +166,50 @@ Visual Studio
 
 ## Using the Action / 使用这个 Action {#using-the-action}
 
+工作流要发布你的插件，得先向 nuget.org 证明它有这个权限。有两种办法：
+
+* [Trusted Publishing](#setting-up-trusted-publishing)（可信发布）：你告诉 nuget.org 哪个仓库、哪个工作流可以发布你的包。哪儿都不用存密钥。
+* [API key](#getting-a-nugetorg-api-key)：你创建一个长期有效的 key，存进仓库的 secrets。要发布到 nuget.org 以外的 NuGet 源（比如 GitHub Packages 或私有源），就用这种办法（见这个 action 的 `nuget-feed` [输入参数（英文）](https://github.com/vvvv/PublishVLNuget#inputs)）。
+
+两者选一个就够了。
+
+### Setting up Trusted Publishing / 配置 Trusted Publishing {#setting-up-trusted-publishing}
+
+nuget.org 把 [Trusted Publishing（英文）](https://learn.microsoft.com/en-us/nuget/nuget-org/trusted-publishing)称作更好的发包方式，因为你再也不用管理长期有效的 API key 了。取而代之的是：工作流每次运行时，我们的 action 都会向 nuget.org 要一个临时 key，只在一小时内有效。没什么要复制，没什么会泄露，也没什么要续期。
+
+下面这几步带你走完 nuget.org 的配置。开始之前，请确认你有一个可用的账号并已登录 nuget.org。
+
+1. 点右上角你的用户名
+2. 在弹出的菜单里点 `Trusted Publishing`
+3. 点 `+ Create`
+4. 在 `Policy Name` 下随便填一个方便你认出这条策略的名字，比如仓库名
+5. 在 `Package Owner` 下按你的情况选对选项：如果这个包该归属于你所在的某个组织而不是你个人，现在就选那个组织
+6. 在 `CI/CD Provider` 下选 `GitHub Actions`
+7. 在 `Repository Owner` 下填仓库所属的 GitHub 用户或组织
+8. 在 `Repository` 下填仓库名
+9. 在 `Workflow File` 下填工作流文件名 —— 照本指南走的话就是 `main.yml`。只填文件名，不带 `.github/workflows/` 路径
+10. `Environment` 留空，除非你的工作流用了 GitHub Actions 的 environment
+11. 在 `Select Scopes` 下确认勾上了 `Push` 和 `Push new packages and package versions`
+12. 在 `Glob Patterns and Packages` 下填 `*`，允许这个包所有者名下的所有包；或者填你的包 ID，只允许这一个
+13. 点 `Create`
+
+接着把你的 nuget.org 用户名加进仓库的 secrets。做法请参阅 GitHub 文档的[这一页（英文）](https://docs.github.com/en/actions/reference/encrypted-secrets#creating-encrypted-secrets-for-a-repository)。记住你这个 secret 的名字，下一步创建工作流文件时会用到。我们建议就叫它 `NUGET_USER`。
+
+:::note
+用户名指的是你 nuget.org 个人资料上的名字，**不是你的邮箱地址**。而且必须是创建这条策略的那个用户 —— 哪怕包归属于某个组织。
+:::
+
+:::note
+新建的策略可能只临时生效 7 天，私有仓库通常会这样。在这 7 天内跑一次工作流，策略就永久生效了。错过了的话，可以在 `Trusted Publishing` 页面上重新开始 7 天计时。
+:::
+
+:::note
+我们的 action 只在 nuget.org 上支持 Trusted Publishing。其他 NuGet 源请按下文用 API key。
+:::
+
 ### Getting a nuget.org API key / 取得 nuget.org 的 API key {#getting-a-nugetorg-api-key}
+
+如果你要发布到 nuget.org 以外的 NuGet 源，或者用不了 Trusted Publishing，可以改用 API key。这种情况下可以跳过上一节。
 
 下面这几步带你走完 nuget.org 的配置。开始之前，请确认你有一个可用的账号并已登录 nuget.org。
 
@@ -186,7 +231,7 @@ Visual Studio
 
 在你仓库的 `.github/workflows` 目录里新建一个 `main.yml` 文件。你的仓库结构应该长这样：
 
-```
+```text
 ├── .github
 │   └── workflows
 │       └── main.yml
@@ -221,18 +266,23 @@ on:
 jobs:
   build:
     runs-on: windows-latest
+    permissions:
+      id-token: write
+      contents: read
     steps:
     - name: Git Checkout
       uses: actions/checkout@master
     
     - name: Setup MSBuild.exe
-      uses: microsoft/setup-msbuild@v2
+      uses: microsoft/setup-msbuild@v3
 
     - name: Setup Nuget.exe
-      uses: nuget/setup-nuget@v2.0.0
+      uses: nuget/setup-nuget@v4.0
 ```
 
 `on` 一节描述这个工作流在什么条件下被触发。这里我们指定：当 `main` 上有新提交时触发，**除非**改的是 `README.md`。
+
+`permissions` 一节只有 Trusted Publishing 才需要。`id-token: write` 让工作流能向 nuget.org 证明自己的身份。一旦设置了权限，默认权限就没了，所以还得加上 `contents: read`，git checkout 才能照常工作。如果你用 API key，整节都可以省掉。
 
 接着，在我们的 job 里加三个 action：
 
@@ -245,20 +295,22 @@ jobs:
 
 ```yaml
 - name: Publish VL Nuget
-    uses: vvvv/PublishVLNuget@1.0.43
+    uses: vvvv/PublishVLNuget@1.1.0
     with:
     csproj: src\VL.MyLib.csproj
     nuspec: deployment\VL.MyLib.nuspec
     icon-src: https://foo.bar/nugeticon.png
     icon-dst: ./nugeticon.png
-    nuget-key: ${{ secrets.NUGET_KEY }}
+    nuget-user: ${{ secrets.NUGET_USER }}
 ```
 
 :::note
 工作流文件里的路径，相对的是你仓库的根目录！
 :::
 
-想知道 `{{ secrets.NUGET_KEY }}` 是什么？见[取得 nuget.org 的 API key](#getting-a-nugetorg-api-key)。
+想知道 `{{ secrets.NUGET_USER }}` 是什么？见[配置 Trusted Publishing](#setting-up-trusted-publishing)。
+
+如果你用的是 API key，把最后一行换成 `nuget-key: ${{ secrets.NUGET_KEY }}`，并参阅[取得 nuget.org 的 API key](#getting-a-nugetorg-api-key)。
 
 ### Push! / 推送！ {#push}
 
@@ -269,9 +321,9 @@ jobs:
 ![](https://thegraybook.vvvv.org/images/libraries/publishing_workflow_run_report.png)
 工作流运行报告
 
-### Categorize the pack / 给包归类 {#categorize-the-pack}
+### Categorize the pack / 给 Pack 归类 {#categorize-the-pack}
 
-想让你在 nuget.org 上公开的包出现在[包浏览器](http://vvvv.org/packs)里，请确认：
+想让 nuget.org 上的 Pack 出现在[包浏览器](https://vvvv.org/packs)里，请确认：
 
-* 你的包带一个 “VL” 标签
-* 你把自己的包加进了[精选节点库清单](https://github.com/vvvv/PublicContent/blob/master/Libraries.xml)—— 这份清单定义了浏览器里用的分类。注意：一个 NuGet 可以出现在多个分类里！
+* 这个 Pack 带一个 “VL” 标签 —— 这样它就会出现，但只在 “Unsorted” 分类里
+* 这个 Pack 被加进了[精选节点库清单](https://github.com/vvvv/PublicContent/blob/master/Libraries.xml)—— 这份清单定义了浏览器里用的分类。注意：一个 Pack 可以出现在多个分类里！

@@ -2,9 +2,9 @@
 title: App Health / 应用健康
 slug: /develop-environment/debugging-app-health
 source_path: reference/hde/debugging-apphealth.md
-source_blob: 8db428461202293c66a66e6c8b8264b6cb6d99ab
+source_blob: 8b6f4c6eea57fb445609bba32b76b18d1b870049
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/debugging-apphealth.html)

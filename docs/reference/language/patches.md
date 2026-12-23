@@ -2,9 +2,9 @@
 title: Patches / 草图
 slug: /language/patches
 source_path: reference/language/patches.md
-source_blob: fe98615c6f5ac2d95587eab574abd6f3c7427e9e
+source_blob: a16b1e7b2ff00ac3aa3909b99a3876aa779ee871
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/patches.html)
@@ -14,7 +14,7 @@ last_synced: '2026-08-12'
 * 类型草图（Datatype Patches）
 * 定义草图（Definition Patches）
 
-每个 VL 文档都有两个主草图，可以从[文档菜单](../hde/navigating_a_project.md)进入：
+每个 VL 文档都有两个主草图，可以从[文档菜单](../hde/solution-explorer.md#documents)进入：<!-- 上游这条链接指向已删除的 navigating_a_project.md；8.0 起文档相关的入口在方案浏览器里 -->
 
 * **Application 草图**：类型草图的一种特殊形式
 * **Definitions 草图**：所有定义草图的根

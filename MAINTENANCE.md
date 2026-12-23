@@ -90,6 +90,21 @@ npm run gb:touch reference/hde/exporting.md
 >
 > `--all` 只在一种情况下是对的：你确认这批改动对译文没有影响（比如上游只动了英文的错别字）。
 
+### 4½. 记给读者看：首页「最近更新」
+
+如果这页的**中文正文有实质变化**（补了一节、改了说法、新译整页），再记一句给读者看的说明：
+
+```bash
+npm run gb:note reference/hde/packman.md "8.0 起 NuGet 改称 Pack；Packman 界面全面改版"
+npm run gb:note changelog/8.x.md "新译：vvvv gamma 8.0 / 8.1 发布说明"
+```
+
+它在 frontmatter 里写 `content_updated`（今天）和 `update_note`。首页的「最近更新」在构建时自动收集这两个字段（`plugins/recent-updates.js`），列出**最近一轮**更新的全部页面，不用手改首页。
+
+* **只 touch 不 note**：上游只是整容（补 alt 文本、改标题层级、http→https）。否则一次整容几十页同时上首页，真正的更新反而被淹掉。
+* 说明写读者会看到什么新东西，40 字以内；新译整页以「新译：」开头，首页会排在前面。
+* 「一轮」按日期算。同一轮的页面最好同一天 note；那一轮不足 6 页时首页会把上一轮也带上。
+
 ### 5. 提交前跑门槛
 
 ```bash
@@ -126,7 +141,10 @@ git -C .upstream log --follow --diff-filter=RD -- <旧路径>
 ```
 
 * **改名** → 改我们译文 frontmatter 里的 `source_path`，然后 `gb:touch`
-* **删除** → 我们这页也删掉，并确认没有别的页面还链着它（`npm run build` 会拦）
+* **删除** → 我们这页也删掉，并确认没有别的页面还链着它（`npm run build` 会拦）；
+  再把它登记进 [`translation/retired-pages.json`](translation/retired-pages.json)，指向接手那部分内容的页面 ——
+  构建时会给本站旧网址和上游旧路径各放一个跳转页，外部链接和书签不会 404。
+  同时从 `sidebar-labels.json`、`scripts/slug-map.json` 里删掉对应条目
 
 ⚠️ 改 `source_path` 时，**不要顺手改 `slug`** —— slug 是对外 URL，改了会断掉外部链接和搜索引擎收录。路径服务于同步，URL 服务于读者，两件事解耦。
 
@@ -187,6 +205,7 @@ npm run build
 | `npm run gb:status` | 全局：覆盖率、谁过期、谁失联 |
 | `npm run gb:diff [路径]` | **上游改了什么** —— 跟进的起点 |
 | `npm run gb:touch <路径>` | 跟进完了，回填账本 |
+| `npm run gb:note <路径> "说明"` | 正文有实质变化时，记一句上首页「最近更新」 |
 | `npm run gb:termcard <路径>` | 翻某页之前，生成术语卡 |
 | `npm run gb:check-terms` | 术语一致性 |
 | `npm run gb:check-anchors` | 锚点 |

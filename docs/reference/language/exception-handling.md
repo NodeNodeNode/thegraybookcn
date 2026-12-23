@@ -2,9 +2,9 @@
 title: Exception Handling / 异常处理
 slug: /language/exception-handling
 source_path: reference/language/exception-handling.md
-source_blob: 150192a31261a5df4adad61b61ba4a6c380c0463
+source_blob: 230848f1b82ae35486cb26fd1331ef77df101fcd
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/exception-handling.html)

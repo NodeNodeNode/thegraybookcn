@@ -2,9 +2,9 @@
 title: Collections / 集合
 slug: /libraries/collections
 source_path: reference/libraries/collections.md
-source_blob: 0714a25d82e5c677c6b0ba103f2455f91014fe4d
+source_blob: 6bb5535141554c4af87e009a8254d0a8803d06c6
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/collections.html)

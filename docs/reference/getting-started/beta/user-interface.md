@@ -11,7 +11,7 @@ last_synced: '2026-08-12'
 
 ## Main Menu / 主菜单 {#main-menu}
 
-VL 里没有中键呼出的主菜单。所有主要功能都藏在左上角那个灰色的 `Quad Menu` 后面。Quad 菜单旁边是文档菜单，放的是和当前文档有关的条目。见[文件导航](../../hde/navigating_a_project.md)。
+VL 里没有中键呼出的主菜单。所有主要功能都藏在左上角那个灰色的 `Quad Menu` 后面。Quad 菜单旁边是文档菜单，放的是和当前文档有关的条目。见[方案浏览器](../../hde/solution-explorer.md)。<!-- 上游这条链接指向已删除的 navigating_a_project.md -->
 
 ## The NodeBrowser / 节点浏览器 {#the-nodebrowser}
 

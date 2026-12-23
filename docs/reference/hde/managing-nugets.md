@@ -2,12 +2,20 @@
 title: Managing NuGets / 管理 NuGet
 slug: /develop-environment/managing-nugets
 source_path: reference/hde/managing-nugets.md
-source_blob: 4620dc93249b84a5dd593a7a6ccf0ed4efdb48f2
+source_blob: a2e5fcf7f452ffed2877addb5e1ad07239737b09
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 标注本页只适用于旧版，8.0 起请看 Packman
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/managing-nugets.html)
+
+:::note
+**vvvv gamma 8.0 及之后**的最新文档，见 [Packman](packman.md)。
+
+下面的内容**只适用于 vvvv gamma < 7.x**！
+:::
 
 ![](https://thegraybook.vvvv.org/images/libraries/vl-Dependencies-ManageNugets-Commandline.png)
 通过命令行安装一个 NuGet
@@ -36,7 +44,7 @@ AppData\Local\vvvv\gamma\nugets
 
 `nuget install vl.opencv`
 
-**通过命令行装完之后，当前文档并不会自动引用它。** 它此时只是出现在[依赖菜单](navigating_a_project.md)的 NuGet 列表里而已。不过如果这个 NuGet 带了帮助文件，那些文件已经会出现在[帮助面板](findinghelp.md)里了。
+**通过命令行装完之后，当前文档并不会自动引用它。** 它此时只是出现在[依赖菜单](packman.md#managing-references)<!-- 上游这条链接指向已删除的 navigating_a_project.md；8.0 起引用管理在 Packman 里 -->的 NuGet 列表里而已。不过如果这个 NuGet 带了帮助文件，那些文件已经会出现在[帮助面板](findinghelp.md)里了。
 
 :::note
 想把已装的 NuGet 更新到最新版，再跑一次 install 命令就行。你的包目录里可以同时存在同一个 NuGet 的多个版本，VL 总是用最新的那个。旧版本如果不再需要，得手动删。

@@ -2,9 +2,9 @@
 title: Models and Meshes / 模型与网格
 slug: /libraries/3d/models
 source_path: reference/libraries/3d/models.md
-source_blob: eff5ee6b758978e697508f283b090ee14f9a96d6
+source_blob: 0dde137a26296aefbd2d8b9bc4bd5a80cb348559
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/3d/models.html)

@@ -2,9 +2,11 @@
 title: Video Playback / 播放视频
 slug: /best-practice/video-playback
 source_path: reference/best-practice/video-playback.md
-source_blob: ab98a3aaf1bb871f1aff58d33ca937acdc10f678
+source_blob: 982fdda543146e2ee34fd8f2f33f56e940b1d631
 status: translated
-last_synced: '2026-08-13'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: VL.Video、VL.HapPlayer 改称 Pack；不再说 VL.Video 随 vvvv 发布
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/best-practice/video-playback.html)
@@ -16,9 +18,9 @@ vvvv 提供了两条截然不同的视频播放路子：
 
 ## Video files / 视频文件 {#video-files}
 
-* 引用 VL.Video 这个 NuGet（随 vvvv 发布），就会带来 **VideoPlayer** [Video] 节点
+* 引用 VL.Video 这个 Pack，就会带来 **VideoPlayer** [Video] 节点
 * 这个节点开箱即可播放相当广泛的[视频容器和编解码器（英文）](https://docs.microsoft.com/en-us/windows/win32/medfound/supported-media-formats-in-media-foundation)
-* 如果你缺了播放所需的某些编解码器，看看这个 [Mediafoundation 编解码器包](http://codecguide.com/media_foundation_codecs.htm)里有没有
+* 如果你缺了播放所需的某些编解码器，看看这个 [Mediafoundation 编解码器包](https://codecguide.com/media_foundation_codecs.htm)里有没有
 * 这个节点的用例请查阅帮助面板
 
 ### 优点 {#advantages}
@@ -34,7 +36,7 @@ vvvv 提供了两条截然不同的视频播放路子：
 * 没有网络同步
 
 :::note
-要播放 [HAP 视频文件](http://hap.video)，需要第三方的 [VL.HapPlayer](https://www.nuget.org/packages/VL.HapPlayer/) NuGet。
+要播放 [HAP 视频文件](https://hap.video)，需要第三方的 [VL.HapPlayer](https://www.nuget.org/packages/VL.HapPlayer/) 这个 Pack。
 :::
 
 ## Image sequences / 图像序列 {#image-sequences}

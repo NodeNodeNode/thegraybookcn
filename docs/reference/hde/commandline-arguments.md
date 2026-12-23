@@ -2,9 +2,11 @@
 title: Commandline Arguments / 命令行参数
 slug: /develop-environment/commandline-arguments
 source_path: reference/hde/commandline-arguments.md
-source_blob: a0354cc90024df3c2d31bab972b7c48b61573b60
+source_blob: b1de3e173785f6c14a5097f715e8fd13c95abcdf
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 新增 Boygroup 参数；包仓库参数可指向 .nupkg 文件夹
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/commandline-arguments.html)
@@ -22,6 +24,9 @@ last_synced: '2026-10-25'
 | 不加载编辑器扩展包 | `--noextensions` |
 | 把启动阶段的问题记到 `%UserProfile%\Documents\vvvv\gamma\vvvv.log` | `--log` |
 | 启用 VL.Stride 的 GPU 调试，见 [GPU 调试](/libraries/3d/gpu-debugging) | `--renderdoc` 和 `--debug-gpu` |
+| [Boygroup](boygrouping.md) 服务器 | `--bind IP[:OptionalPort]` |
+| Boygroup 客户端 | `--server IP[:OptionalPort]` |
+| Boygroup 工作目录 | `--working-directory "path\to\directory"` |
 
 例如：
 
@@ -35,10 +40,9 @@ vvvv.exe -o "c:\myproject\foo.vl"
 
 | 作用 | 参数 |
 |---|---|
-| 替换 NuGet 的默认全局位置 | `--nuget-path` + 目录路径 |
-| VL 查找包时使用的包仓库列表。在[参与节点库开发](/extending/contributing)时最有用 | `--package-repositories` + 分号分隔的包仓库目录列表 |
-| 要写进所生成的 NuGet.config 的路径列表，dotnet 会用它来构建生成出来的项目 | `--export-package-sources` + 分号分隔的、含 .nupkg 文件的目录列表 |
-| 让某些节点库退出「默认只读」，以便修改它们。详见[可编辑的包](../language/compilation.md#editable-packages) | `--editable-packages` + 分号分隔的包列表，支持通配符，如 `VL.IO.*` |
+| 替换 Pack 解压到的文件夹（默认是全局的 NuGet 包文件夹）。导出时也会用它 | `--nuget-path` + 目录路径 |
+| 包仓库列表：可以是单个源码包的文件夹、包含多个源码包的文件夹，或者包含 .nupkg 文件的文件夹。见[开发时使用本地 Pack](../best-practice/project-setup.md#local-packs-during-development) | `--package-repositories` + 分号分隔的路径列表 |
+| 让某些节点库退出「默认只读」，以便修改它们。详见[可编辑的 Pack](../language/compilation.md#editable-packs) | `--editable-packages` + 分号分隔的包列表，支持通配符，如 `VL.IO.*` |
 
 ## vvvvc.exe {#vvvvcexe}
 

@@ -2,9 +2,9 @@
 title: Custom Regions / 自定义区块
 slug: /extending/custom-regions
 source_path: reference/extending/custom-regions.md
-source_blob: 005a4c6ffe9c00c2ab7716919746d093a09aec3e
+source_blob: 00c295d7deee985799179e72a8de437382808e97
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/custom-regions.html)
@@ -150,12 +150,10 @@ VL 为区块开发者提供了好几种这样的回调机制。
 
 #### Current Limitations / 目前的限制 {#current-limitiations}
 
-注意，你的想法目前还是会撞上一些约束 :(
+注意，你的想法目前还是会撞上一些约束：
 
-* 没法定义多种控制点类别（比如 `Accumulator` 和 `Splicer` 同时用）
+* 没法同时定义多种控制点类别（比如 `Accumulator` + `Splicer`）
 * 区块草图内部的针脚不被支持。所以你目前总得用 BCP。绕过这个限制的办法是：检查某个特定名字或类型的 BCP，然后对它做区别处理。
-
-有什么需求请告诉我们：https://github.com/vvvv/VL-Language/issues/51
 
 ## 基于 `IRegion` API {#iregion-api-based}
 

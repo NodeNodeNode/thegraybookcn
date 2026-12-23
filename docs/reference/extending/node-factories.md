@@ -2,9 +2,9 @@
 title: Node Factories / 节点工厂
 slug: /extending/node-factories
 source_path: reference/extending/node-factories.md
-source_blob: 241c208d5633962b87893834f596df5c9bfc6a19
+source_blob: dc969f761f8f42dcd04b2a91b4accf06d7f2bdf3
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/node-factories.html)

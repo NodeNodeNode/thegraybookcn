@@ -2,12 +2,19 @@
 title: NuGet Compatibility Chart / NuGet 兼容性对照表
 slug: /changelog/nuget-compatibility-chart
 source_path: changelog/nuget-compatibility-chart.md
-source_blob: db209476fc4c74b76ddb9beafbe45cb44d6784fa
+source_blob: 2851d056109e62f681559ce4605d308a7a07b4b7
 status: translated
-last_synced: '2026-08-13'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 注明此表只适用于 7.x 及更早；8.0 起改看 Package Constraints
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/changelog/nuget-compatibility-chart.html)
+
+:::note
+下面的信息**只适用于 vvvv gamma 7.x 及更早的版本**！
+8.0 及以后的版本，这些信息改由 [Package Constraints](https://github.com/vvvv/PublicContent/blob/master/package-constraints.txt) 维护！
+:::
 
 不同版本的 vvvv 兼容不同版本的 NuGet。多数时候用某个 NuGet 的最新版就是最好的选择，但尤其是碰上较老的 vvvv 版本时，你可能得退回到某些 NuGet 的特定旧版本。
 

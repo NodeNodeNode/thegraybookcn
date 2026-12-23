@@ -2,9 +2,9 @@
 title: Aspects / Aspect
 slug: /extending/aspects
 source_path: reference/extending/aspects.md
-source_blob: d40105c80b3e665b0bbc3953970299e569d20b6e
+source_blob: b2a65a99295204f78d5a0a2b26186b7c1345ae37
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/aspects.html)

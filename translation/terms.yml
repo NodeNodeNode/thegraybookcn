@@ -226,7 +226,22 @@ terms:
     note: >-
       现有译文有 nuget 22 处、Nuget 14 处、NuGet 6 处三种写法。统一为官方写法
       NuGet（复数 NuGets）。检查器会跳过代码块与链接地址，nuget.org 这类不受影响。
+      2026-12：上游从 vvvv 8.0 起把「VL 的 NuGet」改叫 pack（见下一条）。NuGet 只在
+      指 NuGet 这个包管理系统本身、或 nuget.org 上的通用 .NET 包时才用。
     decided_at: 2026-08-11
+
+  - en: pack
+    status: keep-en
+    case: [Pack, Packs]
+    note: >-
+      上游 2026-11（e01b8fa「nuget is now pack」）起，VL 的 NuGet 统一改叫 pack，
+      界面上有 Packs 分区、packs 浏览器、local packs 等。保留英文，与 Operation / Pad /
+      Spread 同一策略，大写成 Pack。不译作「包」：「包」已经是 package 的通用译法
+      （包仓库、源码包、包管理器），混用会让读者分不清这是 vvvv 的概念还是泛指；
+      也不译作「扩展包」，那会和编辑器扩展（Extensions）撞（--noextensions 的说明里
+      「编辑器扩展包」指的正是扩展，不是 pack，所以没把它列进 forbid）。2026-12-23 由 RED 拍板。
+      Packman 是界面名，照旧写 Packman，标题沿用「包管理器」。
+    decided_at: 2026-12-23
 
   - en: dependency
     zh: 依赖
@@ -396,6 +411,77 @@ terms:
       上游文档里也都是这个词。页面标题写「Boygrouping / 分布式渲染」，正文不译。
       2026-10-25 翻 hde/boygrouping 页时由 RED 拍板。
     decided_at: 2026-10-25
+
+  - en: control point
+    zh: 控制点
+    status: decided
+    note: 区块边框上进出数据的点。现有译文一直这么用，2026-12 补入表。
+    decided_at: 2026-12-23
+
+  - en: smell
+    status: keep-en
+    note: >-
+      上游拿它统称 Advanced / Experimental / Obsolete / Internal / Hidden 这组节点标记，
+      与代码里的 [Smell] 特性同名，保留英文；每页首次出现时括注这五个标记。
+      2026-12 随 changelog/8.x.md 入表。
+    decided_at: 2026-12-23
+
+  - en: choice provider
+    zh: 选项提供者
+    status: decided
+    first_use: true
+    note: >-
+      8.0 新功能：给字符串输入针脚提供随上下文变化的候选值。与 resource provider →
+      资源提供者 同一译法；代码里的 ChoiceProvider / IChoiceProvider 照写。
+      2026-12 两位译者分别用了「选项提供者」和保留英文，统一为前者。
+    decided_at: 2026-12-23
+
+  - en: pin editor
+    zh: 针脚编辑器
+    status: decided
+    note: 8.0 新功能（language/nodes.md 的 Pin editors 一节），与「针脚」一脉相承。
+    decided_at: 2026-12-23
+
+  - en: sub-pack
+    zh: 子 Pack
+    status: decided
+    note: 承接 pack 保留英文的决定；见 extending/creating.md 的 vl.subs.json。
+    decided_at: 2026-12-23
+
+  - en: Trusted Publishing
+    status: keep-en
+    note: nuget.org 的功能名与菜单名，保留英文，首次出现括注「可信发布」。
+    decided_at: 2026-12-23
+
+  - en: Reference Manager
+    zh: 引用管理器
+    status: decided
+    note: 8.0 新增的窗口（Shift F3），见 hde/keyboard-shortcuts.md。
+    decided_at: 2026-12-23
+
+  - en: locked pack
+    zh: 锁定的 Pack
+    status: decided
+    note: Packman 里原来的 Built-in packs，8.0 起叫 Locked packs。
+    decided_at: 2026-12-23
+
+  - en: Self-contained
+    status: keep-en
+    note: 导出选项名，保留英文；正文按需解释为「自带 .NET 运行时」。
+    decided_at: 2026-12-23
+
+  - en: Satori GC
+    status: keep-en
+    note: .NET 的一种垃圾回收器名，保留英文。
+    decided_at: 2026-12-23
+
+  - en: package source
+    zh: 包源
+    status: decided
+    note: >-
+      与「包仓库」（package repository）同一套词；NuGet 语境里 source 惯译「源」。
+      nuget.config 里的 <packageSources> 指的就是它。2026-12 随 project-setup.md 新译入表。
+    decided_at: 2026-12-23
 
   - en: package repository
     zh: 包仓库

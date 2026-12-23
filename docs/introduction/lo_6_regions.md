@@ -2,9 +2,9 @@
 title: Regions / 区块
 slug: /explanations/regions
 source_path: introduction/lo_6_regions.md
-source_blob: ba81b49bd2335661acd08d87205b8bac1d6dd911
+source_blob: 1f836fc4e6508225da3dafa468cfbd48ee8c55ff
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_6_regions.html)

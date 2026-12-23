@@ -2,9 +2,9 @@
 title: GPU Debugging in vvvv / GPU 调试
 slug: /libraries/3d/gpu-debugging
 source_path: reference/libraries/3d/gpu-debugging.md
-source_blob: cceea0ffd2410f86c2d229b68ae3f068d9b83ddf
+source_blob: b50766f8d16a57a73ee6832ae1e6f08e52b983e7
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/3d/gpu-debugging.html)

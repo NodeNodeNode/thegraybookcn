@@ -2,9 +2,9 @@
 title: The language VL / VL
 slug: /language/
 source_path: reference/language/language.md
-source_blob: a62e8d7b42850ca5793fec5b17983f0725c94c19
+source_blob: 1f57c0c4e1dcdb2db7e720e956d0f80b202d5d67
 status: partial
-last_synced: '2026-08-11'
+last_synced: '2026-12-23'
 ---
 
 ## 概要
