@@ -3,6 +3,7 @@ import Layout from '@theme/Layout';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import {useAllDocsData} from '@docusaurus/plugin-content-docs/client';
+import {usePluginData} from '@docusaurus/useGlobalData';
 import sidebars from '@site/sidebars';
 import sections from '@site/translation/navbar-sections.json';
 import styles from './index.module.css';
@@ -98,6 +99,52 @@ function Card({section, blurb, small}) {
   );
 }
 
+/**
+ * 最近更新：最近一轮更新的全部页面。数据来自 plugins/recent-updates.js，
+ * 即各页 frontmatter 里由 npm run gb:note 写入的 content_updated / update_note。
+ * 「一轮」= 同一个日期；那一轮页面太少时把上一轮也带上，免得首页只剩一两行。
+ */
+const MIN_ITEMS = 6;
+
+function useRecentUpdates() {
+  const {items} = usePluginData('recent-updates');
+  const dates = [...new Set(items.map((i) => i.date))];
+  const shown = [];
+  for (const d of dates) {
+    if (shown.length >= MIN_ITEMS) break;
+    shown.push(...items.filter((i) => i.date === d));
+  }
+  // 同一天里新译的页面排前面
+  const isNew = (i) => i.note.startsWith('新译');
+  return shown.sort((a, b) => b.date.localeCompare(a.date) || isNew(b) - isNew(a));
+}
+
+function RecentUpdates() {
+  const items = useRecentUpdates();
+  if (!items.length) return null;
+  return (
+    <section className={styles.section}>
+      <h2 className={styles.sectionTitle}>
+        最近更新
+        <span className={styles.sectionMeta}>Recent updates · 跟进官网 {items[0].date}</span>
+      </h2>
+      <ul className={styles.updates}>
+        {items.map((i) => (
+          <li key={i.slug}>
+            <Link className={styles.update} to={i.slug}>
+              <span className={styles.updateHead}>
+                <span className={styles.updateLabel}>{i.zh}</span>
+                {i.en && <span className={styles.updateEn}>{i.en}</span>}
+              </span>
+              <span className={styles.updateNote}>{i.note}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export default function Home() {
   return (
     <Layout title="欢迎" description="vvvv gamma 中文文档 · 灰皮书">
@@ -141,6 +188,7 @@ export default function Home() {
             })}
           </div>
         </section>
+        <RecentUpdates />
       </main>
     </Layout>
   );
