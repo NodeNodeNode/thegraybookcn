@@ -22,7 +22,7 @@ VL 文档可以引用 3 种不同类型的依赖：
 * .NET NuGet
 * 文件
 
-当一个文档引用了某个依赖，就意味着那个依赖里所有公开的节点都能通过[节点浏览器](/develop-environment/the-node-browser)在这个文档里用上。
+当一个文档引用了某个依赖，就意味着那个依赖里所有公开的节点都能通过 [NodeBrowser](/develop-environment/the-node-browser) 在这个文档里用上。
 
 ## Nugets / NuGet {#nugets}
 

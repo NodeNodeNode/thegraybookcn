@@ -17,16 +17,16 @@ last_synced: '2026-12-23'
 
 ## Accessing nodes / 访问节点 {#accessing-nodes}
 
-每个被引用的 .dll 都会在节点浏览器里显示为一个顶级目录。进去就能浏览这个库的命名空间、类型和 Operation；把鼠标停在某个 Operation 上能读它附带的 xml 文档；点一下就能把它当节点用在草图里。
+每个被引用的 .dll 都会在 NodeBrowser 里显示为一个顶级目录。进去就能浏览这个库的命名空间、类型和 Operation；把鼠标停在某个 Operation 上能读它附带的 xml 文档；点一下就能把它当节点用在草图里。
 
 ![](https://thegraybook.vvvv.org/images/libraries/vl-libraries-using-NodeBrowser.png)
-节点浏览器里，来自 VL.DemoLib.dll 的命名空间 “DemoLib” 显示为一个顶级目录
+NodeBrowser 里，来自 VL.DemoLib.dll 的命名空间 “DemoLib” 显示为一个顶级目录
 
 就这样，几乎任何第三方 .NET 库你都能拿来用，立刻开始打草图。
 
-### Hiding dependencies from the Nodebrowser / 在节点浏览器里隐藏依赖 {#hiding-dependencies-from-the-nodebrowser}
+### Hiding dependencies from the Nodebrowser / 在 NodeBrowser 里隐藏依赖 {#hiding-dependencies-from-the-nodebrowser}
 
-节点浏览器里塞满所有依赖的全部节点，有时会让人喘不过气。用输入框旁边的开关，可以把依赖的节点显示或隐藏。
+NodeBrowser 里塞满所有依赖的全部节点，有时会让人喘不过气。用输入框旁边的开关，可以把依赖的节点显示或隐藏。
 
 ![](https://thegraybook.vvvv.org/images/libraries/vl-libraries-using-NodeBrowser-hideDependencies.png)
 显示／隐藏依赖节点的开关

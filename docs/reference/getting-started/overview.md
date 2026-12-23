@@ -27,7 +27,7 @@ last_synced: '2026-12-23'
 ## Finding Help / 找到帮助 {#finding-help}
 
 * [课程与教程（英文）](https://thegraybook.vvvv.org/index.html#courses)：在线课程和教程视频一览
-* [帮助面板](/develop-environment/finding-help#help-browser)：vvvv 内置，从这里进入教程、示例和更多内容
+* [HelpBrowser](/develop-environment/finding-help#help-browser)：vvvv 内置，从这里进入教程、示例和更多内容
 * [论坛](https://forum.vvvv.org)：还有问题？在这儿问
 * [聊天](https://matrix.to/#/#vvvv-space:matrix.org)：想跟其他 vvvv 用户聊聊？这是我们在 Matrix 上的空间，按主题分了若干房间
 * [商业支持](https://vvvv.org/support/)：商业项目需要定制支持？我们可以帮忙

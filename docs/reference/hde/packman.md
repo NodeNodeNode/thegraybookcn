@@ -1,5 +1,5 @@
 ---
-title: Packman / 包管理器
+title: Packman
 slug: /develop-environment/packman
 source_path: reference/hde/packman.md
 source_blob: f7b1058aafe843fde56718525de9a0d081e579a0
@@ -11,7 +11,7 @@ update_note: 8.0 起改称 Pack；Files 区新增两个开关；内置 Pack 改�
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/packman.html)
 
-包管理器管两件事：
+Packman 管两件事：
 
 - **管理引用**：引用的 Pack、文件（.vl、.dll、.csproj）和 .NET Framework 程序集
 - **浏览 Pack**：VL 和 NuGet 的 **Pack** 就是一组 .vl 和 .dll 文件，点一下就能装上并引用，然后就能用这个 Pack 提供的所有节点
@@ -121,7 +121,7 @@ vvvv 自带一批它自己运行所必需的 Pack。在关于对话框（<span c
 
 ## Preferred version of a pack / Pack 的首选版本 {#preferred-version-of-a-pack}
 
-你可能会问：从节点浏览器直接添加引用、不指定版本时，拿到的到底是哪个版本？答案是 vvvv 对每个 Pack 都有一个「首选版本」的判断，计算方式是：
+你可能会问：从 NodeBrowser 直接添加引用、不指定版本时，拿到的到底是哪个版本？答案是 vvvv 对每个 Pack 都有一个「首选版本」的判断，计算方式是：
 
 - 先假定是这个 Pack 的最新稳定版
 - 查阅 [package-constraints](https://github.com/vvvv/PublicContent/blob/master/package-constraints.txt) 文件，看这个 Pack 对当前运行的 vvvv 版本有没有已知限制
@@ -141,21 +141,21 @@ vvvv 自带一批它自己运行所必需的 Pack。在关于对话框（<span c
 
 nuget.org（vvvv 默认的包仓库）维护着一份清单，列出带有[已知漏洞](https://learn.microsoft.com/en-us/nuget/api/vulnerability-info)的 Pack。
 
-安装 Pack 时 vvvv 会对照这份清单，如果你选的版本有漏洞，它会告诉你。加 Pack 的时候留意一下[日志](debugging-log.md)，注意这类警告：
+安装 Pack 时 vvvv 会对照这份清单，如果你选的版本有漏洞，它会告诉你。加 Pack 的时候留意一下 [Log](debugging-log.md)，注意这类警告：
 
 ![](https://thegraybook.vvvv.org/images/reference/hde/packman-vulnerables.png)
 
 ## Favorites / 收藏 {#favorites}
 
-可用的 Pack 数量庞大，但你多半会发现自己常用的就那么几个。为了让它们更好找，我们加了收藏功能。你可以在 Packman 或帮助面板里给 Pack 加星：
+可用的 Pack 数量庞大，但你多半会发现自己常用的就那么几个。为了让它们更好找，我们加了收藏功能。你可以在 Packman 或 HelpBrowser 里给 Pack 加星：
 
 ![](https://thegraybook.vvvv.org/images/reference/hde/packman-fav.png)
 
-然后在 Packman 的单独列表里、以及节点浏览器里都能快速找到它们：
+然后在 Packman 的单独列表里、以及 NodeBrowser 里都能快速找到它们：
 
 ![](https://thegraybook.vvvv.org/images/reference/hde/packman-fav2.png)
 
-一点提醒：如果你在 8.0 之前用过帮助面板里的收藏，那些不会自动迁移到新系统。
+一点提醒：如果你在 8.0 之前用过 HelpBrowser 里的收藏，那些不会自动迁移到新系统。
 
 ## Support developers / 支持开发者 {#support-developers}
 

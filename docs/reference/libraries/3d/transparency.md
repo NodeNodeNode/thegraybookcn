@@ -15,7 +15,7 @@ last_synced: '2026-08-12'
 
 Stride 的渲染系统有一个专给透明物体的渲染阶段，它紧接在普通的不透明阶段之后被调用。在这个透明阶段里，材质上接了透明特性的物体会被渲染。这些物体会自动按从后到前排序，只从深度缓冲里读、不写入，并以叠加或 alpha 混合的方式覆盖到场景之上。
 
-透明特性有 3 种：**Blend**、**Additive** 和 **Cutoff**。这几种模式及其参数的详细说明见 [Stride 材质文档（英文）](https://doc.stride3d.net/4.0/en/manual/graphics/materials/misc-attributes.html#transparency)。这些材质特性对应的节点，可以在节点浏览器的 `[Materials.MiscAttributes.Transparency]` 目录下找到。
+透明特性有 3 种：**Blend**、**Additive** 和 **Cutoff**。这几种模式及其参数的详细说明见 [Stride 材质文档（英文）](https://doc.stride3d.net/4.0/en/manual/graphics/materials/misc-attributes.html#transparency)。这些材质特性对应的节点，可以在 NodeBrowser 的 `[Materials.MiscAttributes.Transparency]` 目录下找到。
 
 :::note
 如果渲染系统把某个物体挪进了透明渲染阶段，它就不再写入深度缓冲了。这意味着它不会遮挡其他物体。

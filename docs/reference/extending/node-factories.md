@@ -17,7 +17,7 @@ last_synced: '2026-12-23'
 
 ## Basic Components / 基本组件 {#basic-components}
 
-用来把节点列进节点浏览器的：
+用来把节点列进 NodeBrowser 的：
 
 * [IVLNodeDescriptionFactory](https://github.com/vvvv/VL.StandardLibs/blob/main/VL.Core/src/NodeFactory/IVLNodeDescriptionFactory.cs)
 * [IVLNodeDescription](https://github.com/vvvv/VL.StandardLibs/blob/main/VL.Core/src/NodeFactory/IVLNodeDescription.cs)

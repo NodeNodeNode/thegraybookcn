@@ -1,5 +1,5 @@
 ---
-title: Delegates / Delegate
+title: Delegates
 slug: /language/delegates
 source_path: reference/language/delegates.md
 source_blob: 927d33b82ee840b671a18f36ca9b11550baa45e3

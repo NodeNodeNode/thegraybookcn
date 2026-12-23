@@ -1,21 +1,43 @@
 ---
-title: The language VL / VL
+title: The language VL / VL 语言
 slug: /language/
 source_path: reference/language/language.md
 source_blob: 1f57c0c4e1dcdb2db7e720e956d0f80b202d5d67
-status: partial
+status: translated
 last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: '补全「多范式」「类型系统」两节，重译「语言的组成」'
 ---
 
-## 概要
+[源文档地址](https://thegraybook.vvvv.org/reference/language/language.html)
 
-- 关于VL最重要的组件是 *Nodes*（节点） 和 *Links*（连线）。
-- 节点和连线组合在一个画布上，称之为 *Patch*（草图）。
-- 一个或者多个草图保存在一个 *VL Document*（VL文档）中。VL文档被作为文件保存在硬盘中。
-- 每个草图可以定义一个或者多个 Operation。Operation 在别的草图中可以作为节点被调用。
-- 有两种类型的草图。一种可以大概理解为所有的 Operation 的大容器，另一种是数据类型的草图。在数据类型的草图中，它的 Operation 可以通过 *Properties*（参数）来储存或者分享数据。在 Operation 中，参数可以通过 Pad 来定义或者获取到。
-- 一个VL文档A可以引用另外一个VL文档B的数据类型和 Operation（把他们作为节点来使用）。这样的话，文件B就可以称为A的 *Dependency*（依赖）。
-- 草图同样也可以包含 *Regions*（区块）。一个区块可以定义一个新的运算逻辑。在vl中有不同类型的区块。
-- 节点和区块都可以有 *inputs*（输入）和 *outputs*（输出），它们叫做 *Pins*（针脚）。
-- 静态数据可以放置在叫做 *IOBoxes* 的容器中。IOBoxes可以修改一些基本的数据类型，包括 nubmers（数值），text（文本），color（颜色）等等。这些IOBoxes也可以用来显示从上游来的数据。
-- 连线连接着输出到输入。因而连线定义了数据的流向，以及节点们被执行的顺序。
+VL 是 vvvv 所用的语言。下面快速过一遍：
+
+## Language Components / 语言的组成 {#language-components}
+
+* VL 最重要的组成部分是[*Nodes*（节点）](nodes.md)和[连线](links.md)
+* 节点和连线都待在一块画布上，这块画布叫作[*Patch*（草图）](patches.md)
+* 一个 *VL Document*（VL 文档）里装着一个或多个草图。VL 文档以文件形式存在硬盘上
+* 每个草图都可以定义一个或多个 [Operation](operations.md)。在别的草图里，可以把这些 Operation 创建成节点来用
+* 草图分两种：一种只是个容器，装着一些彼此独立的 Operation；另一种本身就是一个数据类型。草图是数据类型时，里面的 Operation 可以借助[参数](properties.md)存储或共享数据；在 Operation 里读取、修改参数，靠的是 [Pad](properties.md#pads)
+* VL 文档 A 可以引用另一个 VL 文档 B，把 B 里的数据类型和 Operation 当节点来用。这时文件 B 就叫作 A 的 *Dependency*（依赖）
+* 草图里还可以有 *Regions*（区块）。区块定义了一个新的计算上下文，而且区块有好几种
+* 节点和区块都可以有输入和输出，统称 *Pins*（针脚）
+* 往 Operation 里填静态数据，用 [IOBox](ioboxes.md)。IOBox 是一些小编辑器，管数字、文本、颜色……这类基本类型。它也能拿来显示上游连进来的任何东西的当前值
+* 连线把数据从输出送到输入。所以 Operation 里数据怎么流、节点按什么顺序执行，都由连线决定
+
+## Multi-Paradigm / 多范式 {#multi-paradigm}
+
+- VL 把数据流、函数式、面向对象编程里大家熟悉的那些概念糅到了一起
+- 采用严格求值
+- 有区块，也就是可视化的代码块（循环、if、Delegate……）
+- 有 *Process nodes*（过程节点），也就是简单的生命周期管理
+- 有自适应节点，也就是特设多态
+
+## The Type System / 类型系统 {#the-type-system}
+
+- VL 是静态类型的
+- 类型推断全自动，像变魔术一样
+- 在语言层面原生支持 *mutable*（可变）和 *immutable*（不可变）数据类型
+- 支持 Generics，也就是参数多态（带有界量化）
+- 还支持接口，也就是子类型多态

@@ -43,7 +43,9 @@ const docId = (rel) => rel.replace(/\.mdx?$/, '');
 // 读者对照官网时认的是英文页名，只给中文就对不上号。中文与英文相同时不挂，免得重复。
 const withEn = (entry, item) => {
   const en = item.label.trim();
-  if (en && en.toLowerCase() !== entry.label.toLowerCase()) entry.customProps = {en};
+  // 比较时忽略大小写和空格：标签就是英文界面名时（NodeBrowser vs Node Browser）不再重复显示
+  const bare = (x) => x.toLowerCase().replace(/\s+/g, '');
+  if (en && bare(en) !== bare(entry.label)) entry.customProps = {en};
   return entry;
 };
 

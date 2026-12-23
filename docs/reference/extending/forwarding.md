@@ -50,16 +50,16 @@ last_synced: '2026-12-23'
 
 创建类型转发有两种方式：
 
-#### 3.1 Drag-Drop from the Solution Explorer / 3.1 从方案浏览器拖放 {#31-drag-drop-from-the-solution-explorer}
+#### 3.1 Drag-Drop from the Solution Explorer / 3.1 从 Solution Explorer 拖放 {#31-drag-drop-from-the-solution-explorer}
 
 1. 打开你想把类型放进去的那个 group
-2. 打开方案浏览器
+2. 打开 Solution Explorer
 3. 选 “.NET Dependencies”
 4. 找到你想转发的类型
 5. 把这个类型拖放进那个 group
 
 ![](https://thegraybook.vvvv.org/images/libraries/vl-libraries-wrapping-dragndrop.png)
-把类型从方案浏览器拖放进 group
+把类型从 Solution Explorer 拖放进 group
 
 #### 3.2 Manually / 3.2 手动 {#32-manually}
 
@@ -69,7 +69,7 @@ last_synced: '2026-12-23'
 4. 在这个草图上设一个 `type-annotation`
 
 ![](https://thegraybook.vvvv.org/images/libraries/vl-libraries-wrapping-Manually.png)
-左：点开 `patch type` 下拉，设为 “Forward”。右：点 `type-annotation`，从节点浏览器里选一个类型
+左：点开 `patch type` 下拉，设为 “Forward”。右：点 `type-annotation`，从 NodeBrowser 里选一个类型
 
 ### Configure Type Forward / 配置类型转发 {#configure-type-forward}
 
@@ -125,7 +125,7 @@ C# 接下来的版本里请留意 `record`，它应该能减轻写不可变类�
 
 每一个类型转发也可以直接暴露出一个过程节点。这与从普通草图里暴露一个[过程节点](/language/nodes#process-nodes)完全一样。
 
-* 在转发里，转到[草图浏览器](/language/patch-explorer)，勾上 “Process Node” 复选框
+* 在转发里，转到 [Patch Explorer](/language/patch-explorer)，勾上 “Process Node” 复选框
 * 然后[手动转发](#forwarding-operations)你这个 C# 类型的一个构造函数
 
 这样你就得到了一个可用的、属于你 C# 类型的过程节点。
@@ -139,7 +139,7 @@ C# 接下来的版本里请留意 `record`，它应该能减轻写不可变类�
 为个别 Operation 创建转发：
 
 1. 打开你想把这个 Operation 放进去的那个类型
-2. 打开方案浏览器
+2. 打开 Solution Explorer
 3. 选 “.NET Dependencies”
 4. 找到你想导入的 Operation
 5. 把这个 Operation 拖放进那个类型
@@ -219,7 +219,7 @@ Show Category 复选框
 
 ### Connect to Signature {#connect-to-signature}
 
-从方案浏览器拖进来准备转发的节点，Connect to Signature 默认开着。它替你省几次点击：自动把节点连到外层签名，效果等同于你为每个针脚都建一个同名针脚再连上。想更手动地控制转发哪些针脚，就关掉它。
+从 Solution Explorer 拖进来准备转发的节点，Connect to Signature 默认开着。它替你省几次点击：自动把节点连到外层签名，效果等同于你为每个针脚都建一个同名针脚再连上。想更手动地控制转发哪些针脚，就关掉它。
 
 在你正在转发的那个节点上右键，选 `Configure > Connect to Signature`。
 

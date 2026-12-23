@@ -123,7 +123,7 @@ Boygrouping 最主要的工作，是把项目的 *Patch*（草图）—— 也�
 
 ![Client ID](https://thegraybook.vvvv.org/images/reference/hde/clientid.png)
 
-如果你不想让 ID 和客户端的 IP 绑在一起，也可以启动每台客户端时，用命令行参数传一个唯一的 ID。怎么解析自定义的命令行参数，可以看[帮助面板](findinghelp.md)里的 “HowTo Use Configuration”。
+如果你不想让 ID 和客户端的 IP 绑在一起，也可以启动每台客户端时，用命令行参数传一个唯一的 ID。怎么解析自定义的命令行参数，可以看 [HelpBrowser](findinghelp.md) 里的 “HowTo Use Configuration”。
 
 ### Debugging / 调试 {#debugging}
 

@@ -64,7 +64,7 @@ VL 为区块开发者提供了好几种这样的回调机制。
 
 通常这类区块只管理用户草图的一个实例。不过你想管理多少个实例都随你。
 
-帮助面板里有一个例子：*Stateful Delegate-based While Loop*。
+HelpBrowser 里有一个例子：*Stateful Delegate-based While Loop*。
 
 ## 基于 `CustomRegion` API {#customregion-api-based}
 
@@ -91,7 +91,7 @@ VL 为区块开发者提供了好几种这样的回调机制。
 
 到这一步为止，工作流和先前「有一个 Delegate 类型的输入针脚」非常相似，只是这一次类型是 `ICustomRegion`。
 
-现在在帮助文档里通过节点浏览器实例化这个新区块，你直接就得到一个区块，什么都不会多问。*嫌节点浏览器没问你要节点还是区块？去看那个区块输入针脚的配置菜单。*
+现在在帮助文档里通过 NodeBrowser 实例化这个新区块，你直接就得到一个区块，什么都不会多问。*嫌 NodeBrowser 没问你要节点还是区块？去看那个区块输入针脚的配置菜单。*
 
 你其实是在对 VL 说：我想定义一个区块，但让我干脆把它打出来。你只要把用户的具体用法交给我 —— 应用侧的一切都告诉我，让我对着琢磨 —— 剩下的我把区块逻辑打出来就行。
 
@@ -161,7 +161,7 @@ VL 7.0 引入了更通用的区块 API `IRegion<TInlay>`，不再有 `ICustomReg
 
 ### 示例 {#examples}
 
-帮助面板的 API / Custom Regions 下现在有一个例子，叫 *IfElse*。它定义了接口 `IIfElsePatch` 充当内嵌草图，带 `Then` 和 `Else` 两个 Operation。打开时创建一份内嵌草图，此后按输入条件调用 `Then` 或 `Else`。
+HelpBrowser 的 API / Custom Regions 下现在有一个例子，叫 *IfElse*。它定义了接口 `IIfElsePatch` 充当内嵌草图，带 `Then` 和 `Else` 两个 Operation。打开时创建一份内嵌草图，此后按输入条件调用 `Then` 或 `Else`。
 
 同一个例子的 C# 写法在这里：https://github.com/vvvv/VL.StandardLibs/blob/main/VL.TestNodes/src/IfElseRegion.cs
 
@@ -173,7 +173,7 @@ VL 7.0 引入了更通用的区块 API `IRegion<TInlay>`，不再有 `ICustomReg
 * 可选：定义一个接口 `IMyPatchInlay`，代表区块的内部。
 * 给你的类加一个叫 `Update` 的 Operation，并确保它属于这个 process。这是当前设计的一条限制／假设，将来可能会放开。
 * 定义一个叫 `SetPatchInlayFactory` 的 Operation，带一个输入 `Patch Inlay Factory`，并标注为 `() -> IMyPatchInlay`。
-* 这个区块现在应该能从节点浏览器里找到了。
+* 这个区块现在应该能从 NodeBrowser 里找到了。
 * `Patch Inlay Factory` 这个针脚可以用来进一步配置支持哪些类型的控制点（或者一个都不支持）。细节见下文。
 * 加上 Operation `AcknowledgeInput` —— 系统会为每一个控制点和连线调用它，把数据送进区块。
 * 加上 Operation `RetrieveOutput` —— 系统会调用它，为每一个控制点取回数据。

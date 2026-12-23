@@ -9,15 +9,15 @@ last_synced: '2026-12-23'
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/properties.html)
 
-数据类型可以用 *Property*（参数）来存放数据。想看一个数据类型有哪些参数，用[草图浏览器](patch-explorer.md)。
+数据类型可以用 *Property*（参数）来存放数据。想看一个数据类型有哪些参数，用 [Patch Explorer](patch-explorer.md)。
 
-*（上游此处待补图：草图浏览器里列出的参数）*
+*（上游此处待补图：Patch Explorer 里列出的参数）*
 
-增删参数都可以在[草图浏览器](patch-explorer.md)里做，不过要*添加*参数的话，通常直接建 Pad 就行了。
+增删参数都可以在 [Patch Explorer](patch-explorer.md) 里做，不过要*添加*参数的话，通常直接建 Pad 就行了。
 
 如果你是从文本编程过来的，可以把参数理解成「变量」—— 但有个重要区别：**每个 Operation 里只能对它写入一次。**
 
-## Pads / Pad {#pads}
+## Pads {#pads}
 
 **Pad 就是草图里的变量。** 在草图里，Pad 用来读取（get）或写入（set）参数。Pad 通过**名字**指向参数，也就是说：**同名的 Pad 指的是同一个参数**。名字区分大小写。
 
@@ -33,17 +33,17 @@ Pad 上方出现一个小三角，提示你草图里还有另一个同名的 Pad
 
 ### Adding Pads / 添加 Pad {#adding-pads}
 
-通过[节点浏览器](../hde/the_nodebrowser.md)添加 Pad 有三种方式：
+通过 [NodeBrowser](../hde/the_nodebrowser.md) 添加 Pad 有三种方式：
 
 1. 先输入你想创建的 Pad 的名字，然后选 `Pad` 这一项
 2. 先选 `Pad` 这一项，然后输入名字
-3. 从节点浏览器里列出的现有参数中直接选一个
+3. 从 NodeBrowser 里列出的现有参数中直接选一个
 
 ### Renaming Pads / 重命名 Pad {#renaming-pads}
 
 双击 Pad 的名字就能改。**注意：重命名只改这一个 Pad**，改完它指向的可能就是另一个参数了。如果新名字对应的参数此前不存在，系统会在这时自动新建一个。
 
-想把所有同名的 Pad 一次性改掉，得去[草图浏览器](patch-explorer.md)里重命名那个**参数**。
+想把所有同名的 Pad 一次性改掉，得去 [Patch Explorer](patch-explorer.md) 里重命名那个**参数**。
 
 ### Anonymous Pads / 匿名 Pad {#anonymous-pads}
 
@@ -93,13 +93,13 @@ Pad 和 IOBox 本质上是同一个东西：IOBox 有一个数值编辑器和一
 
 元数据对那些需要读取参数的系统很有用。目前会用到元数据的有：
 
-- Object Editor：见[帮助面板](../hde/findinghelp.md)里的 “HowTo Build a Custom Editor”
+- Object Editor：见 [HelpBrowser](../hde/findinghelp.md) 里的 “HowTo Build a Custom Editor”
 - Channel Browser
 - Channel Bindings
 
 要给一个参数定义元数据，得先选中指向它的某个 Pad，然后通过 [Inspector（英文）](https://thegraybook.vvvv.org/reference/hde/inspector.html)查看。
 
-想用程序读取元数据，见[帮助面板](../hde/findinghelp.md)里的 “HowTo Reflect over Property Metadata”。
+想用程序读取元数据，见 [HelpBrowser](../hde/findinghelp.md) 里的 “HowTo Reflect over Property Metadata”。
 
 ![](https://thegraybook.vvvv.org/images/reference/language/pad-inspector.png)
 在 Inspector 中看到的一个 Float32 类型的参数

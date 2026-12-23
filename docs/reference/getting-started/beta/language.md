@@ -38,7 +38,7 @@ Name (Version1 Version2 ..) [Category.Subcategory]
 Name (Category Version1 Version2)
 ```
 
-## Operations / Operation {#operations}
+## Operations {#operations}
 
 在 vvvv beta 里，每个草图恰好定义一个运算。VL 里一个草图可以定义任意多个 Operation，每个都有你自己指定的名字和版本，并继承所在草图的目录。
 
@@ -79,7 +79,7 @@ VL 里数值类型有很多：
 
 ## Spreads {#spreads}
 
-vvvv beta 里有 Spread 生成器（如 LinearSpread）、Spread Operation（如 GetSlice、Zip）和 Spread 汇点（如 Bounds、Mean）。VL 里这些都有，而且更多 —— 还有个额外的好处：**所有 Spread 操作对所有数据类型都始终可用**，不必为此往节点浏览器里塞更多节点。见 Generics。
+vvvv beta 里有 Spread 生成器（如 LinearSpread）、Spread Operation（如 GetSlice、Zip）和 Spread 汇点（如 Bounds、Mean）。VL 里这些都有，而且更多 —— 还有个额外的好处：**所有 Spread 操作对所有数据类型都始终可用**，不必为此往 NodeBrowser 里塞更多节点。见 Generics。
 
 在 vvvv beta 里，两个针脚之间的每条连接都是一个 Spread。Spread 可以有 0 个、1 个或多个 slice，但无论如何它都是 Spread。
 

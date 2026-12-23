@@ -11,9 +11,9 @@ last_synced: '2026-12-23'
 
 按 `Ctrl` `+` `F2` 打开这几个调试窗口：
 
-- [构建结果](debugging-buildresult.md)
-- [应用健康](debugging-apphealth.md)
-- [日志](debugging-log.md)
+- [Build Result](debugging-buildresult.md)
+- [App Health](debugging-apphealth.md)
+- [Log](debugging-log.md)
 
 ## Stepping Execution / 单步执行 {#stepping-execution}
 
@@ -59,7 +59,7 @@ last_synced: '2026-12-23'
 
 ## Write to Console / 写到控制台 {#write-to-console}
 
-日志窗口可以通过 `Quad > Windows > Log` 打开，或者按 `Ctrl` `+` `F1`。
+Log 窗口可以通过 `Quad > Windows > Log` 打开，或者按 `Ctrl` `+` `F1`。
 
 用 `System.Console` 目录下的进阶节点 `Write` 和 `WriteLine`，把调试信息写进日志。
 

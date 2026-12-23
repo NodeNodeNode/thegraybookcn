@@ -1,5 +1,5 @@
 ---
-title: IOBoxes / 输入输出盒子
+title: IOBoxes
 slug: /language/ioboxes
 source_path: reference/language/ioboxes.md
 source_blob: c193902c0879be5f339b3492ee926be5327c3c39
@@ -11,15 +11,15 @@ update_note: 上游删掉了「负号要写成 ±1」这条提示
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/ioboxes.html)
 
-IOBox 是 “Input/Output boxes”（输入输出盒子）的简称：既可以把固定的数值*输入*到程序里，也可以把数值*输出*出来，用于调试或显示。
+IOBox 是 “Input/Output boxes”的简称：既可以把固定的数值*输入*到程序里，也可以把数值*输出*出来，用于调试或显示。
 
 ![](https://thegraybook.vvvv.org/images/language/ioboxes-8e444.png)
 各种不同数据类型的 IOBox
 
-通常的做法是：从某个节点的输入或输出 *Pin*（针脚）上引出一条 *Link*（连线），然后按鼠标中键（或者 `Alt` `+` 左键单击）创建出对应的 IOBox。另一种做法是在 *Patch*（草图）的空白处双击右键，在弹出的节点浏览器里选一个。
+通常的做法是：从某个节点的输入或输出 *Pin*（针脚）上引出一条 *Link*（连线），然后按鼠标中键（或者 `Alt` `+` 左键单击）创建出对应的 IOBox。另一种做法是在 *Patch*（草图）的空白处双击右键，在弹出的 NodeBrowser 里选一个。
 
 ![](https://thegraybook.vvvv.org/images/language/ioboxes-fb5fa.png)
-双击右键后从节点浏览器中选择 IOBox
+双击右键后从 NodeBrowser 中选择 IOBox
 
 每种基本数据类型都有相应的 IOBox，而且各自都有一些特别的用法，下面逐个来看。
 

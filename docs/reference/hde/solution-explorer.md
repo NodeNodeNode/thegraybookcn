@@ -1,5 +1,5 @@
 ---
-title: Solution Explorer / 方案浏览器
+title: Solution Explorer
 slug: /develop-environment/solution-explorer
 source_path: reference/hde/solution-explorer.md
 source_blob: 50aebab806c639d485819008dbe773146cd708b7
@@ -11,7 +11,7 @@ update_note: 整页改写：三个视图，新增 .NET 依赖视图（Ctrl+U）
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/solution-explorer.html)
 
-方案浏览器提供 3 个视图，帮你在代码库和它的依赖之间导航：
+Solution Explorer 提供 3 个视图，帮你在代码库和它的依赖之间导航：
 
 - **All Documents**：包括被隐式打开的文档
 - **Open Documents**：只有你明确打开的文档

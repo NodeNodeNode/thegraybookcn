@@ -127,7 +127,7 @@ npm run gb:status     # 谁过期了、谁还没翻
 我们的标题是中文，上游是英文，两套 slug 算法（Markdig vs github-slugger）必然分叉。做法是**给每个标题钉死显式 id**：
 
 ```markdown
-## 数据与数据枢纽 {#data-and-data-hubs}
+## 数据与数据类型 {#data-and-data-types}
 ```
 
 于是外部指向上游锚点的深链在中文站上照样能落地。

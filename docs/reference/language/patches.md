@@ -14,7 +14,7 @@ last_synced: '2026-12-23'
 * 类型草图（Datatype Patches）
 * 定义草图（Definition Patches）
 
-每个 VL 文档都有两个主草图，可以从[文档菜单](../hde/solution-explorer.md#documents)进入：<!-- 上游这条链接指向已删除的 navigating_a_project.md；8.0 起文档相关的入口在方案浏览器里 -->
+每个 VL 文档都有两个主草图，可以从[文档菜单](../hde/solution-explorer.md#documents)进入：<!-- 上游这条链接指向已删除的 navigating_a_project.md；8.0 起文档相关的入口在 Solution Explorer 里 -->
 
 * **Application 草图**：类型草图的一种特殊形式
 * **Definitions 草图**：所有定义草图的根
@@ -45,7 +45,7 @@ VL.CoreLib.vl 的 Definitions 草图的一部分
 
 ## Datatype Patches / 类型草图 {#datatype-patches}
 
-类型草图有好几种，可以在 [草图浏览器](patch-explorer.md)里切换：
+类型草图有好几种，可以在 [Patch Explorer](patch-explorer.md) 里切换：
 
 * Process
 * Record
@@ -62,7 +62,7 @@ Process、Record 和 Class 草图可以有[参数](properties.md)和[成员 Oper
 
 新建类型草图有几种方式：
 
-* 在[节点浏览器](../hde/the_nodebrowser.md)里输入你想创建的节点名，然后选 `Node`，就会创建一个 *Process Node*（过程节点）
+* 在 [NodeBrowser](../hde/the_nodebrowser.md) 里输入你想创建的节点名，然后选 `Node`，就会创建一个 *Process Node*（过程节点）
 * 按 `Ctrl` `+` `P`，在光标处创建一个过程节点并打开新草图
 * 按 `Ctrl` `+` `Shift` `+` `P`，只打开新草图，不创建节点应用
 
@@ -72,7 +72,7 @@ Process、Record 和 Class 草图可以有[参数](properties.md)和[成员 Oper
 
 最常见的类型草图是 Process，保存着[过程节点](nodes.md)的定义 —— 生命周期绑定在某个节点的存在上。
 
-Process 的成员 Operation 既可以直接属于这个 Process，也可以不属于。用草图浏览器可以逐个决定。多个 Operation 的执行顺序也在那里配置，上下拖动即可。
+Process 的成员 Operation 既可以直接属于这个 Process，也可以不属于。用 Patch Explorer 可以逐个决定。多个 Operation 的执行顺序也在那里配置，上下拖动即可。
 
 文档的 Application 草图是一种特殊的 Process 草图：
 
@@ -94,7 +94,7 @@ Process 的成员 Operation 既可以直接属于这个 Process，也可以不�
 
 Record 在任何时刻都是一份固定不变的数据快照 —— 这个性质让它特别适合 VL 这样的数据流编程语言。
 
-Record 也可以顺带定义一个 Process，方法是在草图浏览器里打开 Process 开关。
+Record 也可以顺带定义一个 Process，方法是在 Patch Explorer 里打开 Process 开关。
 
 ### Class {#class}
 
@@ -102,7 +102,7 @@ Record 也可以顺带定义一个 Process，方法是在草图浏览器里打�
 
 **任何修改 Class 类型的节点，改的都是原来那个实例。** 不管操作它的节点在链路上有多靠后，被改的始终是最初那个实例。所以在连线上、从针脚传到针脚的，并不是数据本身，而只是指向原实例的一个引用。
 
-Class 同样可以顺带定义一个 Process，方法也是在草图浏览器里打开 Process 开关。
+Class 同样可以顺带定义一个 Process，方法也是在 Patch Explorer 里打开 Process 开关。
 
 ### Interface {#interface}
 

@@ -34,7 +34,7 @@ vvvv 用在很多领域：生成艺术、交互设计、数据可视化、计算
 
 ### The Node Library / 节点库 {#the-node-library}
 
-vvvv 的结构非常模块化。初始下载只有 100MB 左右（vvvv 8.0 时）。其他想用的功能，都可以在内置的[包管理器](../../hde/packman.md)里点一下装上。还有一个[线上包浏览器](https://vvvv.org/packs)，装 vvvv 之前就能先看看都有些什么。
+vvvv 的结构非常模块化。初始下载只有 100MB 左右（vvvv 8.0 时）。其他想用的功能，都可以在内置的 [Packman](../../hde/packman.md) 里点一下装上。还有一个[线上包浏览器](https://vvvv.org/packs)，装 vvvv 之前就能先看看都有些什么。
 
 几乎所有节点库都开源，包括全部核心库，比如：
 
@@ -102,6 +102,6 @@ VL（vvvv 用的语言）不是那种只能拼现成积木、想扩展却无从�
 - 还有 [NODE20 研讨会录像](https://vimeo.com/showcase/node20workshops)，另有 90 小时的学习内容
 - 等你有了更具体的问题，去 [HowTo 系列](https://www.youtube.com/playlist?list=PLBTgwgsWWcT-G9lk-IlKLkGZJ9NnXcuBV)里找答案
 
-在 vvvv 里按 <span class="keyseq"><kbd>F1</kbd></span> 打开帮助面板，那里有大量各种主题的示例和帮助草图。另外：**选中任意一个节点再按 F1，可以看到它专属的帮助草图。**
+在 vvvv 里按 <span class="keyseq"><kbd>F1</kbd></span> 打开 HelpBrowser，那里有大量各种主题的示例和帮助草图。另外：**选中任意一个节点再按 F1，可以看到它专属的帮助草图。**
 
 还有问题？到[论坛](https://forum.vvvv.org)或[聊天室](https://app.element.io/#/room/#vvvv:matrix.org)问，开发者和热心的全球社区都在。

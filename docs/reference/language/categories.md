@@ -20,9 +20,9 @@ VL 里的目录相当于其他编程语言的「命名空间」，用来组织�
 
 ## Category elements / 目录元素 {#category-elements}
 
-在[Definitions 草图](patches.md#definitions-patch)里，通过节点浏览器选 “Category” 就能添加目录元素，用来搭出一套目录结构、把节点库的不同部分装进去。
+在[Definitions 草图](patches.md#definitions-patch)里，通过 NodeBrowser 选 “Category” 就能添加目录元素，用来搭出一套目录结构、把节点库的不同部分装进去。
 
-目录名会**追加**到上级草图的目录后面，于是你能搭出任意层级、并在节点浏览器里看到。多级目录用点号书写，比如 *MyCat1.MyCat2*。
+目录名会**追加**到上级草图的目录后面，于是你能搭出任意层级、并在 NodeBrowser 里看到。多级目录用点号书写，比如 *MyCat1.MyCat2*。
 
 ![](https://thegraybook.vvvv.org/images/language/03_CategoryOutside.PNG)
 从外面看目录草图
@@ -41,7 +41,7 @@ Full Category 与普通目录类似，区别是**不**追加到上级目录后�
 目录草图的内部
 
 :::note
-空目录不会出现在节点浏览器里。
+空目录不会出现在 NodeBrowser 里。
 :::
 
 ## Changing the Patch Type / 改变草图类型 {#changing-the-patch-type}

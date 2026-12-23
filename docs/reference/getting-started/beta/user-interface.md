@@ -11,11 +11,11 @@ last_synced: '2026-08-12'
 
 ## Main Menu / 主菜单 {#main-menu}
 
-VL 里没有中键呼出的主菜单。所有主要功能都藏在左上角那个灰色的 `Quad Menu` 后面。Quad 菜单旁边是文档菜单，放的是和当前文档有关的条目。见[方案浏览器](../../hde/solution-explorer.md)。<!-- 上游这条链接指向已删除的 navigating_a_project.md -->
+VL 里没有中键呼出的主菜单。所有主要功能都藏在左上角那个灰色的 `Quad Menu` 后面。Quad 菜单旁边是文档菜单，放的是和当前文档有关的条目。见 [Solution Explorer](../../hde/solution-explorer.md)。<!-- 上游这条链接指向已删除的 navigating_a_project.md -->
 
-## The NodeBrowser / 节点浏览器 {#the-nodebrowser}
+## The NodeBrowser {#the-nodebrowser}
 
-VL 的节点浏览器完全是另一套东西。见[节点浏览器](../../hde/the_nodebrowser.md)。
+VL 的 NodeBrowser 完全是另一套东西。见 [NodeBrowser](../../hde/the_nodebrowser.md)。
 
 ## Inspector {#inspector}
 
@@ -30,7 +30,7 @@ Inspector 有两个：
 
 ## TTY Renderer {#tty-renderer}
 
-有一个方便的日志窗口，通过 `Quad Menu` -> `Windows` -> `Log` 打开。另见[日志](../../hde/debugging-log.md)。
+有一个方便的 Log 窗口，通过 `Quad Menu` -> `Windows` -> `Log` 打开。另见 [Log](../../hde/debugging-log.md)。
 
 ## Docking Patches / 停靠草图窗口 {#docking-patches}
 

@@ -1,5 +1,5 @@
 ---
-title: The Node Browser / 节点浏览器
+title: The Node Browser
 slug: /develop-environment/the-node-browser
 source_path: reference/hde/the_nodebrowser.md
 source_blob: 3cb17f180aae9ee18ff8b30bf33ab364b06cd215
@@ -9,7 +9,7 @@ content_updated: '2026-12-23'
 update_note: NuGet 改称 Pack；「引用 Pack」一节按 8.0 界面重写
 ---
 
-在草图上任意位置左键双击打开节点浏览器，你会看到：
+在草图上任意位置左键双击打开 NodeBrowser，你会看到：
 
 * 语言基元（Node、Input、IOBox……）
 * 顶层节点分类的列表（2D、3D、Animation……）
@@ -17,7 +17,7 @@ update_note: NuGet 改称 Pack；「引用 Pack」一节按 8.0 界面重写
 
 <img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Nodebrowser.png" height="460" />
 
-还有这几种方式也能调出节点浏览器：
+还有这几种方式也能调出 NodeBrowser：
 
 * 拉线的过程中左键双击，创建一个直接连上这根线的节点
 * 在一根已有的连线上左键双击，往这根线上插入一个节点
@@ -74,12 +74,12 @@ update_note: NuGet 改称 Pack；「引用 Pack」一节按 8.0 界面重写
 
 <img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Icon-Type_Interface.png" height="20" /> 接口
 
-把鼠标悬停在代表节点的条目上，节点浏览器右上角会显示这个节点的输入和输出，提示框里会显示它的说明（如果有的话）。
+把鼠标悬停在代表节点的条目上，NodeBrowser 右上角会显示这个节点的输入和输出，提示框里会显示它的说明（如果有的话）。
 
 点一个代表节点的条目，可能发生两件事：
 
 * 如果你的选择没有歧义，节点直接创建出来
-* 有些情况下选择是有歧义的，这时节点浏览器会让你从若干选项里再挑一下，把细节定清楚
+* 有些情况下选择是有歧义的，这时 NodeBrowser 会让你从若干选项里再挑一下，把细节定清楚
 
 ### Search By Category / 按分类搜索 {#search-by-category}
 
@@ -87,7 +87,7 @@ VL 里的节点按分类组织成一棵层级树。点任何一个分类就进�
 
 <img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Tags.png" height="460" />
 
-注意，进入一个分类后，节点浏览器右下角会出现一个标签，列表就按这个标签过滤了。你可以从列表里再选一个分类来收窄搜索，也可以点标签旁边的 X 把它去掉。按 <span class="keyseq"><kbd>ESC</kbd></span> 总是去掉最后加上的那个标签。
+注意，进入一个分类后，NodeBrowser 右下角会出现一个标签，列表就按这个标签过滤了。你可以从列表里再选一个分类来收窄搜索，也可以点标签旁边的 X 把它去掉。按 <span class="keyseq"><kbd>ESC</kbd></span> 总是去掉最后加上的那个标签。
 
 ### Search By Tag / 按标签搜索 {#search-by-tag}
 
@@ -108,17 +108,17 @@ VL 里的节点按分类组织成一棵层级树。点任何一个分类就进�
 * Delegate
 * 区块（Repeat、Foreach、If）
 
-很多基元在节点浏览器里选好要创建之后，可以直接给它起名。针脚和 Pad 还能反过来用：先在节点浏览器里输入名字，再点 Pin／Pad，创建出来的元素就已经带着你要的名字了。
+很多基元在 NodeBrowser 里选好要创建之后，可以直接给它起名。针脚和 Pad 还能反过来用：先在 NodeBrowser 里输入名字，再点 Pin／Pad，创建出来的元素就已经带着你要的名字了。
 
 ## Referencing Packs / 引用 Pack {#referencing-packs}
 
-除了用 [Packman](packman.md)，你也可以直接在节点浏览器里添加对某个 Pack 的引用。
+除了用 [Packman](packman.md)，你也可以直接在 NodeBrowser 里添加对某个 Pack 的引用。
 
 <img src="https://thegraybook.vvvv.org/images/hde/vl-Nodebrowser-Nugets.png" height="460" />
 
-输入任意一个 Pack 的名字，选中，就完事了。Pack 一旦被引用，它的所有节点都会出现在节点浏览器里。
+输入任意一个 Pack 的名字，选中，就完事了。Pack 一旦被引用，它的所有节点都会出现在 NodeBrowser 里。
 
-想再去掉这个 Pack，点节点浏览器里它那一项旁边的小 “X” 就行。
+想再去掉这个 Pack，点 NodeBrowser 里它那一项旁边的小 “X” 就行。
 
 ## Nodes that only differ by Signature / 只有签名不同的节点 {#nodes-that-only-differ-by-signature}
 
@@ -145,10 +145,10 @@ VL 里的节点按分类组织成一棵层级树。点任何一个分类就进�
 
 * 如果有一个节点的签名明显比其他所有的都简单，就先摆下这个节点
 * 双击这个节点，会看到你可以加进来的那些针脚
-* 选中一个针脚之后，如果在这套针脚配置下有唯一一个明显最简单的节点，节点浏览器就直接关掉
+* 选中一个针脚之后，如果在这套针脚配置下有唯一一个明显最简单的节点，NodeBrowser 就直接关掉
 * 再双击这个节点，可以看到还能加哪些针脚、以及你已经定下了哪些。已选的针脚可以逐个取消，直到找到你要的那个重载
 
-重载多、针脚也多的时候，这套流程很有用 —— 你不用记住所有的变体，只要告诉节点浏览器你想用哪些针脚，它就会把还有可能的针脚摆给你看。
+重载多、针脚也多的时候，这套流程很有用 —— 你不用记住所有的变体，只要告诉 NodeBrowser 你想用哪些针脚，它就会把还有可能的针脚摆给你看。
 
 要启用这套流程，选这个：
 

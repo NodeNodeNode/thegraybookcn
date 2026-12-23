@@ -1,5 +1,5 @@
 ---
-title: App Health / 应用健康
+title: App Health
 slug: /develop-environment/debugging-app-health
 source_path: reference/hde/debugging-apphealth.md
 source_blob: 8b6f4c6eea57fb445609bba32b76b18d1b870049
@@ -17,4 +17,4 @@ last_synced: '2026-12-23'
 
 Error、Warning 和 Info 则是节点库作者留下的消息。程序没崩，但有些地方不太对劲，你多半得回头看一眼。
 
-注意：和 [Build Result](debugging-buildresult.md) 一样，这个视图也是**即时的** —— 它永远只显示当下的状况。想查程序历史上出过哪些问题，去看[日志](debugging-log.md)。
+注意：和 [Build Result](debugging-buildresult.md) 一样，这个视图也是**即时的** —— 它永远只显示当下的状况。想查程序历史上出过哪些问题，去看 [Log](debugging-log.md)。

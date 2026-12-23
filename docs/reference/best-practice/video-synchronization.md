@@ -27,10 +27,10 @@ last_synced: '2026-08-13'
 
 这种情况下，客户端的时间会在必要时持续向服务端的时间靠拢，因此两者不会偏离太多。不过这可能会干扰垂直同步的时序，加大微抖动的概率 —— 而基于时间的播放本来就已经有微抖动了。
 
-见帮助面板里的 `HowTo Synchronize players between multiple PCs`。
+见 HelpBrowser 里的 `HowTo Synchronize players between multiple PCs`。
 
 ## Frame based / 逐帧 {#frame-based}
 
 这种情况下，要在客户端算出偏移、并决定什么时候跳帧，你可以想出不同的策略。FramePlayer 节点实现了其中一种。
 
-见帮助面板里的 `HowTo Synchronize framebased players between multiple PCs`。
+见 HelpBrowser 里的 `HowTo Synchronize framebased players between multiple PCs`。

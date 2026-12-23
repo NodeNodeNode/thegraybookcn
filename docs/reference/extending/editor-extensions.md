@@ -72,7 +72,7 @@ update_note: 新建扩展的菜单改为 Quad > New > Extension...；NuGet 改�
 
 vvvv 的 API 让你能访问悬停中的和选中的节点，并允许你读写针脚。
 
-* 在帮助面板里看 `API` 一节，有一些例子
+* 在 HelpBrowser 里看 `API` 一节，有一些例子
 * 所有 API 节点都在 `VL.Lang` 仓库的 `Session` 目录下
 
 ## 设置 {#settings}

@@ -1,5 +1,5 @@
 ---
-title: JSON / JSON
+title: JSON
 slug: /libraries/json
 source_path: reference/libraries/json.md
 source_blob: 713a7356c9f7152bf4eac354c5e65275293c6ab2

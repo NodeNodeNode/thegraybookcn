@@ -44,7 +44,7 @@ AppData\Local\vvvv\gamma\nugets
 
 `nuget install vl.opencv`
 
-**通过命令行装完之后，当前文档并不会自动引用它。** 它此时只是出现在[依赖菜单](packman.md#managing-references)<!-- 上游这条链接指向已删除的 navigating_a_project.md；8.0 起引用管理在 Packman 里 -->的 NuGet 列表里而已。不过如果这个 NuGet 带了帮助文件，那些文件已经会出现在[帮助面板](findinghelp.md)里了。
+**通过命令行装完之后，当前文档并不会自动引用它。** 它此时只是出现在[依赖菜单](packman.md#managing-references)<!-- 上游这条链接指向已删除的 navigating_a_project.md；8.0 起引用管理在 Packman 里 -->的 NuGet 列表里而已。不过如果这个 NuGet 带了帮助文件，那些文件已经会出现在 [HelpBrowser](findinghelp.md) 里了。
 
 :::note
 想把已装的 NuGet 更新到最新版，再跑一次 install 命令就行。你的包目录里可以同时存在同一个 NuGet 的多个版本，VL 总是用最新的那个。旧版本如果不再需要，得手动删。
