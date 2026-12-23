@@ -133,12 +133,12 @@ terms:
 
   - en: VL document
     zh: VL 文档
-    status: provisional
+    status: decided
     first_use: true
     note: >-
       按仓库既有事实定：现有译文 15 处「VL 文档」，另有 2 处无空格的「VL文档」（老 partial 页里的，
       已随重译修掉）。指保存在硬盘上的 .vl 文件，一份文档可装多张草图。2026-12-23 补译
-      reference/language/language.md 时入表，待 RED 确认。
+      reference/language/language.md 时入表；同日 RED 确认转 decided。
     decided_at: 2026-12-23
 
   - en: data type
@@ -319,16 +319,16 @@ terms:
 
   - en: interface
     zh: 接口
-    status: provisional
+    status: decided
     note: >-
       VL / .NET 的 interface。按仓库既有事实定：现有译文 27 处「接口」，无其他译法。
-      注意 VL 界面上节点类型图标叫 Interface 时是字面值。2026-12-23 入表，待 RED 确认。
+      注意 VL 界面上节点类型图标叫 Interface 时是字面值。2026-12-23 入表，同日 RED 确认转 decided。
     decided_at: 2026-12-23
 
   - en: type inference
     zh: 类型推断
-    status: provisional
-    note: 通用编程语言术语，沿用 changelog 里已有的「类型推断」。2026-12-23 入表，待 RED 确认。
+    status: decided
+    note: 通用编程语言术语，沿用 changelog 里已有的「类型推断」。2026-12-23 入表，同日 RED 确认转 decided。
     decided_at: 2026-12-23
 
   - en: group patch

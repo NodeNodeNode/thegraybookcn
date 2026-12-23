@@ -25,7 +25,7 @@
 | `process node` | 过程节点 | 已拍板 | 首次出现用双语并列 | — |
 | `datatype patch` | 类型草图 | 已拍板 | — | — |
 | `document patch` | 文档草图 | 已拍板 | — | — |
-| `VL document` | VL 文档 | 暂定 | 首次出现用双语并列 | 按仓库既有事实定：现有译文 15 处「VL 文档」，另有 2 处无空格的「VL文档」（老 partial 页里的， 已随重译修掉）。指保存在硬盘上的 .vl 文件，一份文档可装多张草图。2026-12-23 补译 reference/language/language.md 时入表，待 RED 确认。 |
+| `VL document` | VL 文档 | 已拍板 | 首次出现用双语并列 | 按仓库既有事实定：现有译文 15 处「VL 文档」，另有 2 处无空格的「VL文档」（老 partial 页里的， 已随重译修掉）。指保存在硬盘上的 .vl 文件，一份文档可装多张草图。2026-12-23 补译 reference/language/language.md 时入表；同日 RED 确认转 decided。 |
 | `data type` | 数据类型 | 已拍板 | — | — |
 | `definition` | 定义 | 已拍板 | — | Definition vs. Application 译作「定义和应用」。 |
 | `instance` | 实例 | 已拍板 | — | — |
@@ -51,8 +51,8 @@
 | `spread` | （保留 Spread / Spreads） | 保留英文 | — | 保留英文。vvvv 社区口语里 Spread 就是 Spread，没有任何中译能不损失含义 （它既不是数组也不是列表，是 vvvv 特有的数据组织方式）。首次出现可加括号 简述，正文一律用 Spread。2026-08-12 由 RED 拍板。 |
 | `delegate` | （保留 Delegate / Delegates） | 保留英文 | — | 保留英文。与 spread 同理，是 VL/.NET 的技术概念。2026-08-12 由 RED 拍板。 |
 | `generic` | （保留 Generic / Generics） | 保留英文 | — | 保留英文。中文里「泛型」是成熟译法，但 RED 选择与 spread / delegate 保持一致， 且 VL 界面上的 `Is Generic` 本来就是英文原样呈现。2026-08-12 拍板。 |
-| `interface` | 接口 | 暂定 | — | VL / .NET 的 interface。按仓库既有事实定：现有译文 27 处「接口」，无其他译法。 注意 VL 界面上节点类型图标叫 Interface 时是字面值。2026-12-23 入表，待 RED 确认。 |
-| `type inference` | 类型推断 | 暂定 | — | 通用编程语言术语，沿用 changelog 里已有的「类型推断」。2026-12-23 入表，待 RED 确认。 |
+| `interface` | 接口 | 已拍板 | — | VL / .NET 的 interface。按仓库既有事实定：现有译文 27 处「接口」，无其他译法。 注意 VL 界面上节点类型图标叫 Interface 时是字面值。2026-12-23 入表，同日 RED 确认转 decided。 |
+| `type inference` | 类型推断 | 已拍板 | — | 通用编程语言术语，沿用 changelog 里已有的「类型推断」。2026-12-23 入表，同日 RED 确认转 decided。 |
 | `group patch` | （保留 group patch / group patches / Group patch / Group Patch） | 保留英文 | — | 保留英文。2026-08-12 由 RED 拍板。 大小写放宽到四种：上游自己就不一致（groups.md 用 Group patch，patches.md 用 group patch），而作为并列的类型名（与 Document Patch / Datatype Patch 同列）时 标题式大写才是对的。句中行文用小写。 |
 | `property` | 参数 | 已拍板 | — | 沿用现有译文的「参数」。注意与下面的 option 区分：过去两者都被译成「参数」， 是全书最容易混淆的一处。property 是数据类型上定义的可读写成员，option 是界面选项。 |
 | `option` | 选项 | 已拍板 | — | 界面上的选项，译「选项」不译「参数」—— 后者留给 property。 这是为解开撞词而做的调整，翻译时务必按语境分清。 |
