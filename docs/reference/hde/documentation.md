@@ -2,9 +2,9 @@
 title: Documentation Window / 文档窗口
 slug: /develop-environment/documentation
 source_path: reference/hde/documentation.md
-source_blob: 9a649ee3fc9aa405c27ade4a2a4c17b4478b9ca3
+source_blob: 766dc18bcd695f08961d84a8a7504d6ce644618a
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/documentation.html)

@@ -2,9 +2,9 @@
 title: Conditions / 条件
 slug: /language/conditions
 source_path: reference/language/conditions.md
-source_blob: e678087c85605f97136d565df595433af120772c
+source_blob: f05a94692ff150913621ed0cb357681e64aadf68
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/conditions.html)

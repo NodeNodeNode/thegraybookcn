@@ -2,9 +2,9 @@
 title: The Channel Browser / 通道浏览器
 slug: /develop-environment/the-channel-browser
 source_path: reference/hde/the_channelbrowser.md
-source_blob: 142e6f7b2369ddef00133c852a3c8300239c8940
+source_blob: 03d77e2f2c49a3335601197449540b7f4d69cfc8
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/the_channelbrowser.html)

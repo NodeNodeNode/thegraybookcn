@@ -2,23 +2,18 @@
 title: Editor Extensions / 创建编辑器扩展
 slug: /extending/editor-extensions
 source_path: reference/extending/editor-extensions.md
-source_blob: 44bad83647e8a609bb18dc535d67c2bd8dd02cbb
+source_blob: c8fb64c39663ead43908f09cb7538469494a89d8
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 新建扩展的菜单改为 Quad > New > Extension...；NuGet 改称 Pack
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/editor-extensions.html)
 
-*editor extension*（编辑器扩展）让你用自己的工具来扩展 vvvv 编辑器。这类扩展的例子有：
+*editor extension*（编辑器扩展）让你用自己的工具来扩展 vvvv 编辑器。扩展可以完全用 vvvv 打出来，还能指定快捷键，让用户随时唤起。
 
-* Key & Mouse display（键鼠显示，随 vvvv 发布）
-* TUIO Simulator & Monitor（通过 VL.TUIO.HDE 这个 NuGet 安装）
-* Spout Monitor（通过 VL.SpoutMonitor.HDE 这个 NuGet 安装）
-* Desktop Pipette（通过 VL.Pipette.HDE 这个 NuGet 安装）
-
-扩展可以完全用 vvvv 打出来，还能指定快捷键，让用户随时唤起。当前已加载的扩展都能在主菜单里找到：
-
-`Quad > Extensions`
+怎么找到、怎么安装扩展，见[扩展](/develop-environment/extensions)。
 
 ## Creating an extension / 创建一个扩展 {#creating-an-extension}
 
@@ -34,7 +29,7 @@ last_synced: '2026-08-12'
 
 在主菜单里选：
 
-`Quad > Extensions > New Extension...`
+`Quad > New > Extension...`
 
 然后在保存文件对话框里为你新扩展的 .vl 文档指定位置和文件名。
 
@@ -84,21 +79,21 @@ vvvv 的 API 让你能访问悬停中的和选中的节点，并允许你读写�
 
 有些扩展会希望能通过[设置](/develop-environment/settings)来配置，不过目前还做不到。
 
-## Packaging extensions in a NuGet / 把扩展打进 NuGet {#packaging-extensions-in-a-nuget}
+## Shipping an extension as a Pack / 把扩展做成 Pack 发布 {#shipping-an-extension-as-a-pack}
 
-### Extension-only NuGet / 只含扩展的 NuGet {#extension-only-nuget}
+### Extension-only Pack / 只含扩展的 Pack {#extension-only-pack}
 
-如果你想发布一个只含扩展的 NuGet，它的 ID 必须以 `.HDE` 结尾，比如：
+如果你想发布一个只含扩展的 Pack，它的 ID 必须以 `.HDE` 结尾，比如：
 
 `VL.MyExtension.HDE`
 
-这又要求这个 NuGet 里的 .vl 文档遵循同样的命名，叫作：
+这又要求这个 Pack 里的 .vl 文档遵循同样的命名，叫作：
 
 `VL.MyExtension.HDE.vl`
 
-### Extension as part of a NuGet / 作为 NuGet 一部分的扩展 {#extension-as-part-of-a-nuget}
+### Extension as part of a Pack / 作为 Pack 一部分的扩展 {#extension-as-part-of-a-pack}
 
-扩展也可以随任何「主要提供其他功能」的 NuGet 一起发布。这时扩展文档的名字必须与包 ID 完全一致，只是加上 `.HDE` 后缀。比如一个叫 `VL.MyPackage` 的 NuGet 至少会含这两个文档：
+扩展也可以随任何「主要提供其他功能」的 Pack 一起发布。这时扩展文档的名字必须与包 ID 完全一致，只是加上 `.HDE` 后缀。比如一个叫 `VL.MyPackage` 的 Pack 至少会含这两个文档：
 
 ```
 VL.MyPackage.vl      // 主文档

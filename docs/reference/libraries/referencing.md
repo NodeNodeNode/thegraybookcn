@@ -2,12 +2,19 @@
 title: Referencing Libraries / 引用节点库
 slug: /libraries/referencing
 source_path: reference/libraries/referencing.md
-source_blob: 6c2d0eb5ece9eed1e72393afb4d18ba186cbedbc
+source_blob: 7c2b4812018977849aace5cdd9e9342705d0f78d
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 本页只适用于 7.x 及更早版本，8.0 起请看 Packman
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/referencing.html)
+
+:::note
+**vvvv gamma 8.0 及更高版本**的最新文档见 [Packman](/develop-environment/packman)。
+下面的内容只适用于 **vvvv gamma 7.x 及更早的版本**！
+:::
 
 VL 文档可以引用 3 种不同类型的依赖：
 

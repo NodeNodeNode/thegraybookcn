@@ -25,6 +25,7 @@
     "gb:termcard": "node scripts/gb-termcard.mjs",
     "gb:diff": "node scripts/gb-diff.mjs",
     "gb:touch": "node scripts/gb-touch.mjs",
+    "gb:note": "node scripts/gb-note.mjs",
     "gb:check-rewrite": "node scripts/gb-check-rewrite.mjs",
     "gb:prose-smell": "node scripts/gb-prose-smell.mjs",
     "gb:gen-searchdict": "node scripts/gb-gen-searchdict.mjs"

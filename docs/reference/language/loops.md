@@ -2,9 +2,9 @@
 title: Loops / 循环
 slug: /language/loops
 source_path: reference/language/loops.md
-source_blob: 314ff534096bc619c4a2648fd6b194474487002d
+source_blob: d6e76b4563f26c9164800c6ee6f2e384326fa801
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/loops.html)

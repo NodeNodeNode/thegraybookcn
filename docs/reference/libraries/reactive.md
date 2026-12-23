@@ -2,9 +2,9 @@
 title: Reactive / 响应式编程
 slug: /libraries/reactive
 source_path: reference/libraries/reactive.md
-source_blob: afa4a1309fd589d12d6fb1751c2a3a6bbddee599
+source_blob: 4386022ae4ac5a824e87ed46339cb92d89197bad
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/reactive.html)

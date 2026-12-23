@@ -2,9 +2,9 @@
 title: The Language / 这门语言
 slug: /explanations/
 source_path: introduction/language.md
-source_blob: e66f8f391dd2b1cc97080112c52c672d7e60b08b
+source_blob: bd27d48427ce19568ba44d72bbd76e7f70e12404
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/language.html)

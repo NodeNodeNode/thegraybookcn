@@ -2,9 +2,11 @@
 title: Show & Tell / 分享作品
 slug: /develop-environment/show-and-tell
 source_path: reference/hde/showandtell.md
-source_blob: 7d8c68ab46b9d00fa8426fda3fcc9a8d53c208bf
+source_blob: 3c6a623d4603002c0b00beea42f2943480089f2c
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 共用的 madewithvvvv 账号已取消，只能发到自己的账号
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/showandtell.html)
@@ -18,19 +20,13 @@ Show & Tell 这个扩展用来快速分享渲染结果的截图。
 - `Win` `+` `Shift` `+` `S`：Windows 自带的截图快捷键
 - `Ctrl` `+` `2`：在 Skia 和 Stride 窗口上有效
 
-截图配上文字之后，可以发到大家共用的 [madewithvvvv](https://pixelfed.social/madewithvvvv/) 账号。你也可以把 Show & Tell 配置成发到你自己的 [Pixelfed](https://pixelfed.org/) 或 [Mastodon](https://joinmastodon.org/) 账号，慢慢积累成一份漂亮的作品集。
+截图配上文字之后，可以发到你自己的 [Pixelfed](https://pixelfed.org/) 或 [Mastodon](https://joinmastodon.org/) 账号，慢慢积累成一份漂亮的作品集。
 
 ## Configuring Accounts / 配置账号 {#configuring-accounts}
 
 按齿轮按钮打开配置页。
 
-### The common "madewithvvvv" account / 共用的 madewithvvvv 账号 {#the-common-madewithvvvv-account}
-
-这是默认账号，谁都可以往里发。如果你希望自己发的图能关联到你的用户名，就别用 guest/guest，改填你的 vvvv.org 登录凭据。
-
-### Custom Accounts / 自己的账号 {#custom-accounts}
-
-如果你有 [Pixelfed](https://pixelfed.org/) 或 [Mastodon](https://joinmastodon.org/) 账号，也可以发到那里。
+你需要一个 [Pixelfed](https://pixelfed.org/) 或 [Mastodon](https://joinmastodon.org/) 账号。
 
 ![](https://thegraybook.vvvv.org/images/reference/hde/fediverse.png)
 Pixelfed 与 Mastodon
@@ -42,10 +38,6 @@ Pixelfed 与 Mastodon
 * 访问令牌
 
 ### Pixelfed access token / Pixelfed 访问令牌 {#pixelfed-access-token}
-
-:::note
-有个我们还在排查的问题：目前这套在 pixelfed.social 这个实例上不能用。可以换[别的实例](https://fedidb.org/software/pixelfed)。
-:::
 
 在你的 Pixelfed 账号里，进 `Settings > Applications > Create New Token`。
 

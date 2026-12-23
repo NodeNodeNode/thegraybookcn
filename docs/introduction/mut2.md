@@ -2,9 +2,9 @@
 title: DataFlow and Mutability / 数据流与可变性
 slug: /explanations/dataflow-and-mutability
 source_path: introduction/mut2.md
-source_blob: bbe0ff9b92be677ea51a3ac2f6c049fb14c5102f
+source_blob: 69cf37f7645b5e43d644d27db5fd22cb1e159754
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/mut2.html)

@@ -2,14 +2,14 @@
 title: Boygrouping / 分布式渲染
 slug: /develop-environment/boygrouping
 source_path: reference/hde/boygrouping.md
-source_blob: 147a6aece12b9d019d6519ea040ceae13a799dc0
+source_blob: b78787f3c3310a33f4346cc00672634006b9c598
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 客户端示例补上 --working-directory；PTP 链到中文页
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/boygrouping.html)
-
-目前可在 **[vvvv gamma 8.0 预览版](https://vvvv.org/download)** 中试用。
 
 Boygrouping 是 vvvv 的分布式渲染系统，2001 年随 [vvvv beta](https://beta.vvvv.org/using-vvvv/boygrouping/) 首次登场。一台电脑运行项目，可以连上任意多台电脑，各自渲染同一个场景的不同画面，步调完全一致（[n'sync](https://en.wikipedia.org/wiki/NSYNC)）。
 
@@ -27,9 +27,9 @@ boygroup 原意是「男子偶像团体」，n'sync 是美国一支男团的名�
 
 Boygrouping 最主要的工作，是把项目的 *Patch*（草图）—— 也就是源代码 —— 从服务器同步到所有连上的客户端电脑。你对草图的任何改动，都会马上传到所有客户端并生效。所以不用手动部署程序，也不用在每台客户端上重启！
 
-草图里引用的[包](https://vvvv.org/packs)也一样会同步。只要客户端和服务器一样能上网，它们就会按需自动下载所有包。
+草图里引用的 [Pack](https://vvvv.org/packs) 也一样会同步。只要客户端和服务器一样能上网，它们就会按需自动下载所有 Pack。
 
-除了源代码的改动，在服务器上暂停（`F6`）、单步（`F7`）、停止（`F8`）、启动（`F5`）或重启（`F9`）程序，客户端也会跟着执行。关掉服务器上的 vvvv，所有连着的客户端也会一起关掉。
+除了源代码的改动，在服务器上暂停（<kbd>F6</kbd>）、单步（<kbd>F7</kbd>）、停止（<kbd>F8</kbd>）、启动（<kbd>F5</kbd>）或重启（<kbd>F9</kbd>）程序，客户端也会跟着执行。关掉服务器上的 vvvv，所有连着的客户端也会一起关掉。
 
 ## Usage / 用法 {#usage}
 
@@ -81,8 +81,8 @@ Boygrouping 最主要的工作，是把项目的 *Patch*（草图）—— 也�
 例子：
 
 ```
---server 192.168.0.11
---server 192.168.0.11:34556
+--server 192.168.0.11 --working-directory C:\MyProject
+--server 192.168.0.11:34556 --working-directory C:\MyProject
 ```
 
 :::note
@@ -148,30 +148,30 @@ Boygrouping 最主要的工作，是把项目的 *Patch*（草图）—— 也�
 
 这里不用重新造轮子，看看 [Remoter](https://github.com/vvvv/Remoter)，它能帮你做这件事。
 
-### Synchronisation / 同步 {#synchronisation}
-
-如果你需要逐帧精确同步，比如做 LED 屏或立体渲染，首先要确保有硬件 [genlock](https://en.wikipedia.org/wiki/Genlock)。比如用 NVIDIA Quadro Sync 卡，再用 [VL.Nvidia.NvAPI](https://forum.vvvv.org/t/vl-nvidia-nvapi/23968) 来配置。
-
-除了用 NvAPI 提供的同步帧计数，你也可以用 [PTP](https://en.wikipedia.org/wiki/Precision_Time_Protocol) 同步各台电脑的系统时钟，然后直接依靠时钟。PTP 配置起来有点麻烦，你有这些选择：
-
-- [用免费工具（英文）](https://thegraybook.vvvv.org/reference/best-practice/ptp.html)
-- [用商业工具](https://www.greyware.com/software/domaintime/)
-
-同步数值的话，我们推荐用 [Public Channel](the_channelbrowser.md) 和[绑定](bindings.md)。
-
-### Splitting Views / 拆分画面 {#splitting-views}
-
-Boygrouping 的场景里，经常要把一台相机的视角拆到多个输出上。看看 VL.Stride 自带的 `LookAtRectCamera` 节点的帮助文档。用它可以给多个输出做出无缝衔接的离轴相机视锥体，共用同一个视角。
-
 ### Launching Clients / 启动客户端 {#launching-clients}
 
 你时不时会想在所有客户端上同时启动或重启 vvvv。可能是要改启动参数，也可能是要从崩溃中恢复。
 
 这种时候可以看看 [Remoter](https://github.com/vvvv/Remoter)。它不光能管 vvvv，还能管你要在一批客户端上运行的其他程序。
 
+### Splitting Views / 拆分画面 {#splitting-views}
+
+Boygrouping 的场景里，经常要把一台相机的视角拆到多个输出上。看看 VL.Stride 自带的 `LookAtRectCamera` 节点的帮助文档。用它可以给多个输出做出无缝衔接的离轴相机视锥体，共用同一个视角。
+
 ### Projection Mapping / 投影映射 {#projection-mapping}
 
 大型往往意味着投影映射。这方面的需求五花八门，所以 vvvv 支持[多种方案](https://vvvv.org/packs/?c=Projection%20Mapping)，包括 [Scalable Display](https://www.scalabledisplay.com/) 和 [VIOSO](https://vioso.com/) 的自动校准系统。
+
+### Synchronisation / 同步 {#synchronisation}
+
+如果你需要逐帧精确同步，比如做 LED 屏或立体渲染，首先要确保有硬件 [genlock](https://en.wikipedia.org/wiki/Genlock)。比如用 NVIDIA Quadro Sync 卡，再用 [VL.Nvidia.NvAPI](https://forum.vvvv.org/t/vl-nvidia-nvapi/23968) 来配置。
+
+除了用 NvAPI 提供的同步帧计数，你也可以用 [PTP](https://en.wikipedia.org/wiki/Precision_Time_Protocol) 同步各台电脑的系统时钟，然后直接依靠时钟。PTP 配置起来有点麻烦，你有这些选择：
+
+- [用免费工具](../best-practice/ptp.md)
+- [用商业工具](https://www.greyware.com/software/domaintime/)
+
+同步数值的话，我们推荐用 [Public Channel](the_channelbrowser.md) 和[绑定](bindings.md)。
 
 ### Stereoscopic Rendering / 立体渲染 {#stereoscopic-rendering}
 

@@ -2,9 +2,11 @@
 title: Video Recording / 把输出录成视频
 slug: /best-practice/video-recording
 source_path: reference/best-practice/video-recording.md
-source_blob: 4539d40ae471ffa7e66bce0ec1302b89e953e4da
+source_blob: 46b72bc6ba8c108775388221d6bf5301780e9837
 status: translated
-last_synced: '2026-08-13'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: VL.ScreenRecorder、VL.LoopTool 改称 Pack
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/best-practice/video-recording.html)
@@ -35,12 +37,12 @@ Windows 10 上一般已经装好了，没有的话可以从 Microsoft Store 装�
 
 ## VL.ScreenRecorder {#vlscreenrecorder}
 
-想把录制做进自己的应用里，看看 [VL.ScreenRecorder](https://www.nuget.org/packages/VL.ScreenRecorder) 这个 NuGet。
+想把录制做进自己的应用里，看看 [VL.ScreenRecorder](https://www.nuget.org/packages/VL.ScreenRecorder) 这个 Pack。
 
 ## VL.LoopTool {#vllooptool}
 
 一组节点，用来简化循环动画的制作。它包含能响应全局音序器的动画节点，让平滑的缓动动画很容易做出来；还提供了预设的动画相机和场景。能捕获视频、图像序列和图片。
-NuGet：[VL.LoopTool](https://www.nuget.org/packages/VL.LoopTool)
+Pack：[VL.LoopTool](https://www.nuget.org/packages/VL.LoopTool)
 
 ## High resolution Texture/Image Writer / 高分辨率纹理／图像写出 {#high-resolution-textureimage-writer}
 

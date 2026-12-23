@@ -2,9 +2,9 @@
 title: Running vvvv on a Mac / 在 Mac 上运行 vvvv
 slug: /best-practice/vvvv-on-mac
 source_path: reference/best-practice/vvvv-on-mac.md
-source_blob: 5bc78b26c7ee36ef78275a27f1e9b3cba1af953b
+source_blob: 75f789799dc22b756587040770fb0464b99aa5ad
 status: translated
-last_synced: '2026-08-13'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/best-practice/vvvv-on-mac.html)

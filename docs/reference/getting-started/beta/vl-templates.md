@@ -2,9 +2,9 @@
 title: VL Templates / VL 模板
 slug: /getting-started/beta-vl-templates
 source_path: reference/getting-started/beta/vl-templates.md
-source_blob: 1f996bb0668c53996e70812188b27cd66d1f00f9
+source_blob: 02696eea2b05f950ea876766527134a8cd165224
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/getting-started/beta/vl-templates.html)

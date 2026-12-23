@@ -2,9 +2,9 @@
 title: Shaders / 着色器
 slug: /libraries/3d/shaders
 source_path: reference/libraries/3d/shaders.md
-source_blob: 2f39285c28bda52517e6e63da935ff35d4b665a7
+source_blob: 4f69f675f38d1eddc622cd80a9005a6e50536159
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/3d/shaders.html)

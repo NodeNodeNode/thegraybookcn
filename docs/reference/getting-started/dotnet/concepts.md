@@ -2,9 +2,9 @@
 title: C# Concepts / C# 概念
 slug: /getting-started/csharp-concepts
 source_path: reference/getting-started/dotnet/concepts.md
-source_blob: cf6b25960f2290f21c1957351e2d73b11de2d988
+source_blob: 3503a5b1f077d1be8b5b6c6818ef3b0b69d812d7
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/getting-started/dotnet/concepts.html)

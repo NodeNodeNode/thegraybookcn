@@ -2,9 +2,11 @@
 title: Exporting Applications / 导出应用
 slug: /develop-environment/exporting
 source_path: reference/hde/exporting.md
-source_blob: 537c5e8c818e28f23206a2fa1050c998c05e4f62
+source_blob: 6dd283d21bee7caaae8d47363297a73b11605999
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 8.0 起默认自带 .NET 运行时导出；新增 Satori GC 选项
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/exporting.html)
@@ -36,7 +38,7 @@ vvvvc.exe MyApp.vl
 ```
 
 :::note
-你必须确保编译器能访问到草图引用的所有 NuGet。目前这意味着你得手动安装它们，或者用 `--nuget-path`、`--package-repositories`、`--export-package-sources` 这几个[命令行参数](commandline-arguments.md)把编译器指过去。
+编译器会像 vvvv 一样，从同样的几个来源还原草图引用的 Pack：nuget.org、文档旁边的 [`nuget.config`](../best-practice/project-setup.md#package-sources) 文件，以及 `--package-repositories` 指定的文件夹。另见[开发时使用本地 Pack](../best-practice/project-setup.md#local-packs-during-development)。
 :::
 
 ### Compiler arguments / 编译器参数 {#compiler-arguments}
@@ -45,7 +47,7 @@ vvvvc.exe MyApp.vl
 
 ## The Application Exporter UI / 导出界面 {#the-application-exporter-ui}
 
-![](https://thegraybook.vvvv.org/images/hde/exportdialog.png)
+![](https://thegraybook.vvvv.org/images/reference/hde/exportdialog.png)
 应用导出界面
 
 ## Application to export / 要导出哪个应用 {#application-to-export}
@@ -58,7 +60,7 @@ vvvvc.exe MyApp.vl
 
 导出成功后，输出目录里会有一个以你的应用命名的文件夹，可执行文件就在里面。**要在另一台电脑上运行，需要把这个文件夹的全部内容都拷过去。**
 
-### Commandline example: / 命令行示例 {#commandline-example}
+### Commandline example / 命令行示例 {#commandline-example}
 
 ```
 vvvvc.exe MyApp.vl --output-directory C:\temp
@@ -68,7 +70,7 @@ vvvvc.exe MyApp.vl --output-directory C:\temp
 
 指定一个 .ico 文件作为生成的可执行文件的图标。
 
-### Commandline example: / 命令行示例 {#commandline-example-1}
+### Commandline example / 命令行示例 {#commandline-example-1}
 
 ```
 vvvvc.exe MyApp.vl --app-icon C:\temp\my.ico
@@ -81,7 +83,7 @@ vvvvc.exe MyApp.vl --app-icon C:\temp\my.ico
 * **Relative to document（相对于文档）**：开发期最好用。资源在哪就从哪引用，你不必操心搬动资源的事，可以快速试导出。
 * **Relative to output（相对于输出）**：正式导出用这个。它要求你手动把资源摆到相对于可执行文件的位置上，和开发时它们相对于根文档的位置一致。这样整个输出目录就可以整体搬走、部署到别的电脑。
 
-### Commandline example: / 命令行示例 {#commandline-example-2}
+### Commandline example / 命令行示例 {#commandline-example-2}
 
 ```
 vvvvc.exe MyApp.vl --asset-behavior RelativeToDocument
@@ -91,7 +93,7 @@ vvvvc.exe MyApp.vl --asset-behavior RelativeToDocument
 
 选择生成 Windows 图形程序（WinExe）还是控制台程序（Exe）。
 
-### Commandline example: / 命令行示例 {#commandline-example-3}
+### Commandline example / 命令行示例 {#commandline-example-3}
 
 ```
 vvvvc.exe MyApp.vl --output-type Exe
@@ -103,10 +105,21 @@ vvvvc.exe MyApp.vl --output-type Exe
 
 选择为哪个操作系统和架构构建。目前支持：win-x64 | win-x86 | win-arm64 | osx-x64 | osx-arm64 | linux-x64 | linux-arm | linux-arm64
 
-### Commandline example: / 命令行示例 {#commandline-example-4}
+### Commandline example / 命令行示例 {#commandline-example-4}
 
 ```
 vvvvc.exe MyApp.vl --rid linux-arm64
+```
+
+## .NET Runtime / .NET 运行时 {#net-runtime}
+
+- **Self-contained**：把 .NET 运行时一起打包进程序。输出会变大，换来的方便是目标电脑上不用另装对应版本的 .NET 运行时。
+- **Satori GC**：使用实验性的 [Satori](https://github.com/dotnet/runtime/discussions/115627#discussioncomment-13162705) 垃圾回收器，前提是勾选了 Self-contained。这个勾选框实际做的事，就是给你的项目加一个对 [PublishWithSatoriGC](https://www.nuget.org/packages/PublishWithSatoriGC/) 这个 NuGet 的引用。所以用 vvvvc 导出时想用 Satori，要确保引用了这个 NuGet。
+
+### Commandline examples / 命令行示例 {#commandline-examples}
+
+```
+vvvvc.exe MyApp.vl --self-contained false //to opt out of the default
 ```
 
 ## Error handling / 错误处理 {#error-handling}
@@ -115,7 +128,7 @@ vvvvc.exe MyApp.vl --rid linux-arm64
 
 有时候你清楚草图里有错误、但暂时就想放着不管，同时还要能导出。
 
-#### Commandline example: / 命令行示例 {#commandline-example-5}
+#### Commandline example / 命令行示例 {#commandline-example-5}
 
 ```
 vvvvc.exe MyApp.vl --ignore-errors true
@@ -131,7 +144,7 @@ vvvvc.exe MyApp.vl --ignore-errors true
 
 打开之后，导出前会先清掉上次导出的产物（也就是删掉 `\src` 文件夹）。这会让导出变慢，但能确保旧产物不会干扰这次导出。
 
-### Commandline example: / 命令行示例 {#commandline-example-6}
+### Commandline example / 命令行示例 {#commandline-example-6}
 
 ```
 vvvvc.exe MyApp.vl --clean false
@@ -153,13 +166,15 @@ vvvvc.exe MyApp.vl --clean false
 
 ## Dependencies / 依赖 {#dependencies}
 
-用 vvvv 导出的程序，默认要求目标电脑装有对应版本的 .NET 运行时：
+从 vvvv 8.0 起，程序默认以 “Self-contained” 方式导出，也就是自带所需的 .NET 运行时。
+
+如果导出时不勾 “Self-contained”，那么要在任何电脑上运行，都得先装好对应版本的 .NET 运行时：
 
 * vvvv 8.x：[.NET 10 运行时](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 * vvvv 6.x 和 7.x：[.NET 8 运行时](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 * vvvv 5.x：[.NET 6 运行时](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
 
-另外，如果程序引用了 VL.Stride，并且用到 FileTexture 或 FileModel 节点，还需要装：
+不管勾没勾 “Self-contained”，下面这条都适用：如果程序引用了 VL.Stride，并且用到 FileTexture 或 FileModel 节点，还需要装：
 
 * Microsoft Visual C++ 可再发行组件包：[64 位](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 * vvvv 8.x：[.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
@@ -167,7 +182,7 @@ vvvvc.exe MyApp.vl --clean false
 * vvvv 5.x：[MSBuild Tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16)
 
 :::note
-你的程序还可能引用了其他[包](https://vvvv.org/packs)，所以目标电脑也许还要装别的依赖。具体需要哪些，一般会写在那个包的 readme 里。
+你的程序还可能引用了其他 [Pack](https://vvvv.org/packs)，所以目标电脑也许还要装别的依赖。具体需要哪些，一般会写在那个 Pack 的 readme 里。
 :::
 
 ## Advanced build configuration / 进阶构建配置 {#advanced-build-configuration}

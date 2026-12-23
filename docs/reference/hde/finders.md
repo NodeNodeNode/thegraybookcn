@@ -2,9 +2,9 @@
 title: Finders / 查找
 slug: /develop-environment/finders
 source_path: reference/hde/finders.md
-source_blob: 424859e2a2b75f602bb448f490feb655502e80ca
+source_blob: ddc50e768570058b2d9182b77cfc735e9aab8956
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/finders.html)

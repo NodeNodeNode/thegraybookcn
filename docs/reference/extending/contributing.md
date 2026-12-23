@@ -1,10 +1,12 @@
 ---
-title: Contributing to existing libraries / 为已有的节点库贡献代码
+title: Contributing to a Pack / 为 Pack 贡献代码
 slug: /extending/contributing
 source_path: reference/extending/contributing.md
-source_blob: 6aad729e5010534b196ec1fb326474675ecc1eac
+source_blob: 2c2d3d3d2a0f2674ace0f56a862a06480211936d
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 新增：手动打开 Pack 里的文档即可让整个 Pack 可编辑
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/contributing.html)
@@ -47,7 +49,10 @@ vl-libs\VL.Devices.Kinect2\
 
 包仓库路径下找到的包，会和你装过的其他 NuGet 一样出现在 `Dependencies > VL Nugets` 里。所以在任意 .vl 文档里都能直接引用、直接改。不过注意：有些包带 C# 解决方案，得先编译过才能用。
 
-默认情况下[源码包是只读的](/language/compilation#read-only-packages)，也就是说你没法在 vvvv 里编辑它们。想让某些包可编辑，你得通过[命令行参数](/develop-environment/commandline-arguments)把它们指定为可编辑的包，比如：
+默认情况下 [Pack 是只读的](/language/compilation#read-only-packs)，也就是说你没法在 vvvv 里编辑它们。想编辑个别 Pack，有两个办法：
+
+* 手动打开（`Ctrl` `+` `O`，或者直接拖进编辑器）属于某个 Pack 的文档（帮助文档不算），整个 Pack 就会被当作可编辑
+* 用 `--editable-packages` 这个[命令行参数](/develop-environment/commandline-arguments)把一批 Pack 指定为可编辑，比如：
 
 ```
 --editable-packages VL.Audio;VL.Devices*
@@ -55,4 +60,4 @@ vl-libs\VL.Devices.Kinect2\
 
 ## Switching between source and binary packages / 在源码包和二进制包之间切换 {#switching-between-source-and-binary-packages}
 
-比如你一开始把 VL.Audio 当 NuGet 装了，后来想 fork 它、克隆源码下来改。只要把源码放进包仓库路径、并把路径告诉 vvvv，vvvv 就会优先用源码包而不是同名的二进制 NuGet。于是「设不设包仓库路径」这一个开关，就能让你在版本管理下的源码和同名二进制包之间来回切换。
+比如你一开始装了 VL.Audio 这个 Pack，后来想 fork 它、克隆源码下来当源码包改。只要把源码放进包仓库路径、并把路径告诉 vvvv，vvvv 就会优先用源码包，而不是同名的二进制 Pack。于是「包仓库路径里放不放这个 Pack」这一个开关，就能让你在版本管理下的源码和同名二进制包之间来回切换。

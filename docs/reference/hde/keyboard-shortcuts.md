@@ -2,9 +2,11 @@
 title: Keyboard Shortcuts / 快捷键
 slug: /develop-environment/keyboard-shortcuts
 source_path: reference/hde/keyboard-shortcuts.md
-source_blob: 784126e7c2ddf963b4a3b719528624430d60c279
+source_blob: 53960d1d6ecc01889c8100cb6e13ca34b571b308
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 窗口快捷键表按 8.0 更新，新增引用管理器；连线可拖到别的枢纽
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/keyboard-shortcuts.html)
@@ -36,22 +38,22 @@ last_synced: '2026-10-25'
 
 | 窗口 | 按键 |
 |---|---|
+| 帮助面板 | <span class="keyseq"><kbd>F1</kbd></span> |
 | 关于 | <span class="keyseq"><kbd>Shift</kbd><kbd>F1</kbd></span> |
-| 应用导出 | <span class="keyseq"><kbd>F10</kbd></span> |
+| 设置 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F1</kbd></span> |
 | 调试视图 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F2</kbd></span> |
-| Packman | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F3</kbd></span> |
+| 日志 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F2</kbd></span> |
+| 按键与鼠标显示 | <span class="keyseq"><kbd>Shift</kbd><kbd>F2</kbd></span> |
+| 包管理器（Packman） | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F3</kbd></span> |
+| 引用管理器 | <span class="keyseq"><kbd>Shift</kbd><kbd>F3</kbd></span> |
 | 通道浏览器 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F4</kbd></span> |
 | 控制台 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F5</kbd></span> |
-| 帮助面板 | <span class="keyseq"><kbd>F1</kbd></span> |
+| 应用导出 | <span class="keyseq"><kbd>F10</kbd></span> |
 | Inspector | <span class="keyseq"><kbd>Ctrl</kbd><kbd>I</kbd></span> |
-| 按键与鼠标显示 | <span class="keyseq"><kbd>Shift</kbd><kbd>F2</kbd></span> |
-| 日志 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F2</kbd></span> |
-| NuGet 命令行 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F3</kbd></span> |
 | 草图文档说明 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>M</kbd></span> |
-| 设置 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F1</kbd></span> |
-| Show & Tell | <span class="keyseq"><kbd>Ctrl</kbd><kbd>3</kbd></span> |
 | 方案浏览器 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>J</kbd></span> |
 | 方案浏览器的 .NET 依赖 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>U</kbd></span> |
+| Show & Tell | <span class="keyseq"><kbd>Ctrl</kbd><kbd>3</kbd></span> |
 | 让窗口置顶 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>T</kbd></span> |
 
 ## Document Menu / 文档菜单 {#document-menu}
@@ -193,27 +195,28 @@ last_synced: '2026-10-25'
 
 ## Links / 连线 {#links}
 
-| 操作 | 按键 |
-|---|---|
-| 拉连线时创建一个 IOBox | 在草图里以中键单击收尾（或 <span class="keyseq"><kbd>Alt</kbd></span> + 左键单击） |
-| 拉连线时创建输入或输出针脚 | 在草图里以 <span class="keyseq"><kbd>Ctrl</kbd></span> + 左键单击收尾 |
-| 拉连线时创建一个 Pad | 在草图里以 <span class="keyseq"><kbd>Shift</kbd></span> + 左键单击收尾 |
-| 拉连线时创建一个节点 | 以双击左键收尾 |
-| 拉连线时插入一个折点 | 在草图空白处单击 |
-| 在已有连线上插入折点 | 在连线上按下并拖出一个新的点 |
-| 从已有连线上移除折点 | 单击选中该点，然后按 <kbd>Delete</kbd> |
-| 拉连线时在 IF 或 LOOP 区块里创建 accumulator 的输入／输出代理 | 在区块内以 <span class="keyseq"><kbd>Ctrl</kbd></span> + 左键单击收尾 |
-| 拉连线时在 LOOP 区块里创建 splicer 的输入／输出代理 | 在区块内以 <span class="keyseq"><kbd>Ctrl</kbd><kbd>Shift</kbd></span> + 左键单击收尾 |
-| 在已有连线上插入一个 IOBox | 在连线上双击右键 |
-| 删除一条连线 | 中键单击它，或选中后按 <kbd>Delete</kbd> |
-| 连完一条线后，从同一个源再拉一条 | 以中键单击收尾 |
-| 把连线指派给某个 Operation | 右键 -> Assign -> （Operation） |
-| 清除连线的 Operation 指派 | 右键 -> Assign -> Clear assignment |
-| 在已有连线上插入一个 Pad | <span class="keyseq"><kbd>Shift</kbd></span> + 双击左键，或在连线上双击右键 |
-| 在已有连线上插入一个节点 | 在连线上双击左键 |
-| 显示连线的提示框，查看当前值和它被指派给哪个 Operation | 悬停连线时按住 <span class="keyseq"><kbd>Ctrl</kbd></span> |
-| 强制连到一个本来不接受该连接的数据枢纽 | <span class="keyseq"><kbd>Space</kbd></span> |
-| 框选时强制把连线也选进来（即使已经选中了节点或 Pad） | <span class="keyseq"><kbd>Space</kbd></span> |
+| 操作 | 按键 | 帮助 |
+|---|---|---|
+| 拉连线时创建一个 IOBox | 在草图里以中键单击收尾（或 <span class="keyseq"><kbd>Alt</kbd></span> + 左键单击） |  |
+| 拉连线时创建输入或输出针脚 | 在草图里以 <span class="keyseq"><kbd>Ctrl</kbd></span> + 左键单击收尾 |  |
+| 拉连线时创建一个 Pad | 在草图里以 <span class="keyseq"><kbd>Shift</kbd></span> + 左键单击收尾 |  |
+| 拉连线时创建一个节点 | 以双击左键收尾 |  |
+| 拉连线时插入一个折点 | 在草图空白处单击 |  |
+| 在已有连线上插入折点 | 在连线上按下并拖出一个新的点 |  |
+| 从已有连线上移除折点 | 单击选中该点，然后按 <kbd>Delete</kbd> |  |
+| 拉连线时在 IF 或 LOOP 区块里创建 accumulator 的输入／输出代理 | 在区块内以 <span class="keyseq"><kbd>Ctrl</kbd></span> + 左键单击收尾 |  |
+| 拉连线时在 LOOP 区块里创建 splicer 的输入／输出代理 | 在区块内以 <span class="keyseq"><kbd>Ctrl</kbd><kbd>Shift</kbd></span> + 左键单击收尾 |  |
+| 在已有连线上插入一个 IOBox | 在连线上双击右键 |  |
+| 删除一条连线 | 中键单击它，或选中后按 <kbd>Delete</kbd> |  |
+| 连完一条线后，从同一个源再拉一条 | 以中键单击收尾 |  |
+| 把连线指派给某个 Operation | 右键 -> Assign -> （Operation） |  |
+| 清除连线的 Operation 指派 | 右键 -> Assign -> Clear assignment |  |
+| 在已有连线上插入一个 Pad | <span class="keyseq"><kbd>Shift</kbd></span> + 双击左键，或在连线上双击右键 |  |
+| 在已有连线上插入一个节点 | 在连线上双击左键 |  |
+| 显示连线的提示框，查看当前值和它被指派给哪个 Operation | 悬停连线时按住 <span class="keyseq"><kbd>Ctrl</kbd></span> |  |
+| 强制连到一个本来不接受该连接的数据枢纽 | <span class="keyseq"><kbd>Space</kbd></span> |  |
+| 框选时强制把连线也选进来（即使已经选中了节点或 Pad） | <span class="keyseq"><kbd>Space</kbd></span> |  |
+| 重新排布连线 | 在某个枢纽（针脚、Pad……）附近抓起连线，拖到另一个枢纽上放下 | [帮助](../language/links.md) |
 
 ## Finders / 查找 {#finders}
 

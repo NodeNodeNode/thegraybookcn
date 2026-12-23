@@ -2,9 +2,9 @@
 title: Build Result / 构建结果
 slug: /develop-environment/debugging-build-result
 source_path: reference/hde/debugging-buildresult.md
-source_blob: 3457da81315c072633026ff9c004a5e68f15053a
+source_blob: 5ca42078fc79a1d269b83de3767b639835afe340
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/debugging-buildresult.html)

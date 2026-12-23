@@ -2,9 +2,9 @@
 title: Detecting Changes / 检测变化
 slug: /explanations/detecting-changes
 source_path: introduction/mut3.md
-source_blob: 8437fb159b6a40fc4a0a20eb1adb2591b85f39d6
+source_blob: 19c2d81b9ff25372b65a65d2334be27caa7f6d4a
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/mut3.html)

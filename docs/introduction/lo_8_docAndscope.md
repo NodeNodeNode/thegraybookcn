@@ -2,9 +2,9 @@
 title: Documents, Dependencies and Scopes / 文档、依赖与作用域
 slug: /explanations/documents-dependencies-and-scopes
 source_path: introduction/lo_8_docAndscope.md
-source_blob: f6a29f776dc096ea380ff7f8cc40989cbe0be82b
+source_blob: 6b0b4c691d31999490b1d3c5106dd178992186b7
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/lo_8_docAndscope.html)

@@ -2,9 +2,9 @@
 title: Frames / 边框
 slug: /language/frames
 source_path: reference/language/frames.md
-source_blob: 2501321c9dfae9bdf5f6de35e5652e8ba634ce83
+source_blob: 09d2061d0cd74c82af5ae0dd477149787d341158
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/frames.html)

@@ -2,14 +2,14 @@
 title: Providing Help / 提供帮助文档
 slug: /extending/providing-help
 source_path: reference/extending/providing-help.md
-source_blob: 8fe21633f9f18cef7291528decb98ef11e3e1c09
+source_blob: 86397937443e08ab4e3bdb7b400f67be7bcc3f6b
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/providing-help.html)
 
-[帮助面板](/develop-environment/finding-help#help-browser)里显示的包信息取自它们的 nuspec 配置，显示方式如下：
+[帮助面板](/develop-environment/finding-help#help-browser)里显示的 Pack 信息取自它们的 nuspec 配置，显示方式如下：
 
 ![](https://thegraybook.vvvv.org/images/reference/extending/helpbrowser.png)
 
@@ -17,7 +17,7 @@ last_synced: '2026-08-12'
 * 描述：`<description>`
 * 作者：`<authors>`
 * 版本：`<version>`
-* Readme：自动生成的、指向 nuget.org 上该包 `<readme>` 的链接
+* Readme：自动生成的、指向 nuget.org 上该 Pack `<readme>` 的链接
 * 网站：`<projectUrl>`
 * 源码：`<repository>`
 * 聊天：由 [HelpbrowserContentX.xml](https://github.com/vvvv/PublicContent/blob/master/HelpBrowser/) 指定
@@ -25,7 +25,7 @@ last_synced: '2026-08-12'
 
 ## Tutorials and Courses / 教程与课程 {#tutorials-and-courses}
 
-想链接的教程或课程不一定绑定到某个具体的包时，把这些信息写进 [TutorialsAndCourses.xml](https://github.com/vvvv/PublicContent/blob/master/HelpBrowser/TutorialsAndCourses.xml) —— 每个帮助面板都会自动下载并显示它。
+想链接的教程或课程不一定绑定到某个具体的 Pack 时，把这些信息写进 [TutorialsAndCourses.xml](https://github.com/vvvv/PublicContent/blob/master/HelpBrowser/TutorialsAndCourses.xml) —— 每个帮助面板都会自动下载并显示它。
 
 ## Help Patches / 帮助文档 {#help-patches}
 
@@ -109,6 +109,6 @@ FileReader 带一个高优先级帮助标记，SplitToLines 带一个低优先�
 
 如果你看到这个警告，检查以下几点：
 
-* 确认你正在添加帮助文档的那个包，是作为[源码包仓库](/extending/contributing#source-package-repositories)被引用的
+* 确认你正在添加帮助文档的那个 Pack，是作为[源码包仓库](/extending/contributing#source-package-repositories)被引用的
 * 确认你想设帮助标记的那个节点，与你眼下正在准备的这份帮助文档定义在同一个包里
 * 如果警告还在，保存你的帮助文档，重启 vvvv，重新打开这份草图，再试一次

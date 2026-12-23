@@ -57,7 +57,21 @@ module.exports = function upstreamRedirects(context) {
         fs.writeFileSync(target, page(base + slug));
         n++;
       }
-      console.log(`[upstream-redirects] 已生成 ${n} 个上游路径跳转页`);
+      // 已删除的页面：本站旧 slug 和上游旧路径都跳到接手的页面（清单与理由见 translation/retired-pages.json）
+      const retired = require(path.join(context.siteDir, 'translation/retired-pages.json')).pages;
+      for (const r of retired) {
+        const targets = [
+          path.join(outDir, r.slug, 'index.html'),
+          path.join(outDir, r.source_path.replace(/\.mdx?$/, '.html')),
+        ];
+        for (const target of targets) {
+          if (fs.existsSync(target)) throw new Error(`已删除页面的跳转页与站内文件冲突：${target}`);
+          fs.mkdirSync(path.dirname(target), {recursive: true});
+          fs.writeFileSync(target, page(base + r.to));
+          n++;
+        }
+      }
+      console.log(`[upstream-redirects] 已生成 ${n} 个跳转页（含 ${retired.length} 个已删除页面）`);
     },
   };
 };

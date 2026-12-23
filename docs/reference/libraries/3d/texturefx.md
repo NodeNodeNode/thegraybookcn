@@ -2,14 +2,14 @@
 title: TextureFX / TextureFX
 slug: /libraries/3d/texturefx
 source_path: reference/libraries/3d/texturefx.md
-source_blob: 5da6841230d80db2d9cf38b7d009001f1d827bd7
+source_blob: 0f6d04c46d9da8270822fb771cfbaeb090ba4c72
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/libraries/3d/texturefx.html)
 
-TextureFX 是一套规范，规定了那些基于 GPU／着色器做纹理运算的节点该长什么样。着色器用 [SDSL（英文）](https://doc.stride3d.net/latest/en/manual/graphics/effects-and-shaders/shading-language/index.html)编写，它是 [HLSL（英文）](http://msdn.microsoft.com/en-us/library/windows/desktop/bb509561%28v=vs.85%29.aspx)的一个超集。我们把它们分成 Source、Mixer、Filter 和 Util 几类。
+TextureFX 是一套规范，规定了那些基于 GPU／着色器做纹理运算的节点该长什么样。着色器用 [SDSL（英文）](https://doc.stride3d.net/latest/en/manual/graphics/effects-and-shaders/shading-language/index.html)编写，它是 [HLSL（英文）](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics)的一个超集。我们把它们分成 Source、Mixer、Filter 和 Util 几类。
 
 要写自己的 TextureFX，你需要知道这些：
 

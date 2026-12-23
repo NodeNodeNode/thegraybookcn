@@ -2,9 +2,9 @@
 title: Rendering / 渲染
 slug: /libraries/3d/rendering
 source_path: reference/libraries/3d/rendering.md
-source_blob: 74ce12f4d70981a95f9de6708fa2171ac09519ff
+source_blob: 5e0f68a601fcedb45bee5b49e13a0f936cb434e2
 status: translated
-last_synced: '2026-08-13'
+last_synced: '2026-12-23'
 ---
 
 VL.Stride 提供两套渲染工作流：

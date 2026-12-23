@@ -2,9 +2,9 @@
 title: Looking at Things / 看待事物
 slug: /explanations/looking-at-things
 source_path: introduction/looking-at-things.md
-source_blob: aa781b717b81a1a74aba1c21bfa2c1d584215fc3
+source_blob: f12ba15b634f82476388e31a9ca9c8b4a77502c1
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/introduction/looking-at-things.html)

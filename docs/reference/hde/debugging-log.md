@@ -2,9 +2,9 @@
 title: Log / 日志
 slug: /develop-environment/debugging-log
 source_path: reference/hde/debugging-log.md
-source_blob: 915d1a64c4b1c733d831abe3a89e7905e4380f7a
+source_blob: 11be1ac77a012477409616431e8380500afff60d
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/debugging-log.html)

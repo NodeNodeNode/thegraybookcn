@@ -1,0 +1,23 @@
+{
+  "_readme": [
+    "上游删掉、我们也随之删掉的页面。旧地址不能就这么 404：外部链接、搜索引擎收录、读者书签都还指着它。",
+    "plugins/upstream-redirects.js 会在构建时给 slug（本站旧网址）和 source_path（上游旧路径）各放一个跳转页，指向 to。",
+    "to 是本站 URL；选上游删页之后接手那部分内容的页面。"
+  ],
+  "pages": [
+    {
+      "slug": "/develop-environment/navigating-a-project",
+      "source_path": "reference/hde/navigating_a_project.md",
+      "to": "/develop-environment/solution-explorer",
+      "removed": "2026-12-23",
+      "why": "上游 e01b8fa（2026-11，vvvv 8.0）删除；文档菜单、依赖菜单被方案浏览器和 Packman 取代"
+    },
+    {
+      "slug": "/develop-environment/project-structure",
+      "source_path": "reference/hde/project_structure.md",
+      "to": "/develop-environment/solution-explorer",
+      "removed": "2026-12-23",
+      "why": "上游 e01b8fa（2026-11，vvvv 8.0）删除；原页只有一张示意图"
+    }
+  ]
+}

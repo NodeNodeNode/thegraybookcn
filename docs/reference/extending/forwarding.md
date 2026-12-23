@@ -2,9 +2,9 @@
 title: Forwarding .NET Libraries / 转发 .NET 库
 slug: /extending/forwarding
 source_path: reference/extending/forwarding.md
-source_blob: 60884ea8ed32803da9cb17f36247d447e1fdea65
+source_blob: f7148b0f4d2311613f6ea705c640169eb49ae414
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/forwarding.html)

@@ -2,9 +2,9 @@
 title: Operations
 slug: /language/operations
 source_path: reference/language/operations.md
-source_blob: 770f7ca90335702c72b21faaf2eecac7cf234e2d
+source_blob: 5d7c5de11191e9afe9f6ea97c3978097c610c13d
 status: translated
-last_synced: '2026-10-25'
+last_synced: '2026-12-23'
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/operations.html)
@@ -156,10 +156,10 @@ Operation 定义里的输入和输出，会在对应的节点上呈现为针脚�
 
 Operation 的签名决定了它的输入和输出在对应节点上的排列顺序。
 
-静态 Operation 的签名可以直接在 Operation 定义的区块上打开。成员 Operation 的签名则要通过草图浏览器访问。
+静态 Operation 的签名可以直接在 Operation 定义的区块上打开。成员 Operation 的签名则要通过[草图浏览器](patch-explorer.md)访问。
 
 ![](https://thegraybook.vvvv.org/images/language/member-operation-signature.png)
-*在 [草图浏览器](patch-explorer.md) 中，成员 Operation “Update” 的已锁定签名*
+*在草图浏览器中，成员 Operation “Update” 的已锁定签名*
 
 ![](https://thegraybook.vvvv.org/images/language/static-operation-signature.png)
 *静态 Operation “Confine” 的未锁定签名*

@@ -77,22 +77,59 @@
       "confidence": "certain"
     },
     {
-      "from": "reference/hde/extensions.md",
-      "target": "../libraries/referencing.md#manage-nugets",
-      "fixed": "../libraries/referencing.md#nugets",
-      "reason": "referencing.md 里对应小节是 NuGets",
-      "confidence": "certain"
-    },
-    {
       "from": "reference/libraries/3d/texturefx.md",
       "target": "shaders.md#includes",
       "fixed": "shaders.md#includes-and-static-calls",
       "reason": "shaders.md 里对应小节是 Includes and Static Calls",
       "confidence": "certain"
+    },
+    {
+      "from": "reference/extending/contributing.md",
+      "target": "../language/compilation.md#read-only-packages",
+      "fixed": "../language/compilation.md#read-only-packs",
+      "reason": "上游 e01b8fa 把 compilation.md 的标题改成 Read-only Packs，这条链接没跟着改",
+      "confidence": "certain"
+    },
+    {
+      "from": "reference/extending/creating.md",
+      "target": "../language/compilation.md#read-only-packages",
+      "fixed": "../language/compilation.md#read-only-packs",
+      "reason": "上游 e01b8fa 把 compilation.md 的标题改成 Read-only Packs，这条链接没跟着改",
+      "confidence": "certain"
+    },
+    {
+      "from": "reference/extending/writing-nodes.md",
+      "target": "../language/compilation.md#read-only-packages",
+      "fixed": "../language/compilation.md#read-only-packs",
+      "reason": "上游 e01b8fa 把 compilation.md 的标题改成 Read-only Packs，这条链接没跟着改",
+      "confidence": "certain"
+    },
+    {
+      "from": "reference/hde/commandline-arguments.md",
+      "target": "../language/compilation.md#editable-packages",
+      "fixed": "../language/compilation.md#editable-packs",
+      "reason": "上游 e01b8fa 把 compilation.md 的标题改成 Editable Packs，这条链接没跟着改",
+      "confidence": "certain"
+    },
+    {
+      "from": "reference/hde/managing-nugets.md",
+      "target": "navigating_a_project.md#dependencies",
+      "fixed": "packman.md#managing-references",
+      "reason": "上游 e01b8fa 删除了 navigating_a_project.md（依赖菜单被 Packman 取代），这条链接没跟着改",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reference/language/patches.md",
+      "target": "../hde/navigating_a_project.md#active-document-menu",
+      "fixed": "../hde/solution-explorer.md#documents",
+      "reason": "上游 e01b8fa 删除了 navigating_a_project.md（文档菜单的职能并入方案浏览器），这条链接没跟着改",
+      "confidence": "inferred"
     }
   ],
   "docfxTabs": {
     "_note": "DocFX 的选项卡语法 `# [标签](#tab/tabid-N)`，不是标题也不是锚点。整个上游只有这一个文件用到，gb:import 需转成 Docusaurus 的 Tabs 组件（该页要改成 .mdx）。",
-    "files": ["introduction/lo_0_dataHubs.md"]
+    "files": [
+      "introduction/lo_0_dataHubs.md"
+    ]
   }
 }

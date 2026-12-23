@@ -2,9 +2,11 @@
 title: Writing nodes using C# / 用 C# 编写节点
 slug: /extending/writing-nodes
 source_path: reference/extending/writing-nodes.md
-source_blob: 69be4d848920c0c8944e94e82f2d32d10db2ef0c
+source_blob: 7cb597d8783f7a91e4576ab4e2bd63d5d9b4932c
 status: translated
-last_synced: '2026-08-12'
+last_synced: '2026-12-23'
+content_updated: '2026-12-23'
+update_note: 新增「选项提供者」：用 C# 给输入针脚提供随上下文变化的候选值
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/writing-nodes.html)
@@ -42,7 +44,7 @@ last_synced: '2026-08-12'
 一个 .vl 文档里引用的 .csproj 文件
 
 :::note
-如果你正在做的节点库将来要以 NuGet 的形式发布，就不要用引用 .csproj 文件这一招！那会强制整个包、以及所有依赖它的包变成可编辑的，于是你就失去了[只读包](/language/compilation#read-only-packages)带来的好处。
+如果你正在做的节点库将来要以 Pack 的形式发布，就不要用引用 .csproj 文件这一招！那会强制整个包、以及所有依赖它的包变成可编辑的，于是你就失去了[只读 Pack](/language/compilation#read-only-packs)带来的好处。
 :::
 
 ## Create the node / 创建节点 {#create-the-node}
@@ -483,3 +485,42 @@ public class ComPortDefinition : DynamicEnumDefinitionBase<ComPortDefinition>
 ```
 
 关于在 VL 里使用动态枚举，见[枚举](/language/enumerations#dynamic-enums)。
+
+### Choice Providers / 选项提供者 {#choice-providers}
+
+[动态枚举](#dynamic-enums)把输入限制在它自己的条目里 —— 只要这份列表不依赖别的东西，这就够用。可有些选项偏偏要看别的：摄像头能给哪些分辨率，取决于节点连着哪台设备；一个对象里能走哪些路径，取决于这个对象本身。这样的列表没法写成枚举，因为哪些值有效，只有在节点的上下文里才知道。
+
+这类情况就交给选项提供者。用户打字时，编辑器向提供者要建议；但针脚照样接受任意文本，所以你的节点得自己校验输入。
+
+做法是：给输入标上 `ChoiceProvider` 特性，并实现 `IChoiceProvider`。编辑器会自己创建这个提供者（所以它需要一个 public 的无参构造函数），再向它要选项：
+
+```csharp
+using VL.Core.Import;
+
+public static class Greeter
+{
+    public static string Greet([ChoiceProvider(typeof(GreetingChoiceProvider))] string greeting, string name)
+        => $"{greeting}, {name}!";
+}
+
+public sealed class GreetingChoiceProvider : IChoiceProvider
+{
+    public Task<IReadOnlyList<ChoiceEntry>?> GetChoicesAsync(IChoiceContext context, CancellationToken cancellationToken)
+    {
+        IReadOnlyList<ChoiceEntry>? choices = [new("Hello"), new("Hi"), new("Good morning")];
+        return Task.FromResult(choices);
+    }
+}
+```
+
+选项按提供者返回的顺序显示。`ChoiceEntry` 有一个 `Value`，也就是选中后实际插入的内容；还有一个可选的 `Label`。标签里要是有制表符，制表符后面的部分会作为次要文字显示，比如某个名字背后的类型。没什么可给的时候（比如节点没在运行）就返回 `null`，编辑器会退回成普通输入。
+
+选项还能顺带设定 Generic 节点的类型实参。给 `ChoiceEntry` 填上 `TypeArguments`，选中这个选项时就会把节点的类型参数一并填好。`PublicChannel` 节点就是这么做的：它的 `Path` 针脚列出现有 channel 的名字；选中其中一个，节点的类型也随之设成那个 channel 的值类型，用户不必另外再选。
+
+类型实参按节点声明类型参数的顺序，分给那些「没被 `ChoiceProviderRequires` 所列输入决定」的类型参数。空着的类型参数不止一个时，用 `ChoiceProvider` 特性上的 `TypePins` 指出由哪些针脚来显示这些类型。
+
+要根据节点本身来给选项，就用 `IChoiceContext`：`ReadInputAsync` 读另一个输入针脚的值，`ReadInstanceAsync` 读这个节点的过程实例。两者都在运行时的线程上执行你的 Delegate，所以要返回 *immutable*（不可变）的结果。提供者要读哪些输入，就在提供者类上用 `[ChoiceProviderRequires("Input")]` 写明。选项会随时间变化的话，还要实现 `IChoiceNotifier`。
+
+包装这类节点的草图会把选项传下去：只要草图里有 `ChoiceProviderRequires` 所列的那些输入，对节点针脚做 autoconnect 生成的针脚就会继承这个提供者。
+
+标准库自带了几个能直接用的提供者，比如给对象内路径（像 `Settings.Position.X`）用的 [`ValuePathChoiceProvider`](https://github.com/vvvv/VL.StandardLibs/blob/main/VL.Core/src/ValuePathChoiceProvider.cs)，以及给全局 channel 名字用的 [`ChannelChoiceProvider`](https://github.com/vvvv/VL.StandardLibs/blob/main/VL.Core/src/Reactive/ChannelChoiceProvider.cs)。
