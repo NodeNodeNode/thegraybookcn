@@ -21,7 +21,7 @@ vvvv 提供了两条截然不同的视频播放路子：
 * 引用 VL.Video 这个 Pack，就会带来 **VideoPlayer** [Video] 节点
 * 这个节点开箱即可播放相当广泛的[视频容器和编解码器（英文）](https://docs.microsoft.com/en-us/windows/win32/medfound/supported-media-formats-in-media-foundation)
 * 如果你缺了播放所需的某些编解码器，看看这个 [Mediafoundation 编解码器包](https://codecguide.com/media_foundation_codecs.htm)里有没有
-* 这个节点的用例请查阅帮助面板
+* 这个节点的用例请查阅 HelpBrowser
 
 ### 优点 {#advantages}
 
@@ -46,7 +46,7 @@ vvvv 提供了两条截然不同的视频播放路子：
   * VL.Skia（2D 引擎）：**ImagePlayer (Skia)** [Video] 或 **ImagePlayer (FrameBased Skia)** [Video]
 * VL.Stride 的 ImagePlayer 更偏好 [DDS 格式（英文）](https://www.reedbeta.com/blog/understanding-bcn-texture-compression-formats/)的图像（转换工具见下文）
 * 两者都支持播放 JPG、PNG 和 BMP 文件
-* 这些节点的用例请查阅帮助面板
+* 这些节点的用例请查阅 HelpBrowser
 
 ### 优点 {#advantages-1}
 

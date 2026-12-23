@@ -153,7 +153,16 @@ right-flanking：它前面若是标点，后面就必须是空白或标点。写
 ## 11. 不译清单
 
 产品名、节点名、菜单项、快捷键、类型名一律保留英文：
-`vvvv`、`VL`、`Stride`、`Skia`、`NuGet`、`Quad`、`IOBox`、`Record`、`Class`。
+`vvvv`、`VL`、`Stride`、`Skia`、`NuGet`、`Pack`、`Quad`、`IOBox`、`Record`、`Class`。
+
+**vvvv 界面上的窗口和功能名也一律保留英文**（RED 2026-12-23 拍板）：
+`NodeBrowser`、`Patch Explorer`、`HelpBrowser`、`Solution Explorer`、`Channel Browser`、`Packman`、
+`App Health`、`Build Result`、`Log`（指 Log 窗口时）、`Reference Manager`、`Choice Provider`、`Pin Editor`、`Data Hub`、`Data Sink`。
+
+判断标准：**读者在 vvvv 界面上能看到这个名字，或者它是 vvvv 自己起的功能名**，就写英文，不要硬造中文。
+「输入输出盒子」「节点浏览器」「应用健康」这类直译读着怪，读者也没法拿它去界面上找、去论坛搜。
+不加中文括注；确实需要解释时，用一句话说它是干什么的，而不是给它起个中文名。
+「English / 中文」标题里中文那半如果只剩这个英文名，整个标题只写英文（见 §11.5 例外）。
 
 具体每个词查 `terms.yml` 的 `status: keep-en`。
 

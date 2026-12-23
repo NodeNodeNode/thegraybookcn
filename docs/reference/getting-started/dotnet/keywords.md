@@ -106,7 +106,7 @@ for (int i = 0; i < 10; i++)
 [C# 参考](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/floating-point-numeric-types) · 在 VL 里叫 *Float64*，属于 *Primitives* 目录。
 
 :::note
-只有在节点浏览器里启用了 *Advanced* 视角时才会显示。
+只有在 NodeBrowser 里启用了 *Advanced* 视角时才会显示。
 :::
 
 ## else {#else}
@@ -196,7 +196,7 @@ enum Alignment {Left, Middle, Right};
 [C# 参考](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types) · 在 VL 里叫 *Integer64*，属于 *Primitives* 目录。
 
 :::note
-只有在节点浏览器里启用了 *Advanced* 视角时才会显示。
+只有在 NodeBrowser 里启用了 *Advanced* 视角时才会显示。
 :::
 
 ## namespace {#namespace}
@@ -222,7 +222,7 @@ var date = new DateTime(2002, 12, 24);
 [C# 参考](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null) · 属于 **Primitive.Object** 目录。
 
 :::note
-只有在节点浏览器里启用了 *Advanced* 视角时才会显示。
+只有在 NodeBrowser 里启用了 *Advanced* 视角时才会显示。
 :::
 
 ## operator {#operator}
@@ -270,7 +270,7 @@ var date = new DateTime(2002, 12, 24);
 [C# 参考](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types) · 在 VL 里叫 *Integer8*，属于 *Primitives* 目录。
 
 :::note
-只有在节点浏览器里启用了 *Advanced* 视角时才会显示。
+只有在 NodeBrowser 里启用了 *Advanced* 视角时才会显示。
 :::
 
 ## sealed {#sealed}
@@ -282,7 +282,7 @@ var date = new DateTime(2002, 12, 24);
 [C# 参考](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types) · 在 VL 里叫 *Integer16*，属于 *Primitives* 目录。
 
 :::note
-只有在节点浏览器里启用了 *Advanced* 视角时才会显示。
+只有在 NodeBrowser 里启用了 *Advanced* 视角时才会显示。
 :::
 
 ## sizeof {#sizeof}
@@ -326,7 +326,7 @@ var date = new DateTime(2002, 12, 24);
 [C# 参考](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types) · 在 VL 里叫 *Integer32 (Unsigned)*，属于 *Primitives* 目录。
 
 :::note
-只有在节点浏览器里启用了 *Advanced* 视角时才会显示。
+只有在 NodeBrowser 里启用了 *Advanced* 视角时才会显示。
 :::
 
 ## ulong {#ulong}
@@ -334,7 +334,7 @@ var date = new DateTime(2002, 12, 24);
 [C# 参考](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types) · 在 VL 里叫 *Integer64 (Unsigned)*，属于 *Primitives* 目录。
 
 :::note
-只有在节点浏览器里启用了 *Advanced* 视角时才会显示。
+只有在 NodeBrowser 里启用了 *Advanced* 视角时才会显示。
 :::
 
 ## unchecked {#unchecked}
@@ -350,7 +350,7 @@ var date = new DateTime(2002, 12, 24);
 [C# 参考](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types) · 在 VL 里叫 *Integer16 (Unsigned)*，属于 *Primitives* 目录。
 
 :::note
-只有在节点浏览器里启用了 *Advanced* 视角时才会显示。
+只有在 NodeBrowser 里启用了 *Advanced* 视角时才会显示。
 :::
 
 ## using {#using}

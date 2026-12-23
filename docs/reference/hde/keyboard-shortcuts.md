@@ -6,7 +6,7 @@ source_blob: 53960d1d6ecc01889c8100cb6e13ca34b571b308
 status: translated
 last_synced: '2026-12-23'
 content_updated: '2026-12-23'
-update_note: 窗口快捷键表按 8.0 更新，新增引用管理器；连线可拖到别的枢纽
+update_note: 窗口快捷键表按 8.0 更新，新增 Reference Manager；连线可拖到别的枢纽
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/hde/keyboard-shortcuts.html)
@@ -38,21 +38,21 @@ update_note: 窗口快捷键表按 8.0 更新，新增引用管理器；连线�
 
 | 窗口 | 按键 |
 |---|---|
-| 帮助面板 | <span class="keyseq"><kbd>F1</kbd></span> |
+| HelpBrowser | <span class="keyseq"><kbd>F1</kbd></span> |
 | 关于 | <span class="keyseq"><kbd>Shift</kbd><kbd>F1</kbd></span> |
 | 设置 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F1</kbd></span> |
 | 调试视图 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F2</kbd></span> |
-| 日志 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F2</kbd></span> |
+| Log | <span class="keyseq"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F2</kbd></span> |
 | 按键与鼠标显示 | <span class="keyseq"><kbd>Shift</kbd><kbd>F2</kbd></span> |
-| 包管理器（Packman） | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F3</kbd></span> |
-| 引用管理器 | <span class="keyseq"><kbd>Shift</kbd><kbd>F3</kbd></span> |
-| 通道浏览器 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F4</kbd></span> |
+| Packman | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F3</kbd></span> |
+| Reference Manager | <span class="keyseq"><kbd>Shift</kbd><kbd>F3</kbd></span> |
+| Channel Browser | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F4</kbd></span> |
 | 控制台 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>F5</kbd></span> |
 | 应用导出 | <span class="keyseq"><kbd>F10</kbd></span> |
 | Inspector | <span class="keyseq"><kbd>Ctrl</kbd><kbd>I</kbd></span> |
 | 草图文档说明 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>M</kbd></span> |
-| 方案浏览器 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>J</kbd></span> |
-| 方案浏览器的 .NET 依赖 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>U</kbd></span> |
+| Solution Explorer | <span class="keyseq"><kbd>Ctrl</kbd><kbd>J</kbd></span> |
+| Solution Explorer 的 .NET 依赖 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>U</kbd></span> |
 | Show & Tell | <span class="keyseq"><kbd>Ctrl</kbd><kbd>3</kbd></span> |
 | 让窗口置顶 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>T</kbd></span> |
 
@@ -120,8 +120,8 @@ update_note: 窗口快捷键表按 8.0 更新，新增引用管理器；连线�
 
 | 操作 | 按键 | 帮助 |
 |---|---|---|
-| 调出节点浏览器来创建节点 | 在草图空白处或连线上双击左键 | |
-| 替换一个节点 | 双击左键调出节点浏览器，选另一个节点。可能需要先按 <kbd>Esc</kbd> 清掉已有的选择 | |
+| 调出 NodeBrowser 来创建节点 | 在草图空白处或连线上双击左键 | |
+| 替换一个节点 | 双击左键调出 NodeBrowser，选另一个节点。可能需要先按 <kbd>Esc</kbd> 清掉已有的选择 | |
 | 把节点（或一组节点）移进／移出区块 | 拖动时按住 <span class="keyseq"><kbd>Space</kbd></span> | |
 | 把 Operation 节点指派给某个 Operation | 右键 -> Assign -> （Operation） | |
 | 清除节点的 Operation 指派 | 右键 -> Assign -> Clear assignment | |
@@ -159,11 +159,11 @@ update_note: 窗口快捷键表按 8.0 更新，新增引用管理器；连线�
 | （输出组 2）添加针脚 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Shift</kbd><kbd>+</kbd></span> |
 | （输出组 2）移除针脚 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Shift</kbd><kbd>-</kbd></span> |
 
-## Pads / Pad {#pads}
+## Pads {#pads}
 
 | 操作 | 按键 |
 |---|---|
-| 通过节点浏览器创建 | 在草图里双击左键，输入 Pad 的名字，选 *Pad* |
+| 通过 NodeBrowser 创建 | 在草图里双击左键，输入 Pad 的名字，选 *Pad* |
 | 拉连线的过程中创建 | 以 <span class="keyseq"><kbd>Shift</kbd></span> + 左键单击收尾 |
 | 固化当前的类型标注 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>T</kbd></span> |
 | 清除类型标注 | <span class="keyseq"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>T</kbd></span> |
@@ -174,7 +174,7 @@ update_note: 窗口快捷键表按 8.0 更新，新增引用管理器；连线�
 
 | 操作 | 按键 |
 |---|---|
-| 通过节点浏览器创建 | 在草图里双击右键 |
+| 通过 NodeBrowser 创建 | 在草图里双击右键 |
 | 拉连线的过程中创建 | 在草图里点中键（或 <span class="keyseq"><kbd>Alt</kbd></span> + 左键单击） |
 | 重置为默认值 | <span class="keyseq"><kbd>Alt</kbd></span> + 右键单击 |
 | 改变大小 | <span class="keyseq"><kbd>Alt</kbd></span> + <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd> |
@@ -214,7 +214,7 @@ update_note: 窗口快捷键表按 8.0 更新，新增引用管理器；连线�
 | 在已有连线上插入一个 Pad | <span class="keyseq"><kbd>Shift</kbd></span> + 双击左键，或在连线上双击右键 |  |
 | 在已有连线上插入一个节点 | 在连线上双击左键 |  |
 | 显示连线的提示框，查看当前值和它被指派给哪个 Operation | 悬停连线时按住 <span class="keyseq"><kbd>Ctrl</kbd></span> |  |
-| 强制连到一个本来不接受该连接的数据枢纽 | <span class="keyseq"><kbd>Space</kbd></span> |  |
+| 强制连到一个本来不接受该连接的 Data Hub | <span class="keyseq"><kbd>Space</kbd></span> |  |
 | 框选时强制把连线也选进来（即使已经选中了节点或 Pad） | <span class="keyseq"><kbd>Space</kbd></span> |  |
 | 重新排布连线 | 在某个枢纽（针脚、Pad……）附近抓起连线，拖到另一个枢纽上放下 | [帮助](../language/links.md) |
 

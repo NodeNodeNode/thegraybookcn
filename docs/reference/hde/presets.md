@@ -18,7 +18,7 @@ last_synced: '2026-12-23'
 
 存预设有两种方式：
 
-- 通过通道浏览器的「预设列」
+- 通过 Channel Browser 的「预设列」
 - 通过一组节点
 
 ![](https://thegraybook.vvvv.org/images/reference/hde/preset-columns.png)
@@ -32,7 +32,7 @@ last_synced: '2026-12-23'
 
 调用预设同样有两种方式：
 
-- 通过通道浏览器的「预设面板」
+- 通过 Channel Browser 的「预设面板」
 - 通过一组节点
 
 ![](https://thegraybook.vvvv.org/images/reference/hde/presets-panel.png)

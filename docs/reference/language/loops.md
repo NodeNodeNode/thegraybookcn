@@ -14,9 +14,9 @@ VL 里有两种循环：
 * **Repeat**：经典的 for 循环，用 *Iteration Count* 输入指定循环执行多少次
 * **ForEach**：对经由 splicer 进入循环的 Spread，逐 slice 执行
 
-节点浏览器里能搜到好几个叫 Repeat 和 ForEach 的节点。要拿到这里说的这两个基本款，选**斜体**写的那个版本。
+NodeBrowser 里能搜到好几个叫 Repeat 和 ForEach 的节点。要拿到这里说的这两个基本款，选**斜体**写的那个版本。
 
-*（上游此处待补图：在节点浏览器里选择 Repeat 或 ForEach）*
+*（上游此处待补图：在 NodeBrowser 里选择 Repeat 或 ForEach）*
 
 ## Getting data into a loop / 把数据送进循环 {#getting-data-into-a-loop}
 
@@ -64,7 +64,7 @@ Accumulator 默认也没有名字。为了区分同一个循环里的多个 accu
 
 ## Special Pins / 特殊针脚 {#special-pins}
 
-有三个特殊针脚，只能在循环内部通过节点浏览器创建：
+有三个特殊针脚，只能在循环内部通过 NodeBrowser 创建：
 
 *（上游此处待补图：循环里的 Index、Break 和 Keep 针脚）*
 

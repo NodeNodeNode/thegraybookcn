@@ -23,8 +23,8 @@ Quad 菜单汇集了所有全局命令。
 - Documents：当前打开的所有 .vl 文档
 - Applications：当前打开的所有主入口
 - [导出应用](exporting.md)
-- 各种窗口，比如[编辑器扩展](extensions.md)、[文档窗口](documentation.md)和[方案浏览器](solution-explorer.md)
-- [帮助面板](findinghelp.md#help-browser)
+- 各种窗口，比如[编辑器扩展](extensions.md)、[文档窗口](documentation.md)和 [Solution Explorer](solution-explorer.md)
+- [HelpBrowser](findinghelp.md#help-browser)
 - [设置](settings.md)
 - 关于对话框，里面有[授权](https://store.vvvv.org/)相关的信息
 

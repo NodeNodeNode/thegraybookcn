@@ -42,7 +42,7 @@ VL.Stride 提供两套渲染工作流：
 
 `SceneWindow` 节点自带一个默认摄像机，可以用鼠标在场景里四处看。往 *Camera* 输入针脚上连一个摄像机，就把默认的覆盖掉了。
 
-要自己搭摄像机，可以用 Entity 节点连一个 `CameraComponent`，或者直接用 `Camera` 节点 —— 它把这两样合在一起了。帮助面板里有摄像机专门的一节，附了好几份帮助草图。
+要自己搭摄像机，可以用 Entity 节点连一个 `CameraComponent`，或者直接用 `Camera` 节点 —— 它把这两样合在一起了。HelpBrowser 里有摄像机专门的一节，附了好几份帮助草图。
 
 ### Models / 模型 {#models}
 
@@ -50,7 +50,7 @@ VL.Stride 提供两套渲染工作流：
 
 ### Lights / 灯光 {#lights}
 
-灯光组件可以挂到任何实体上，挂上之后就用这个实体的变换作为灯光的变换。帮助面板里有灯光专门的一节，帮助草图很多。
+灯光组件可以挂到任何实体上，挂上之后就用这个实体的变换作为灯光的变换。HelpBrowser 里有灯光专门的一节，帮助草图很多。
 
 另见：[Stride 灯光与阴影文档（英文）](https://doc.stride3d.net/latest/en/manual/graphics/lights-and-shadows/index.html)
 
@@ -58,7 +58,7 @@ VL.Stride 提供两套渲染工作流：
 
 Stride 的渲染管线带一批后期处理效果，可以加到渲染好的 3D 场景上，比如环境光遮蔽、Bloom，以及其他屏幕空间或基于图像的效果。
 
-帮助面板里有 `PostFX` 一节，帮助草图很多。
+HelpBrowser 里有 `PostFX` 一节，帮助草图很多。
 
 另见：[Stride 后期效果文档（英文）](https://doc.stride3d.net/latest/en/manual/graphics/post-effects/index.html)
 

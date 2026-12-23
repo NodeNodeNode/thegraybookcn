@@ -44,7 +44,7 @@ foo（下面的 Pad） = foo（上面的 Pad） + 1;
 这样你就能用 HasValue 和 Value 这两个节点从可空的输出里读值。而要给一个需要 `Nullable<T>` 的输入设值，只要在值和那个输入之间放一个 CastAs 节点就够了。
 
 :::note
-CastAs 只有在节点浏览器里启用了 **Advanced** 视角时才会出现。
+CastAs 只有在 NodeBrowser 里启用了 **Advanced** 视角时才会出现。
 :::
 
 ## Variables / 变量 {#variables}

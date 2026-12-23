@@ -35,4 +35,4 @@ Dictionary 是一种键值集合。往字典里添加条目（值）时要给一
 
 ---
 
-在节点浏览器里打开 `Advanced` 这个 Aspect，可以看到更多集合类型。
+在 NodeBrowser 里打开 `Advanced` 这个 Aspect，可以看到更多集合类型。

@@ -9,7 +9,7 @@ last_synced: '2026-12-23'
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/providing-help.html)
 
-[帮助面板](/develop-environment/finding-help#help-browser)里显示的 Pack 信息取自它们的 nuspec 配置，显示方式如下：
+[HelpBrowser](/develop-environment/finding-help#help-browser) 里显示的 Pack 信息取自它们的 nuspec 配置，显示方式如下：
 
 ![](https://thegraybook.vvvv.org/images/reference/extending/helpbrowser.png)
 
@@ -25,7 +25,7 @@ last_synced: '2026-12-23'
 
 ## Tutorials and Courses / 教程与课程 {#tutorials-and-courses}
 
-想链接的教程或课程不一定绑定到某个具体的 Pack 时，把这些信息写进 [TutorialsAndCourses.xml](https://github.com/vvvv/PublicContent/blob/master/HelpBrowser/TutorialsAndCourses.xml) —— 每个帮助面板都会自动下载并显示它。
+想链接的教程或课程不一定绑定到某个具体的 Pack 时，把这些信息写进 [TutorialsAndCourses.xml](https://github.com/vvvv/PublicContent/blob/master/HelpBrowser/TutorialsAndCourses.xml) —— 每个 HelpBrowser 都会自动下载并显示它。
 
 ## Help Patches / 帮助文档 {#help-patches}
 
@@ -41,7 +41,7 @@ last_synced: '2026-12-23'
 
 其中除 “Examples” 之外，都遵循[文档体系（英文）](https://documentation.divio.com/)的思路。
 
-要让帮助面板认出这些文件，它们得放在正确的位置，并遵守命名约定：
+要让 HelpBrowser 认出这些文件，它们得放在正确的位置，并遵守命名约定：
 
 ```
 \help\Explanation Overview of available nodes.vl
@@ -56,7 +56,7 @@ last_synced: '2026-12-23'
 \help\Topic\Subtopic\HowTo Do something.vl
 ```
 
-帮助面板默认按字母顺序显示这些草图。想改顺序，就在 \help 目录里放一个 Help.xml —— 有了它，内容的组织和排列不必再跟着文件系统走，还能以在线资源链接的形式补充额外的帮助内容，像这样：
+HelpBrowser 默认按字母顺序显示这些草图。想改顺序，就在 \help 目录里放一个 Help.xml —— 有了它，内容的组织和排列不必再跟着文件系统走，还能以在线资源链接的形式补充额外的帮助内容，像这样：
 
 ```xml
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
@@ -93,7 +93,7 @@ FileReader 带一个高优先级帮助标记，SplitToLines 带一个低优先�
 ![](https://thegraybook.vvvv.org/images/libraries/helpflags-7a40e.png)
 气泡提示这份帮助文档是为哪个节点打开的
 
-按下 <span class="keyseq"><kbd>F1</kbd></span> 之后，用户若还想看这个节点的节点信息，帮助面板会列出所有「为它设了低优先级帮助标记」的 HowTo 草图。所以在不同 HowTo 草图里为同一个节点设多个低优先级标记是有意义的 —— 那表示找这个节点的用例时，这几份草图也值得一看。
+按下 <span class="keyseq"><kbd>F1</kbd></span> 之后，用户若还想看这个节点的节点信息，HelpBrowser 会列出所有「为它设了低优先级帮助标记」的 HowTo 草图。所以在不同 HowTo 草图里为同一个节点设多个低优先级标记是有意义的 —— 那表示找这个节点的用例时，这几份草图也值得一看。
 
 ### Help flag indicator / 帮助标记指示器 {#help-flag-indicator}
 

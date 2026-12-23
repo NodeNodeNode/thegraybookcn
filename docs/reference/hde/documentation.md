@@ -34,13 +34,13 @@ last_synced: '2026-12-23'
 
 * Summary：一句话描述这个数据类型
 * Remarks：补充的用法说明、注意事项、已知问题等
-* Tags：逗号分隔的标签，用来在节点浏览器里找到这个数据类型
+* Tags：逗号分隔的标签，用来在 NodeBrowser 里找到这个数据类型
 * Properties：逐个描述这个数据类型的每个参数
 
-## Operation / Operation {#operation}
+## Operation {#operation}
 
 * Summary：一句话描述这个 Operation
 * Remarks：补充的用法说明、注意事项、已知问题等
-* Tags：逗号分隔的标签，用来在节点浏览器里找到这个 Operation
+* Tags：逗号分隔的标签，用来在 NodeBrowser 里找到这个 Operation
 * Inputs：逐个描述这个 Operation 的每个输入
 * Outputs：逐个描述这个 Operation 的每个输出

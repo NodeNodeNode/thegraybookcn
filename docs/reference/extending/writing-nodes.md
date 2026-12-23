@@ -6,7 +6,7 @@ source_blob: 7cb597d8783f7a91e4576ab4e2bd63d5d9b4932c
 status: translated
 last_synced: '2026-12-23'
 content_updated: '2026-12-23'
-update_note: 新增「选项提供者」：用 C# 给输入针脚提供随上下文变化的候选值
+update_note: 新增「Choice Provider」：用 C# 给输入针脚提供随上下文变化的候选值
 ---
 
 [源文档地址](https://thegraybook.vvvv.org/reference/extending/writing-nodes.html)
@@ -49,7 +49,7 @@ update_note: 新增「选项提供者」：用 C# 给输入针脚提供随上下
 
 ## Create the node / 创建节点 {#create-the-node}
 
-打开[节点浏览器](/develop-environment/the-node-browser)，按名字找到你的 C# 文件里的方法和类。
+打开 [NodeBrowser](/develop-environment/the-node-browser)，按名字找到你的 C# 文件里的方法和类。
 
 比如 Utils 模板的代码，在 VL 里就会变成这样一个节点：
 
@@ -164,9 +164,9 @@ public static float MyAddition(float input, float input2, float input3)
 }
 ```
 
-在节点浏览器里选这个节点时，它会再问一次你要哪个版本。
+在 NodeBrowser 里选这个节点时，它会再问一次你要哪个版本。
 
-*（上游此处待补图：节点浏览器里显示出两个节点）*
+*（上游此处待补图：NodeBrowser 里显示出两个节点）*
 
 ### Using Enums / 使用枚举 {#using-enums}
 
@@ -235,7 +235,7 @@ public static int HTMLDocuTest(int a)
 ```
 
 ![](https://thegraybook.vvvv.org/images/libraries/vl-libraries-writingNodes-Documentation.png)
-文档出现在节点浏览器和提示框里
+文档出现在 NodeBrowser 和提示框里
 
 :::note
 只有当项目把 `GenerateDocumentationFile` 属性设为 `true` 时，xml 文档才会被生成。vvvv 创建的 C# 项目默认就带这一项；如果你引用的是一个已有的项目，可能得自己加上！
@@ -486,11 +486,11 @@ public class ComPortDefinition : DynamicEnumDefinitionBase<ComPortDefinition>
 
 关于在 VL 里使用动态枚举，见[枚举](/language/enumerations#dynamic-enums)。
 
-### Choice Providers / 选项提供者 {#choice-providers}
+### Choice Providers {#choice-providers}
 
 [动态枚举](#dynamic-enums)把输入限制在它自己的条目里 —— 只要这份列表不依赖别的东西，这就够用。可有些选项偏偏要看别的：摄像头能给哪些分辨率，取决于节点连着哪台设备；一个对象里能走哪些路径，取决于这个对象本身。这样的列表没法写成枚举，因为哪些值有效，只有在节点的上下文里才知道。
 
-这类情况就交给选项提供者。用户打字时，编辑器向提供者要建议；但针脚照样接受任意文本，所以你的节点得自己校验输入。
+这类情况就交给 Choice Provider。用户打字时，编辑器向提供者要建议；但针脚照样接受任意文本，所以你的节点得自己校验输入。
 
 做法是：给输入标上 `ChoiceProvider` 特性，并实现 `IChoiceProvider`。编辑器会自己创建这个提供者（所以它需要一个 public 的无参构造函数），再向它要选项：
 

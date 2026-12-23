@@ -1,5 +1,5 @@
 ---
-title: Aspects / Aspect
+title: Aspects
 slug: /extending/aspects
 source_path: reference/extending/aspects.md
 source_blob: b2a65a99295204f78d5a0a2b26186b7c1345ae37
@@ -14,7 +14,7 @@ Aspect 主要用在节点库开发中。它能让你：
 * 把「标准」节点与「进阶」「内部」节点区分开
 * 把节点标记为「已废弃」或「实验性」
 
-在节点浏览器里，Aspect 可以用来[过滤节点](/develop-environment/the-node-browser#filtering-nodes)。
+在 NodeBrowser 里，Aspect 可以用来[过滤节点](/develop-environment/the-node-browser#filtering-nodes)。
 
 VL 有这几个 Aspect 关键字：
 
@@ -26,11 +26,11 @@ VL 有这几个 Aspect 关键字：
 
 ## Advanced {#advanced}
 
-Advanced 大概是最重要的一个 Aspect。想法是：节点库开发者会提供少数几个特别好用的节点和类型，覆盖 90% 用户的需求。这些节点应该默认就出现在节点浏览器里；其余的等用户遇到进阶需求时再一并露出来。
+Advanced 大概是最重要的一个 Aspect。想法是：节点库开发者会提供少数几个特别好用的节点和类型，覆盖 90% 用户的需求。这些节点应该默认就出现在 NodeBrowser 里；其余的等用户遇到进阶需求时再一并露出来。
 
-做法是：库的结构随你怎么组织，只要把进阶节点放进 Advanced 目录 —— 这就告诉节点浏览器：Advanced 按钮关着时（默认关着）把它们藏起来。
+做法是：库的结构随你怎么组织，只要把进阶节点放进 Advanced 目录 —— 这就告诉 NodeBrowser：Advanced 按钮关着时（默认关着）把它们藏起来。
 
-节点浏览器还有个按钮用来显示／隐藏「标准」节点（默认开着），方便你检查自己的库是否前后一致。
+NodeBrowser 还有个按钮用来显示／隐藏「标准」节点（默认开着），方便你检查自己的库是否前后一致。
 
 ## Internal {#internal}
 
@@ -48,7 +48,7 @@ Advanced 大概是最重要的一个 Aspect。想法是：节点库开发者会�
 
 ## Adaptive {#adaptive}
 
-你可以在任何地方建一个 *Adaptive* 目录，目录内所有的节点签名都会进入自适应体系，于是每个类型都能去实现这样一个节点。比如自适应的运算符 `+`、`-`、`*`、`/`、`=` 等就放在 *Math.Adaptive* 目录里，所以它们在节点浏览器里显示在 *Math* 之下。
+你可以在任何地方建一个 *Adaptive* 目录，目录内所有的节点签名都会进入自适应体系，于是每个类型都能去实现这样一个节点。比如自适应的运算符 `+`、`-`、`*`、`/`、`=` 等就放在 *Math.Adaptive* 目录里，所以它们在 NodeBrowser 里显示在 *Math* 之下。
 
 给节点施加 Aspect 有几种不同的方式：
 
@@ -64,7 +64,7 @@ Advanced 大概是最重要的一个 Aspect。想法是：节点库开发者会�
 
 ## Specifying an aspect for a single datatype definition / 给单个数据类型定义指定 Aspect {#specifying-an-aspect-for-a-single-datatype-definition}
 
-对 Process、Record 或 Class，可以通过[草图浏览器](/language/patch-explorer#datatype-patch-explorer)设定 Aspect。
+对 Process、Record 或 Class，可以通过 [Patch Explorer](/language/patch-explorer#datatype-patch-explorer) 设定 Aspect。
 
 给某个类型指定的 Aspect，同样作用于它内部的所有元素！
 

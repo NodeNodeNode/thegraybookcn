@@ -18,7 +18,7 @@ VL Pack 的在线浏览器：**[vvvv.org/packs](https://vvvv.org/packs)**
 
 想了解怎么在 vvvv 里使用 Pack，去看 [Packman](/develop-environment/packman)。
 
-## The VL.CoreLib / VL.CoreLib {#the-vlcorelib}
+## The VL.CoreLib {#the-vlcorelib}
 
 VL 的默认节点库叫 VL.CoreLib，它为最基本的打草图需求提供节点和类型。下面纵览它会给引用了它的文档添加哪些目录。
 

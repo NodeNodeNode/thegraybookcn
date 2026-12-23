@@ -140,18 +140,12 @@ module.exports = {
         {
           "type": "doc",
           "id": "reference/hde/the_nodebrowser",
-          "label": "节点浏览器",
-          "customProps": {
-            "en": "Node Browser"
-          }
+          "label": "NodeBrowser"
         },
         {
           "type": "doc",
           "id": "reference/hde/packman",
-          "label": "包管理器",
-          "customProps": {
-            "en": "Packman"
-          }
+          "label": "Packman"
         },
         {
           "type": "doc",
@@ -164,10 +158,7 @@ module.exports = {
         {
           "type": "doc",
           "id": "reference/hde/solution-explorer",
-          "label": "方案浏览器",
-          "customProps": {
-            "en": "Solution Explorer"
-          }
+          "label": "Solution Explorer"
         },
         {
           "type": "doc",
@@ -208,26 +199,17 @@ module.exports = {
             {
               "type": "doc",
               "id": "reference/hde/debugging-buildresult",
-              "label": "构建结果",
-              "customProps": {
-                "en": "Build Result"
-              }
+              "label": "Build Result"
             },
             {
               "type": "doc",
               "id": "reference/hde/debugging-apphealth",
-              "label": "应用健康",
-              "customProps": {
-                "en": "App Health"
-              }
+              "label": "App Health"
             },
             {
               "type": "doc",
               "id": "reference/hde/debugging-log",
-              "label": "日志",
-              "customProps": {
-                "en": "Log"
-              }
+              "label": "Log"
             }
           ],
           "customProps": {
@@ -248,7 +230,7 @@ module.exports = {
         },
         {
           "type": "category",
-          "label": "通道浏览器",
+          "label": "Channel Browser",
           "items": [
             {
               "type": "doc",
@@ -267,9 +249,6 @@ module.exports = {
               }
             }
           ],
-          "customProps": {
-            "en": "Channel Browser"
-          },
           "link": {
             "type": "doc",
             "id": "reference/hde/the_channelbrowser"
@@ -336,10 +315,7 @@ module.exports = {
         {
           "type": "doc",
           "id": "reference/language/patch-explorer",
-          "label": "草图浏览器",
-          "customProps": {
-            "en": "Patch Explorer"
-          }
+          "label": "Patch Explorer"
         },
         {
           "type": "doc",
@@ -489,7 +465,7 @@ module.exports = {
       "items": [
         {
           "type": "link",
-          "label": "包管理器",
+          "label": "Packman",
           "href": "/develop-environment/packman",
           "customProps": {
             "en": "Referencing Libraries"

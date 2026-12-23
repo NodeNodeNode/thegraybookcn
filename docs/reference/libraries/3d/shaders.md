@@ -35,7 +35,7 @@ vvvv 不自带着色器编辑器。要获得最好的体验，我们推荐 **Vis
 
 ## Create the shader node / 创建着色器节点 {#create-the-shader-node}
 
-打开[节点浏览器](/develop-environment/the-node-browser)，按你起的名字找到这个着色器。
+打开 [NodeBrowser](/develop-environment/the-node-browser)，按你起的名字找到这个着色器。
 
 从此以后，每当你在着色器文件里保存一处改动，这个节点都会相应更新。
 
@@ -117,7 +117,7 @@ Composition 让着色器 A 能把另一个着色器 B 当成一个变量来用�
 
 例子见 Stride 文档里的 [Composition（英文）](https://doc.stride3d.net/latest/en/manual/graphics/effects-and-shaders/shading-language/composition.html)。
 
-### Streams / Stream {#streams}
+### Streams {#streams}
 
 在着色器的不同阶段之间传参，SDSL 提供了一个方便的办法：把变量声明成 stream 变量，任何着色器阶段都能读写。SDSL 编译器会为每个阶段生成对应的输入输出结构体。
 

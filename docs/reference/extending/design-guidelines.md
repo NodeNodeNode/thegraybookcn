@@ -67,7 +67,7 @@ RGBA (Join Vector4) [Color.RGBA]
 
 ### Node Tags / 节点标签 {#node-tags}
 
-标签是你可以给节点配上的额外搜索词，帮助人们在节点浏览器里找到它们。适用这些规则：
+标签是你可以给节点配上的额外搜索词，帮助人们在 NodeBrowser 里找到它们。适用这些规则：
 
 * 一串小写、空格分隔的词
 * 不要用任何已经出现在节点名、版本或目录里的词
@@ -141,7 +141,7 @@ Join／Split 节点的例子
 
 “Apply” 是针脚名的保留字，用户手动给针脚取这个名字时编译器会报错。原因是有一种模式会自动为 Operation 创建 “Apply” 针脚 —— 这样一来，看到 “Apply” 针脚就能确定用的是这个模式。
 
-#### Operations / Operation {#operations}
+#### Operations {#operations}
 
 任何 Operation（工具型或成员型都算），只要它
 
@@ -201,7 +201,7 @@ Join／Split 节点的例子
 
 自适应节点让你先定义签名（输入输出针脚的名字和顺序），再为不同的数据类型分别给出具体实现。
 
-节点浏览器里只会出现一个选项，而不是所有实现。这样通常正好 —— 你一接上连线，编译器就替你选对了。
+NodeBrowser 里只会出现一个选项，而不是所有实现。这样通常正好 —— 你一接上连线，编译器就替你选对了。
 
 举个例子：LinearInterpolation（Lerp）节点可以为 Float32、Vector2 等类型分别实现，甚至能为字符串做一个；但签名始终是同一个：Input 1、Input 2、Scalar、Output。
 
@@ -217,7 +217,7 @@ Join／Split 节点的例子
 
 #### Replace an adaptive node with a specific implementation / 把自适应节点替换成某个具体实现 {#replace-an-adaptive-node-with-a-specific-implementation}
 
-有时你想确保编译器为某个自适应节点用上指定的实现。做法是：先通过节点浏览器摆下节点，然后双击，主面板里会列出所有可用实现，挑一个即可。
+有时你想确保编译器为某个自适应节点用上指定的实现。做法是：先通过 NodeBrowser 摆下节点，然后双击，主面板里会列出所有可用实现，挑一个即可。
 
 ### Process Nodes / 过程节点 {#process-nodes-1}
 

@@ -1,5 +1,5 @@
 ---
-title: The Patch Explorer / 草图浏览器
+title: The Patch Explorer
 slug: /language/patch-explorer
 source_path: reference/language/patch-explorer.md
 source_blob: 408bc214dbf7623768ddf5344dff6af5fb655d7b
@@ -9,11 +9,11 @@ last_synced: '2026-12-23'
 
 [源文档地址](https://thegraybook.vvvv.org/reference/language/patch-explorer.html)
 
-*Patch Explorer*（草图浏览器）能让你快速看清一个草图里有哪些元素，还可以在这里设置草图的名字和类型，以及随类型而变的其他参数。
+*Patch Explorer*能让你快速看清一个草图里有哪些元素，还可以在这里设置草图的名字和类型，以及随类型而变的其他参数。
 
 ## Showing and Hiding the Explorer / 显示与隐藏 {#showing-and-hiding-the-explorer}
 
-草图浏览器默认不显示。点击编辑器左上角那两个 Quad 图标里**靠下**的那一个，就能切换它的显示状态：
+Patch Explorer 默认不显示。点击编辑器左上角那两个 Quad 图标里**靠下**的那一个，就能切换它的显示状态：
 
 ![](https://thegraybook.vvvv.org/images/hde/patch-explorer.png)
 

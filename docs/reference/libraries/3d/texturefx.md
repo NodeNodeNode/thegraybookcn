@@ -1,5 +1,5 @@
 ---
-title: TextureFX / TextureFX
+title: TextureFX
 slug: /libraries/3d/texturefx
 source_path: reference/libraries/3d/texturefx.md
 source_blob: 0f6d04c46d9da8270822fb771cfbaeb090ba4c72
@@ -113,9 +113,9 @@ shader MyFX_TextureFX : TextureFX
 | 特性 | 说明 |
 |---|---|
 | Category | 不指定的话，节点会出现在 `Stride\Textures` 下。指定一个目录，就能把节点放进那底下的某个子目录。用 `:` 可以定义一个新的根目录（比如 `:My.Category`）。此外这里也可以在目录之中加上 [Aspect](/extending/aspects)，比如 `Filter.Experimental`。 |
-| Summary | 一句简短说明，会作为提示框显示在节点浏览器里的节点上，以及在草图里悬停时显示。 |
+| Summary | 一句简短说明，会作为提示框显示在 NodeBrowser 里的节点上，以及在草图里悬停时显示。 |
 | Remarks | 关于这个节点的补充信息，在草图里的提示框上可见。 |
-| Tags | 一串搜索词（用空格分隔，不是逗号！），在节点浏览器里输入这些词应该能找到这个节点。 |
+| Tags | 一串搜索词（用空格分隔，不是逗号！），在 NodeBrowser 里输入这些词应该能找到这个节点。 |
 | OutputFormat | 用来指定输出纹理的格式。有效取值见 [PixelFormats](https://github.com/stride3d/stride/blob/master/sources/engine/Stride/Graphics/PixelFormat.cs)。不指定的话默认是 R8G8B8A8_UNorm_SRgb。 |
 | WantsMips | 为某个特定纹理输入请求 mipmap。见下文 [Mipmap](#mipmaps)。 |
 | DontConvertToLinearOnRead | 你多半用不着这个标志！设上它会关掉「从 sRGB 输入纹理读取（采样）时自动做的 sRGB 转线性」。只有当输入纹理格式带 `_SRgb` 后缀、且管线设为线性色彩空间（这是默认）时才有意义。见下文 [sRGB 与线性色彩空间](#srgb-and-linear-color-space)。 |
@@ -165,7 +165,7 @@ compose ComputeFloat4 Control;
 
 每个 TextureFX 节点都恰好有一个纹理输出，以及默认的若干输入：
 
-### Sources / Source {#sources}
+### Sources {#sources}
 
 | 名字 | 类型 | 可选 | 说明 |
 |---|---|---|---|
@@ -191,9 +191,9 @@ compose ComputeFloat4 Control;
 
 目前着色器代码里还不支持多趟。话虽如此，你仍然可以做出多趟的 TextureFX：把每一趟各自做成一个独立的 TextureFX，再在草图里把它们串起来。例子可以看 Glow 滤镜是怎么做的。
 
-注意这种情况下，把各趟标上 “Internal” 这个 [Aspect](#category-and-aspects) 是有道理的 —— 它们多半不该被单独使用，因此不该出现在节点浏览器里。
+注意这种情况下，把各趟标上 “Internal” 这个 [Aspect](#category-and-aspects) 是有道理的 —— 它们多半不该被单独使用，因此不该出现在 NodeBrowser 里。
 
-## Mipmaps / Mipmap {#mipmaps}
+## Mipmaps {#mipmaps}
 
 有些效果需要输入纹理带 mipmap。这可以通过 `[WantsMips("")]` 特性来表明，它接受一串用逗号分隔的、需要 mipmap 的纹理变量名。之后 TextureFX 的包装层会替你生成 mipmap —— 如果这个纹理还没有的话。为了省性能，会额外生成一个输入针脚，用来控制 mipmap 是每一帧都生成，还是只在纹理实例变化时才生成，默认是 `true`。
 

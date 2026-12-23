@@ -18,7 +18,7 @@ last_synced: '2026-12-23'
 
 要添加绑定，先得让某个绑定服务存在起来 —— 用 VL.IO.Midi、VL.IO.OSCQuery 这类包里你已经熟悉的节点。
 
-比如 OSCQuery，只要放一个 OSCQueryServer 节点，通道浏览器里就会多出一个新的绑定列。
+比如 OSCQuery，只要放一个 OSCQueryServer 节点，Channel Browser 里就会多出一个新的绑定列。
 
 ![](https://thegraybook.vvvv.org/images/reference/hde/binding-column.png)
 
@@ -32,7 +32,7 @@ last_synced: '2026-12-23'
 
 给一个 public channel 添加绑定有两种方式：
 
-- 通过通道浏览器的「绑定」列
+- 通过 Channel Browser 的「绑定」列
 - 用 BindTo… 节点
 
 有了绑定列之后，点一下对应的复选框就能为某个 public channel 激活绑定。除 MIDI 之外的所有绑定类型，做到这一步默认绑定就已经跑起来了。想要更精细的控制，多数绑定都可以用 🖊 按钮调。

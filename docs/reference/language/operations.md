@@ -36,13 +36,13 @@ VL 里有两种 Operation：
 - 灰色：Update Operation
 - 深红色：Dispose Operation
 
-其余颜色都是从调色板里随机取的，本身没有任何含义，只用来表示「这些带颜色的元素属于同一个 Operation」。想知道某个颜色对应哪个 Operation，可以用 [草图浏览器](patch-explorer.md)，或者把鼠标悬停在针脚上，从提示框里找到 Operation 的名字。
+其余颜色都是从调色板里随机取的，本身没有任何含义，只用来表示「这些带颜色的元素属于同一个 Operation」。想知道某个颜色对应哪个 Operation，可以用 [Patch Explorer](patch-explorer.md)，或者把鼠标悬停在针脚上，从提示框里找到 Operation 的名字。
 
 *（上游此处待补图：一个成员 Operation 的定义，以及它作为节点的应用）*
 
 ### Creating a Member Operation / 创建成员 Operation {#creating-a-member-operation}
 
-成员 Operation 有两种创建方式：通过 [草图浏览器](patch-explorer.md)，或者在指派（assignment）的过程中 —— 你可以选择指派给一个新的 Operation，然后当场给它起名，创建和指派一步完成。
+成员 Operation 有两种创建方式：通过 [Patch Explorer](patch-explorer.md)，或者在指派（assignment）的过程中 —— 你可以选择指派给一个新的 Operation，然后当场给它起名，创建和指派一步完成。
 
 ### Assigning Nodes, Inputs/Outputs and Links to operations / 把节点、输入输出和连线指派给 Operation {#assigning-nodes-inputsoutputs-and-links-to-operations}
 
@@ -71,7 +71,7 @@ VL 里有两种 Operation：
 
 ![Default Assignment](https://thegraybook.vvvv.org/images/reference/language/DefaultAssignment.png)
 
-在内层过程节点定义的草图浏览器里，按住 `Ctrl` 点击这个 Operation，把它标成「默认 Operation」。这样它就会自动指派给外层的 `Update()`，同样前提是它的输入没有连线！
+在内层过程节点定义的 Patch Explorer 里，按住 `Ctrl` 点击这个 Operation，把它标成「默认 Operation」。这样它就会自动指派给外层的 `Update()`，同样前提是它的输入没有连线！
 
 ### Clearing Operation assignments / 清除指派 {#clearing-operation-assignments}
 
@@ -79,7 +79,7 @@ VL 里有两种 Operation：
 
 默认情况下，没有指派的元素会「回落」到在 Update 上执行 —— 前提是 Update 存在。
 
-### The Dispose Operation / Dispose Operation {#the-dispose-operation}
+### The Dispose Operation {#the-dispose-operation}
 
 想清掉一个运行时动态创建的对象，通常的做法是不再持有引用 —— 比如从列表里移除。但要小心：**如果这个对象是可释放的（disposable），你必须在丢掉最后一个引用之前调用它的 `Dispose` Operation。**
 
@@ -95,20 +95,20 @@ VL 里有两种 Operation：
 
 ### Creating a Static Operation / 创建静态 Operation {#creating-a-static-operation}
 
-静态 Operation 的定义可以通过节点浏览器创建。
+静态 Operation 的定义可以通过 NodeBrowser 创建。
 
 ![](https://thegraybook.vvvv.org/images/language/vl-Operations-Static-NodeBrowser.png)
-在节点浏览器中选择创建一个 Operation 定义
+在 NodeBrowser 中选择创建一个 Operation 定义
 
 默认情况下，静态 Operation 的 *Is Generic* 参数是**关闭**的。这时候，凡是数据类型没有指定、也无法推断出来的输入和输出，都会报错。想允许 Generic 的输入，就把这个开关打开。
 
 ![](https://thegraybook.vvvv.org/images/language/vl-Utils-StaticOperation-GenericToggle.png)
 Operation 定义的 “Is Generic” 开关默认是关闭的
 
-创建好之后，这个 Operation 定义就会出现在节点浏览器里，可以作为节点被创建出来。
+创建好之后，这个 Operation 定义就会出现在 NodeBrowser 里，可以作为节点被创建出来。
 
 ![](https://thegraybook.vvvv.org/images/language/vl-Operations-Static-MyOperation-NodeBrowser.png)
-新建的 Operation 现在可以在节点浏览器里选到了
+新建的 Operation 现在可以在 NodeBrowser 里选到了
 
 ## Input and Output Pins / 输入与输出针脚 {#input-and-output-pins}
 
@@ -117,7 +117,7 @@ Operation 定义里的输入和输出，会在对应的节点上呈现为针脚�
 创建针脚有两种方式：
 
 - 手上牵着一条连线时，按住 `Ctrl` 并左键单击
-- 双击调出节点浏览器，输入你想给针脚起的名字，然后选择 `Input` 或 `Output`
+- 双击调出 NodeBrowser，输入你想给针脚起的名字，然后选择 `Input` 或 `Output`
 
 ### Configuring Input and Output Pins / 设置输入与输出针脚 {#configuring-input-and-output-pins}
 
@@ -144,7 +144,7 @@ Operation 定义里的输入和输出，会在对应的节点上呈现为针脚�
 
 针脚可见性设成 `Optional`，使用者可以从节点的设置菜单里把这个针脚显示出来；设成 `Hidden`，使用者就用不了。
 
-### Pin groups / Pin Group {#pin-groups}
+### Pin groups {#pin-groups}
 
 类型为 `Spread<T>`、`Array<T>`、`MutableArray<T>`、`Dictionary<string, T>` 和 `MutableDictionary<string, T>` 的针脚，可以改成所谓的 *Pin Group*。Pin Group 允许你在节点上动态增删针脚。对应的快捷键见 [Pin Group 快捷键](/develop-environment/keyboard-shortcuts#pin-groups)。
 
@@ -156,10 +156,10 @@ Operation 定义里的输入和输出，会在对应的节点上呈现为针脚�
 
 Operation 的签名决定了它的输入和输出在对应节点上的排列顺序。
 
-静态 Operation 的签名可以直接在 Operation 定义的区块上打开。成员 Operation 的签名则要通过[草图浏览器](patch-explorer.md)访问。
+静态 Operation 的签名可以直接在 Operation 定义的区块上打开。成员 Operation 的签名则要通过 [Patch Explorer](patch-explorer.md) 访问。
 
 ![](https://thegraybook.vvvv.org/images/language/member-operation-signature.png)
-*在草图浏览器中，成员 Operation “Update” 的已锁定签名*
+*在 Patch Explorer 中，成员 Operation “Update” 的已锁定签名*
 
 ![](https://thegraybook.vvvv.org/images/language/static-operation-signature.png)
 *静态 Operation “Confine” 的未锁定签名*

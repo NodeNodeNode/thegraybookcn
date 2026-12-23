@@ -7,7 +7,7 @@
 翻译时不需要通读本表 —— `gb:termcard` 会针对当前页面生成一份不超过 30 条的术语卡。
 本表用于查阅与审校。
 
-共 73 条，其中待拍板 0 条。
+共 78 条，其中待拍板 0 条。
 
 
 | 英文 | 中文 | 状态 | 规则 | 说明 |
@@ -16,7 +16,7 @@
 | `node` | 节点 | 已拍板 | 首次出现用双语并列 | — |
 | `link` | 连线 | 已拍板 | — | 指节点之间的连接。不要译成「链接」，那是 hyperlink。 |
 | `pin` | 针脚 | 已拍板 | 禁用：阵脚；首次出现用双语并列 | 「阵脚」是 the_nodebrowser 那页的手误，已列入 forbid 防止复发。 |
-| `IOBox` | （保留 IOBox / IOBoxes） | 保留英文 | — | 保留英文。首次出现可加括号注「输入输出盒子」，但正文一律用 IOBox。 这是 vvvv 社区口语里的固定说法，译成中文反而增加理解成本。 |
+| `IOBox` | （保留 IOBox / IOBoxes） | 保留英文 | 禁用：输入输出盒子、输入输出盒、输入输出框 | 保留英文，正文、标题一律写 IOBox，不加中文括注。 2026-12-23 RED 指出「输入输出盒子」读着很怪，删掉了原先允许的首次括注。 这是 vvvv 社区口语里的固定说法，译成中文反而增加理解成本。 |
 | `pad` | （保留 Pad / Pads） | 保留英文 | 禁用：数据板 | 保留英文。2026-08-13 由 RED 拍板，推翻 8-12 那次「数据板」的决定。 推翻的直接理由是当初那条决策自己写着「与 IOBox 本质相同」，而 IOBox 保留英文的 理由是「社区口语固定说法，译成中文反而增加理解成本」—— 同一条理由对 Pad 完全成立， 当时却把它译了，这本身就不自洽。 「数据板」翻的是「板子」这个视觉比喻，没有传达「这是个变量」。 Pad 在 VL 里本质就是变量（草图里是字段，Operation 里是局部变量）， 所以 properties 页首次出现处补了一句「Pad 就是草图里的变量」作为心智模型。 「数据板」已列入 forbid，防止回潮。 |
 | `region` | 区块 | 已拍板 | 首次出现用双语并列 | — |
 | `operation` | （保留 Operation / Operations） | 保留英文 | 禁用：运算器、操作器 | 保留英文。2026-08-13 由 RED 拍板，推翻 8-11 沿用下来的「运算器」。 原译者在 language/operations.md 里专门写过 :::note 论证这个选择 （「Operations 可以翻译成运算器，操作器等等……这里先采用运算器」）， 当时的取舍是认真的，这里记一笔。 推翻的理由有两条：一、中文《计算机组成原理》里「运算器」就是 ALU （算术逻辑单元），CPU = 运算器 + 控制器 —— 对科班读者是明确的撞词； 二、「-器」是设备后缀，而 Operation 是一段可调用的逻辑，不是设备。 与 spread / delegate / generic / aspect 同一策略，界面上写的也是 Operation。 「运算器」「操作器」均已列入 forbid。 |
@@ -32,9 +32,9 @@
 | `mutable` | 可变 | 已拍板 | 首次出现用双语并列 | — |
 | `Record` | （保留 Record） | 保留英文 | — | Record 与 Class 是 VL 的两种 patch 类型，保留英文。动词化时可写「记录和类运算」。 |
 | `Class` | （保留 Class） | 保留英文 | — | — |
-| `node browser` | 节点浏览器 | 已拍板 | — | — |
-| `patch explorer` | 草图浏览器 | 已拍板 | — | 与已定的 node browser=节点浏览器 平行。它是编辑器里的一个面板， 正文用中文，指菜单项或界面标签时保留 `Patch Explorer`。 2026-08-12 翻 patch-explorer 页时定。 |
-| `help browser` | 帮助面板 | 已拍板 | 禁用：帮助面包 | 「帮助面包」是手误。菜单项本身出现时保留英文 `Help Browser`。 |
+| `node browser` | （保留 NodeBrowser / Node Browser / Nodebrowser） | 保留英文 | 禁用：节点浏览器 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「节点浏览器」。 |
+| `patch explorer` | （保留 Patch Explorer / PatchExplorer） | 保留英文 | 禁用：草图浏览器 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「草图浏览器」。 |
+| `help browser` | （保留 HelpBrowser / Help Browser） | 保留英文 | 禁用：帮助面板 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「帮助面板」。 |
 | `help patch` | 帮助文档 | 已拍板 | — | — |
 | `category` | 目录 | 已拍板 | 禁用：类别目录 | 指 VL 里节点的归类层级。现有译文 13 处用「目录」，C# 那页写成「类别目录」 属离群值。注意不要和文件系统的目录混淆，必要时写「节点目录」。 |
 | `library` | 节点库 | 已拍板 | 禁止裸用英文 | 中文语境里不要裸用 Library。指 NuGet 包形态的第三方库时也用「节点库」。 |
@@ -53,9 +53,9 @@
 | `group patch` | （保留 group patch / group patches / Group patch / Group Patch） | 保留英文 | — | 保留英文。2026-08-12 由 RED 拍板。 大小写放宽到四种：上游自己就不一致（groups.md 用 Group patch，patches.md 用 group patch），而作为并列的类型名（与 Document Patch / Datatype Patch 同列）时 标题式大写才是对的。句中行文用小写。 |
 | `property` | 参数 | 已拍板 | — | 沿用现有译文的「参数」。注意与下面的 option 区分：过去两者都被译成「参数」， 是全书最容易混淆的一处。property 是数据类型上定义的可读写成员，option 是界面选项。 |
 | `option` | 选项 | 已拍板 | — | 界面上的选项，译「选项」不译「参数」—— 后者留给 property。 这是为解开撞词而做的调整，翻译时务必按语境分清。 |
-| `data hub` | 数据枢纽 | 已拍板 | 首次出现用双语并列 | 上游在 lo_0_dataHubs 里专门造了这个词，用来统称针脚这类「可以连上去的地方」， 再往下分成 data source 和 data sink 两种。译「数据枢纽」。 注意它是上位概念：正文说「针脚」时不要替换成「数据枢纽」，反之亦然。 |
+| `data hub` | （保留 Data Hub / data hub / Data Hubs / data hubs） | 保留英文 | 禁用：数据枢纽 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「数据枢纽」。 |
 | `data source` | 数据源 | 已拍板 | 首次出现用双语并列 | 与 data sink 成对。这一对是数据流的地基词，几乎每页都要用，所以先于 Language 章拍板。单说 source 时也译「数据源」—— 但「源文档」「源码」这类 与数据流无关的 source 不受本条约束，按语境正常译。 |
-| `data sink` | 数据汇点 | 已拍板 | 首次出现用双语并列 | 与 data source 成对，取信号处理里 source/sink 的标准中译「源／汇」。 「汇点」比「接收端」短且不会与网络语境的「接收方」混淆。 单说 sink 时译「汇点」，正文里凡是与 source 并举处一律用全称「数据汇点」。 2026-08-12 翻 mut2 / lo_0_dataHubs 时定 —— 这两页正是定义这一对词的地方。 |
+| `data sink` | （保留 Data Sink / data sink / Data Sinks / data sinks） | 保留英文 | 禁用：数据汇点 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「数据汇点」。 |
 | `reference` | 引用 | 已拍板 | 首次出现用双语并列 | 指向内存中某个位置的引用，与不可变数据相对。不要译成「参考」， 也不要与 hyperlink 的「链接」或 link 的「连线」混淆。 |
 | `builder` | 构建器 | 已拍板 | 首次出现用双语并列 | Builder 模式的标准中译。刻意不用「构造器」—— 那个词在 .NET 语境里 已经被 constructor 占了，两者在同一本书里撞车会很难拆。 类型名 SpreadBuilder 保留英文原样，正文泛指时用「构建器」。 |
 | `aspect` | （保留 Aspect / Aspects / aspect / aspects） | 保留英文 | — | 保留英文。两个现成的中译都会撞车：「切面」是 AOP 的 aspect，和这里 「标记节点面向哪类用户」完全是两回事；「特性」在 .NET 语境里已被 Attribute 占了，而本章正好同时在讲 .NET。Aspect 的取值本身 （Advanced / Internal / Experimental / Obsolete / Adaptive） 是 VL 里的目录名，必须原样保留 —— 词保留英文，读者反而对得上界面。 大小写放宽到四种：标题式与句中式上游都在用。 |
@@ -64,14 +64,19 @@
 | `boygrouping` | （保留 Boygrouping / boygrouping / boygroup / Boygroup） | 保留英文 | — | vvvv 的分布式渲染功能。保留英文：beta 时代社区就这么叫，界面图标、论坛、 上游文档里也都是这个词。页面标题写「Boygrouping / 分布式渲染」，正文不译。 2026-10-25 翻 hde/boygrouping 页时由 RED 拍板。 |
 | `control point` | 控制点 | 已拍板 | — | 区块边框上进出数据的点。现有译文一直这么用，2026-12 补入表。 |
 | `smell` | （保留 smell） | 保留英文 | — | 上游拿它统称 Advanced / Experimental / Obsolete / Internal / Hidden 这组节点标记， 与代码里的 [Smell] 特性同名，保留英文；每页首次出现时括注这五个标记。 2026-12 随 changelog/8.x.md 入表。 |
-| `choice provider` | 选项提供者 | 已拍板 | 首次出现用双语并列 | 8.0 新功能：给字符串输入针脚提供随上下文变化的候选值。与 resource provider → 资源提供者 同一译法；代码里的 ChoiceProvider / IChoiceProvider 照写。 2026-12 两位译者分别用了「选项提供者」和保留英文，统一为前者。 |
-| `pin editor` | 针脚编辑器 | 已拍板 | — | 8.0 新功能（language/nodes.md 的 Pin editors 一节），与「针脚」一脉相承。 |
+| `choice provider` | （保留 Choice Provider / Choice Providers / choice provider） | 保留英文 | 禁用：选项提供者 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「选项提供者」。 |
+| `pin editor` | （保留 Pin Editor / Pin editors / pin editor） | 保留英文 | 禁用：针脚编辑器 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「针脚编辑器」。 |
 | `sub-pack` | 子 Pack | 已拍板 | — | 承接 pack 保留英文的决定；见 extending/creating.md 的 vl.subs.json。 |
 | `Trusted Publishing` | （保留 Trusted Publishing） | 保留英文 | — | nuget.org 的功能名与菜单名，保留英文，首次出现括注「可信发布」。 |
-| `Reference Manager` | 引用管理器 | 已拍板 | — | 8.0 新增的窗口（Shift F3），见 hde/keyboard-shortcuts.md。 |
+| `Reference Manager` | （保留 Reference Manager） | 保留英文 | 禁用：引用管理器 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「引用管理器」。 |
 | `locked pack` | 锁定的 Pack | 已拍板 | — | Packman 里原来的 Built-in packs，8.0 起叫 Locked packs。 |
 | `Self-contained` | （保留 Self-contained） | 保留英文 | — | 导出选项名，保留英文；正文按需解释为「自带 .NET 运行时」。 |
 | `Satori GC` | （保留 Satori GC） | 保留英文 | — | .NET 的一种垃圾回收器名，保留英文。 |
+| `Packman` | （保留 Packman） | 保留英文 | 禁用：包管理器 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「包管理器」。 |
+| `Solution Explorer` | （保留 Solution Explorer） | 保留英文 | 禁用：方案浏览器 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「方案浏览器」。 |
+| `Channel Browser` | （保留 Channel Browser） | 保留英文 | 禁用：通道浏览器 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「通道浏览器」。 |
+| `App Health` | （保留 App Health） | 保留英文 | 禁用：应用健康 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「应用健康」。 |
+| `Build Result` | （保留 Build Result） | 保留英文 | 禁用：构建结果 | 2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「构建结果」。 |
 | `package source` | 包源 | 已拍板 | — | 与「包仓库」（package repository）同一套词；NuGet 语境里 source 惯译「源」。 nuget.config 里的 <packageSources> 指的就是它。2026-12 随 project-setup.md 新译入表。 |
 | `package repository` | 包仓库 | 已拍板 | — | 沿用 compilation.md 已有的译法。`--package-repositories` 是命令行参数， 保留英文原样。「源码包仓库」= source package-repository，同一套词。 |
 | `wrapper` | 包装器 | 已拍板 | 首次出现用双语并列 | 动词 wrap 译「包装」。指把第三方 .NET 库裹成 VL 友好形态的那一层。 |

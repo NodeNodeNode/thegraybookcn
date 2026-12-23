@@ -1,5 +1,5 @@
 ---
-title: XML / XML
+title: XML
 slug: /libraries/xml
 source_path: reference/libraries/xml.md
 source_blob: 0e52491871236f6a41d212d25a528c18b4dcd8a8
@@ -11,7 +11,7 @@ last_synced: '2026-12-23'
 
 VL 里处理 XML 数据的数据类型叫 *XElement*。
 
-在节点浏览器里逛一逛 *System.XML* 这个目录，可以纵览所有可用来操作 XElement 的节点。
+在 NodeBrowser 里逛一逛 *System.XML* 这个目录，可以纵览所有可用来操作 XElement 的节点。
 
 本页的例子都基于下面这份 XML 结构：
 

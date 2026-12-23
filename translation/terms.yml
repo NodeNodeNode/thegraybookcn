@@ -59,8 +59,10 @@ terms:
   - en: IOBox
     status: keep-en
     case: [IOBox, IOBoxes]
+    forbid: [输入输出盒子, 输入输出盒, 输入输出框]
     note: >-
-      保留英文。首次出现可加括号注「输入输出盒子」，但正文一律用 IOBox。
+      保留英文，正文、标题一律写 IOBox，不加中文括注。
+      2026-12-23 RED 指出「输入输出盒子」读着很怪，删掉了原先允许的首次括注。
       这是 vvvv 社区口语里的固定说法，译成中文反而增加理解成本。
     decided_at: 2026-08-11
 
@@ -170,25 +172,31 @@ terms:
 
   # ── 开发环境 ──────────────────────────────────────────────────
   - en: node browser
-    zh: 节点浏览器
-    status: decided
-    decided_at: 2026-08-11
+    status: keep-en
+    case: [NodeBrowser, Node Browser, Nodebrowser]
+    forbid: [节点浏览器]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「节点浏览器」。
+    decided_at: 2026-12-23
+
 
   - en: patch explorer
-    zh: 草图浏览器
-    status: decided
+    status: keep-en
+    case: [Patch Explorer, PatchExplorer]
+    forbid: [草图浏览器]
     note: >-
-      与已定的 node browser=节点浏览器 平行。它是编辑器里的一个面板，
-      正文用中文，指菜单项或界面标签时保留 `Patch Explorer`。
-      2026-08-12 翻 patch-explorer 页时定。
-    decided_at: 2026-08-12
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「草图浏览器」。
+    decided_at: 2026-12-23
+
 
   - en: help browser
-    zh: 帮助面板
-    status: decided
-    forbid: [帮助面包]
-    note: 「帮助面包」是手误。菜单项本身出现时保留英文 `Help Browser`。
-    decided_at: 2026-08-11
+    status: keep-en
+    case: [HelpBrowser, Help Browser]
+    forbid: [帮助面板]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「帮助面板」。
+    decided_at: 2026-12-23
+
 
   - en: help patch
     zh: 帮助文档
@@ -327,14 +335,13 @@ terms:
 
   # ── 数据流的基本词汇 ──────────────────────────────────────────
   - en: data hub
-    zh: 数据枢纽
-    status: decided
-    first_use: true
+    status: keep-en
+    case: [Data Hub, data hub, Data Hubs, data hubs]
+    forbid: [数据枢纽]
     note: >-
-      上游在 lo_0_dataHubs 里专门造了这个词，用来统称针脚这类「可以连上去的地方」，
-      再往下分成 data source 和 data sink 两种。译「数据枢纽」。
-      注意它是上位概念：正文说「针脚」时不要替换成「数据枢纽」，反之亦然。
-    decided_at: 2026-08-12
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「数据枢纽」。
+    decided_at: 2026-12-23
+
 
   - en: data source
     zh: 数据源
@@ -347,15 +354,13 @@ terms:
     decided_at: 2026-08-12
 
   - en: data sink
-    zh: 数据汇点
-    status: decided
-    first_use: true
+    status: keep-en
+    case: [Data Sink, data sink, Data Sinks, data sinks]
+    forbid: [数据汇点]
     note: >-
-      与 data source 成对，取信号处理里 source/sink 的标准中译「源／汇」。
-      「汇点」比「接收端」短且不会与网络语境的「接收方」混淆。
-      单说 sink 时译「汇点」，正文里凡是与 source 并举处一律用全称「数据汇点」。
-      2026-08-12 翻 mut2 / lo_0_dataHubs 时定 —— 这两页正是定义这一对词的地方。
-    decided_at: 2026-08-12
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「数据汇点」。
+    decided_at: 2026-12-23
+
 
   - en: reference
     zh: 引用
@@ -427,20 +432,22 @@ terms:
     decided_at: 2026-12-23
 
   - en: choice provider
-    zh: 选项提供者
-    status: decided
-    first_use: true
+    status: keep-en
+    case: [Choice Provider, Choice Providers, choice provider]
+    forbid: [选项提供者]
     note: >-
-      8.0 新功能：给字符串输入针脚提供随上下文变化的候选值。与 resource provider →
-      资源提供者 同一译法；代码里的 ChoiceProvider / IChoiceProvider 照写。
-      2026-12 两位译者分别用了「选项提供者」和保留英文，统一为前者。
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「选项提供者」。
     decided_at: 2026-12-23
 
+
   - en: pin editor
-    zh: 针脚编辑器
-    status: decided
-    note: 8.0 新功能（language/nodes.md 的 Pin editors 一节），与「针脚」一脉相承。
+    status: keep-en
+    case: [Pin Editor, Pin editors, pin editor]
+    forbid: [针脚编辑器]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「针脚编辑器」。
     decided_at: 2026-12-23
+
 
   - en: sub-pack
     zh: 子 Pack
@@ -454,10 +461,13 @@ terms:
     decided_at: 2026-12-23
 
   - en: Reference Manager
-    zh: 引用管理器
-    status: decided
-    note: 8.0 新增的窗口（Shift F3），见 hde/keyboard-shortcuts.md。
+    status: keep-en
+    case: [Reference Manager]
+    forbid: [引用管理器]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「引用管理器」。
     decided_at: 2026-12-23
+
 
   - en: locked pack
     zh: 锁定的 Pack
@@ -473,6 +483,41 @@ terms:
   - en: Satori GC
     status: keep-en
     note: .NET 的一种垃圾回收器名，保留英文。
+    decided_at: 2026-12-23
+
+  - en: Packman
+    status: keep-en
+    forbid: [包管理器]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「包管理器」。
+    decided_at: 2026-12-23
+
+  - en: Solution Explorer
+    status: keep-en
+    forbid: [方案浏览器]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「方案浏览器」。
+    decided_at: 2026-12-23
+
+  - en: Channel Browser
+    status: keep-en
+    forbid: [通道浏览器]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「通道浏览器」。
+    decided_at: 2026-12-23
+
+  - en: App Health
+    status: keep-en
+    forbid: [应用健康]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「应用健康」。
+    decided_at: 2026-12-23
+
+  - en: Build Result
+    status: keep-en
+    forbid: [构建结果]
+    note: >-
+      2026-12-23 RED 拍板：vvvv 界面上的窗口和功能名一律保留英文，和 IOBox 同一处理。原译「构建结果」。
     decided_at: 2026-12-23
 
   - en: package source

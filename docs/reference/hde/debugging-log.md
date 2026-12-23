@@ -1,5 +1,5 @@
 ---
-title: Log / 日志
+title: Log
 slug: /develop-environment/debugging-log
 source_path: reference/hde/debugging-log.md
 source_blob: 11be1ac77a012477409616431e8380500afff60d
@@ -42,13 +42,13 @@ last_synced: '2026-12-23'
 
 ## Log Providers / 日志提供程序 {#log-providers}
 
-日志有意思的地方在于：你可以把它路由到任何你喜欢的[日志提供程序](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging-providers)。真实项目里你可能想把某些消息写进文件、另一些发到云服务 —— 都做得到，见帮助面板里的 “HowTo Configure logging providers”。
+日志有意思的地方在于：你可以把它路由到任何你喜欢的[日志提供程序](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging-providers)。真实项目里你可能想把某些消息写进文件、另一些发到云服务 —— 都做得到，见 HelpBrowser 里的 “HowTo Configure logging providers”。
 
 ## Log UI in your own application / 在自己的程序里放日志界面 {#log-ui-in-your-own-application}
 
-导出程序之后，你默认就看不到日志了 —— 因为上面那个日志窗口是 vvvv 自身的一部分，不属于你的程序。
+导出程序之后，你默认就看不到日志了 —— 因为上面那个 Log 窗口是 vvvv 自身的一部分，不属于你的程序。
 
-第三方日志提供程序当然还是照用，但你可能也想让日志窗口成为程序的一部分。具体怎么做，见 “HowTo Use the log view in an exported application”。
+第三方日志提供程序当然还是照用，但你可能也想让 Log 窗口成为程序的一部分。具体怎么做，见 “HowTo Use the log view in an exported application”。
 
 ## Log issues during startup of vvvv / vvvv 启动阶段的问题 {#log-issues-during-startup-of-vvvv}
 
